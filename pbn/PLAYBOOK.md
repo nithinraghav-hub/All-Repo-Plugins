@@ -67,7 +67,17 @@ The owner then (1) combines the two new designs in the PrintKK dashboard, (2) pr
 - Call `create_design` for the kit only, `WJMTR`, isWhole 0, with A and B both set to the same image, fill. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Kit only)`.
 - Fetch each design's mockups (`GET /api/v1/design/{code}` → `designImageUrls`). Look at the framed main mockup and the frameless canvas mockup and confirm the main subjects are fully visible.
 
-### 6. Notify the owner
+### 6. Save the artwork to Shopify Files (for the polish step's first image)
+- PrintKK only returns a 200 px thumbnail later. The 4K file (about 21 MB) is also over Shopify's 20 MB image limit. So save the **2K generation** now: the `result_url` of the `generate_image` job, not the upscale. It is about 2240×1792.
+- Call `fileCreate` with:
+  - `originalSource`: that `result_url`;
+  - `filename`: `<design-slug>-pbn-artwork.png` (for example `machu-picchu-pbn-artwork.png`);
+  - `alt`: `<Design> paint by numbers kit, 50x40 cm – artwork`;
+  - `contentType: IMAGE`;
+  - `duplicateResolutionMode: RAISE_ERROR`.
+- Check with `files(query: "filename:<design-slug>-pbn-artwork*")` that it reaches `READY`.
+
+### 7. Notify the owner
 Send a short notification (the run summary) that includes:
 - the theme;
 - both design codes;
@@ -96,7 +106,12 @@ Use "Santa at Work - Paint by Numbers Kit - 50x40 cm" as the reference product. 
 - **Description:** use `pbn/description_template.html`. Replace `{{INTRO}}` with a one-sentence bold hook about this design, in the style of "Paint Santa at work and bring some Christmas cheer to your walls." Keep the rest word for word. It says "up to 48 colours".
 - **SEO title:** `<Design> Paint by Numbers Kit 50x40 cm | ToyGenie`.
 - **SEO description** (about 150 characters, same pattern as the reference): `Paint <subject>, one number at a time. 50x40 cm canvas, matched paints, kit only or framed. Relaxing art for beginners.`
-- **Image alt text:** for every media item, `<Design> paint by numbers kit, 50x40 cm` with a short view hint, such as "framed canvas", "kit contents" or "on a wall".
+- **First image = the actual painting** (owner's requirement, 2026-12-07). The PrintKK mockups come after it, in PrintKK's order.
+  1. Find the artwork file with `files(query: "filename:<design-slug>-pbn-artwork*")` and check it is `READY`.
+  2. If it isn't attached yet, attach it with `fileUpdate(files: [{ id: "<file gid>", referencesToAdd: ["<product gid>"] }])`. Write both IDs into the mutation text. Don't use `productCreateMedia` or an `originalSource`, which would make a copy.
+  3. Move it to the front with `productReorderMedia(id: "<product gid>", moves: [{ id: "<media gid>", newPosition: "0" }])`, selecting `mediaUserErrors`. It runs as a job, so read the product's media afterwards and confirm the painting is first.
+  4. If no artwork file exists (for example, for designs made before this step), use the original PrintKK upload instead. Look it up in the image library (`GET /api/v1/image/page`) by its name, `<Design> - Paint by Numbers Kit - 50x40 cm.png`. If you can't get a full-size version, don't use a thumbnail: report it in the email so the owner can add the image.
+- **Image alt text:** follow the existing pattern, `<Design> paint by numbers kit, 50x40 cm – image N of M`, numbered in the final order with the painting as image 1. Set it with `fileUpdate` (`id`, `alt`) on each media image.
 - **Status:** leave it `DRAFT`.
 - After saving, read the product back and check every field above.
 
