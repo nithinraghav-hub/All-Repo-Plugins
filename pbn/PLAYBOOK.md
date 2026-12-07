@@ -113,10 +113,10 @@ Make at most one seasonal design per week.
 - Download the result.
 
 ### 5. Upload to PrintKK and create both designs
-- File name: `<Design> - Paint by Numbers Kit - 50x40 cm.png`.
+- File name: `<Design> - PBN 50x40.png` (upload file names must be 50 characters or fewer).
 - Call `upload_image(path, file_name)` to get the image id.
 - Design tags: up to 4 short tags (each 20 characters or fewer). The **first tag is always the category** (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical` or `Seasonal`); the rest are subject tags, such as place, country or flower.
-- Framed: run `python3 pbn/wrap.py <upscaled.png> <wrapped.png>`, convert the result to JPEG at quality 92 (the PNG is about 19 MB), upload it as `<Design> - Paint by Numbers Kit - 50x40 cm (Framed).jpg`, then call `create_design` for `BRRKR`, isWhole 1, Surface, **contain**, with that image id. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Framed)`.
+- Framed: run `python3 pbn/wrap.py <upscaled.png> <wrapped.png>`, convert the result to JPEG at quality 92 (the PNG is about 19 MB), upload it as `<Design> - PBN 50x40 (Framed).jpg` (PrintKK rejects upload file names over 50 characters; the design name is set separately), then call `create_design` for `BRRKR`, isWhole 1, Surface, **contain**, with that image id. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Framed)`.
 - Call `create_design` for the kit only, `WJMTR`, isWhole 0, with A and B both set to the plain (unwrapped) upscaled image, fill. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Kit only)`.
 - Fetch each design's mockups (`GET /api/v1/design/{code}` → `designImageUrls`). Look at the framed main mockup and the frameless canvas mockup and confirm the main subjects are fully visible.
 
