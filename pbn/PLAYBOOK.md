@@ -27,19 +27,72 @@ The owner then (1) combines the two new designs in the PrintKK dashboard, (2) pr
 
 ## B. Create: one new design
 
-### 1. Pick a theme
+### 1. Pick the category, then the theme
+Theme strategy, approved by the owner on 2026-12-07. It's based on market signals: florals, landscapes and calm scenes, animals and pets, coastal scenes, masterpiece styles and cityscapes lead adult paint-by-numbers sales, and December is the peak.
+
+**Category by run day** (use the run's date in Australia/Brisbane):
+
+| Day | Category |
+|---|---|
+| Monday | **Florals / botanical still life** |
+| Wednesday | **Landscape, coastal or travel** (landmarks included) |
+| Friday | Rotates in this order: **Animals → Masterpiece-style → Whimsical**, then back to Animals. Find the last Friday category from the most recent PrintKK design and its tags, and take the next one. |
+
+**The seasonal override** replaces the Friday slot, and also the Wednesday slot in the final 2 weeks before a date. Make seasonal designs 4–6 weeks ahead:
+
+| Occasion (Australia) | Date | Seasonal window |
+|---|---|---|
+| Valentine's Day | 14 February | from early January |
+| Easter | varies | from about 5 weeks before |
+| Mother's Day | 2nd Sunday of May | from early April |
+| Father's Day | 1st Sunday of September | from early August |
+| Halloween | 31 October | from mid-September |
+| Christmas | December | November to early December |
+
+Make at most one seasonal design per week.
+
+**Choosing the theme:**
 - List existing themes from two sources:
-  - Shopify products with tag `Standard Paint-by-Numbers`, plus drafts whose title contains "Paint by Numbers".
+  - Shopify products with tag `Standard Paint-by-Numbers`, plus drafts whose title contains "Paint by Numbers";
   - PrintKK designs (`GET /api/v1/design/page?size=50`, all pages).
-- Pick a famous landmark or scenic travel destination that isn't in either list. The current set is Santorini, Paris, Venice, Taj Mahal, Great Wall, Mt Fuji, Liberty, Machu Picchu, Santa at Work and Eternal Promenade.
-- Prefer variety across continents. Seasonal themes are fine near holidays.
-- Avoid anything trademarked, copyrighted characters, and real people.
+- Never repeat an existing subject.
+- In landscape/travel, about **1 in 3 should be Australian**. Good examples: Twelve Apostles, Bondi-style beach café, Blue Mountains, Whitsundays, Tasmanian lavender fields, outback sunset with gum trees.
+- In florals and animals, mix in Australian natives: waratah, banksia, wattle and grevillea flowers; koala, kangaroo, kookaburra, wombat and rainbow lorikeet.
+- Tag every design with its category as one of its designTags: `Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical` or `Seasonal`. The rotation reads these tags.
+
+**Rules for every theme:**
+- **Nothing trademarked or copyrighted:** no characters, brands or logos, and no copies of named artworks. Masterpiece-style means an *original* composition in a historic style, such as "in the style of French Impressionism". Never write "by Van Gogh" or "Starry Night".
+- **Avoid images with restricted commercial use:** Uluru / Kata Tjuta (Anangu / Parks Australia), the Sydney Opera House (Opera House Trust), and the Eiffel Tower lit at night.
+- **No real or recognisable people.** Figures only small, from behind or distant.
+- **Paintable:** big readable shapes, no tiny fiddly detail, strong contrast, and a palette that fits in 48 colours.
 
 ### 2. Generate the painting with Higgsfield
 - Call `generate_image` with model `gpt_image_2_6`, `aspect_ratio: "5:4"`, `resolution: "2k"`, `quality: "high"` and `use_unlim: false`. The cost is about 2 credits.
-- Prompt template. Fill in `<...>`:
+- Stay in landscape orientation (5:4) until a portrait test has been done.
+- Every prompt is the **category opener** followed by the **common ending**.
 
-  > A vintage travel-poster style painting of `<SCENE, with its signature landmark and 1–3 small charming details such as animals, boats or lanterns>` at `<golden hour / soft morning light / ...>`, seen as a wide, zoomed-out view. Bold gouache painting style with clean, clearly separated areas of flat colour and crisp edges, ideal for a paint-by-numbers canvas, warm harmonious palette. **All the main subjects (`<landmark>`, `<details>`) must be smaller and sit entirely within the central 60% of the picture.** Fill the outer 20% on every side with calm background only: open sky with soft clouds across the top, `<hills / sea / trees>` on the left and right, `<grass / water / path>` with a few small flowers or rocks along the bottom. One single continuous painting, full bleed, no inset, no picture-in-picture, no frame, no border, no duplicated landmarks, no text, no lettering, no signature, no watermark.
+**Category openers.** Fill in `<...>`:
+
+- **Landscape / coastal / travel:**
+  > A vintage travel-poster style painting of `<SCENE with its signature landmark and 1–3 small charming details>` at `<golden hour / soft morning light>`, seen as a wide, zoomed-out view. Bold gouache painting style with clean, clearly separated areas of flat colour and crisp edges, warm harmonious palette.
+
+- **Florals / botanical:**
+  > A bold impressionist still-life painting of `<FLOWERS>` in a simple `<VASE / JUG>` on a `<TABLE / SILL>` by a sunny window, seen as a wide, zoomed-out view, with a compact, modest-sized arrangement and generous empty wall and tabletop all around it (the whole vase including its base, and every flower tip, well inside the central 60%). Large, clearly separated petals and leaves, bold flat areas of colour with crisp edges, warm harmonious palette with strong contrast.
+
+- **Animals:**
+  > A charming painting of `<ANIMAL(S) doing something gentle>` in `<HABITAT>`, `<soft morning / golden>` light, seen as a wide, zoomed-out view. Bold gouache paint-by-numbers style with big readable shapes, clearly separated areas of flat colour and crisp edges, expressive friendly eyes as the focal point, warm harmonious palette.
+
+- **Masterpiece-style:**
+  > An original painting in the style of `<French Impressionism / Post-Impressionism / Dutch Golden Age landscape / Japanese ukiyo-e woodblock>`: `<ORIGINAL SCENE>`, seen as a wide, zoomed-out view. Large, simplified brushstroke shapes (not lots of small dabs) forming clearly separated areas of colour with crisp edges, harmonious period palette. Original composition, not a copy of any existing artwork.
+
+- **Whimsical:**
+  > A cosy storybook painting of `<SCENE such as a hillside cottage, lantern-lit café street or treehouse>` at `<dusk / golden hour>`, seen as a wide, zoomed-out view. Bold gouache style with clean, clearly separated areas of warm, saturated flat colour and crisp edges.
+
+- **Seasonal:** use whichever opener fits, with the occasion's motifs: hearts and roses, Easter eggs and bunnies, mother and baby animals, pumpkins, an Australian summer Christmas.
+
+**Common ending.** Always append it:
+
+> Ideal for a paint-by-numbers canvas. **All the main subjects (`<list them>`) must be smaller and sit entirely within the central 60% of the picture.** Fill the outer 20% on every side with calm background only: `<sky / wall / canopy>` across the top, `<hills / foliage / wall>` on the left and right, `<grass / water / tabletop>` along the bottom. One single continuous painting, full bleed, no inset, no picture-in-picture, no frame, no border, no duplicated subjects, no tiny fiddly details, no text, no lettering, no signature, no watermark.
 
 - **Don't** use Higgsfield `outpaint_image`, and don't paste a smaller image onto a padded canvas. Both were tried. Outpaint barely zooms out, and padding produced a visible picture-in-picture seam with a duplicate mountain.
 
@@ -62,7 +115,7 @@ The owner then (1) combines the two new designs in the PrintKK dashboard, (2) pr
 ### 5. Upload to PrintKK and create both designs
 - File name: `<Design> - Paint by Numbers Kit - 50x40 cm.png`.
 - Call `upload_image(path, file_name)` to get the image id.
-- Design tags: up to 4 short tags (each 20 characters or fewer), such as place, country, `Travel`, `Landmark`.
+- Design tags: up to 4 short tags (each 20 characters or fewer). The **first tag is always the category** (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical` or `Seasonal`); the rest are subject tags, such as place, country or flower.
 - Call `create_design` for the framed kit, `BRRKR`, isWhole 1, Surface, fill. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Framed)`.
 - Call `create_design` for the kit only, `WJMTR`, isWhole 0, with A and B both set to the same image, fill. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Kit only)`.
 - Fetch each design's mockups (`GET /api/v1/design/{code}` → `designImageUrls`). Look at the framed main mockup and the frameless canvas mockup and confirm the main subjects are fully visible.
@@ -114,6 +167,12 @@ Use "Santa at Work - Paint by Numbers Kit - 50x40 cm" as the reference product. 
 - **Image alt text:** follow the existing pattern, `<Design> paint by numbers kit, 50x40 cm – image N of M`, numbered in the final order with the painting as image 1. Set it with `fileUpdate` (`id`, `alt`) on each media image.
 - **Status:** leave it `DRAFT`.
 - After saving, read the product back and check every field above.
+
+## C. Monthly category review (first run of each month)
+- On the first run in a calendar month, add a short **category report** to the email covering the last 90 days:
+  - units sold and revenue per category for `Paint-by-Numbers Kit` products. Read the orders and map each product to its category from its PrintKK design tag or its subject;
+  - the best and worst sellers.
+- If one category clearly outsells the others (at least 2× and at least 5 orders), suggest a change to the rotation in the email. **Don't change the rotation yourself.** The owner decides, and the playbook is updated on main.
 
 ## Never
 - Never set a product Active, delete products, or change products already tagged `Standard Paint-by-Numbers`.
