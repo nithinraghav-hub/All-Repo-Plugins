@@ -21,9 +21,9 @@ The owner then (1) combines the two new designs in the PrintKK dashboard, (2) pr
 | Framed, 16"x20" (sold as 50x40 cm) | `BRRKR` | 1 | Surface `1812673652333338626` |
 | Frameless horizontal, 16"x20" | `WJMTR` | 0 | A (canvas) `1812673652333338627`, B (packaging box) `1812780548839034882` |
 
-- Use `imageFillingMode: "fill"` for every area. Put the painting on both A and B (owner's choice, 2026-12-07).
+- Framed kit (BRRKR): upload the **mirror-wrapped** image (see `pbn/wrap.py`) with `imageFillingMode: "contain"`. Frameless kit (WJMTR): upload the plain upscaled image with `imageFillingMode: "fill"`. Put the painting on both A and B (owner's choice, 2026-12-07).
 - The API cannot combine, publish or delete designs. `PUT /api/v1/design/{code}` can set designName, designTags and designKeywords.
-- **The framed canvas wraps round the wooden frame.** Its visible front is only about the middle 64% of the image: roughly 16% is lost on the left, 20% on the right, 20% at the top and 16% at the bottom. Every major detail must sit inside the central 60%.
+- **The framed canvas wraps round the wooden frame.** With "contain", the front loses about 10% left, 12.5% top, 12% right and 9% bottom of the uploaded image (measured 2026-12-07). `pbn/wrap.py` pads the artwork with mirrored edges sized to exactly that band, so the **whole original painting shows on the front** and only the mirrored padding wraps round the sides (verified on test design nLiZoGjnybj). Never use "fill" or "cover" for the framed kit: they lost about a third of the picture. Keep key details out of the outer 5% only, as a safety margin.
 
 ## B. Create: one new design
 
@@ -77,7 +77,7 @@ Make at most one seasonal design per week.
   > A vintage travel-poster style painting of `<SCENE with its signature landmark and 1–3 small charming details>` at `<golden hour / soft morning light>`, seen as a wide, zoomed-out view. Bold gouache painting style with clean, clearly separated areas of flat colour and crisp edges, warm harmonious palette.
 
 - **Florals / botanical:**
-  > A bold impressionist still-life painting of `<FLOWERS>` in a simple `<VASE / JUG>` on a `<TABLE / SILL>` by a sunny window, seen as a wide, zoomed-out view, with a compact, modest-sized arrangement and generous empty wall and tabletop all around it (the whole vase including its base, and every flower tip, well inside the central 60%). Large, clearly separated petals and leaves, bold flat areas of colour with crisp edges, warm harmonious palette with strong contrast.
+  > A bold impressionist still-life painting of `<FLOWERS>` in a simple `<VASE / JUG>` on a `<TABLE / SILL>` by a sunny window, seen as a wide, zoomed-out view, with a compact, modest-sized arrangement and generous empty wall and tabletop all around it (the whole vase including its base, and every flower tip, clear of the edges). Large, clearly separated petals and leaves, bold flat areas of colour with crisp edges, warm harmonious palette with strong contrast.
 
 - **Animals:**
   > A charming painting of `<ANIMAL(S) doing something gentle>` in `<HABITAT>`, `<soft morning / golden>` light, seen as a wide, zoomed-out view. Bold gouache paint-by-numbers style with big readable shapes, clearly separated areas of flat colour and crisp edges, expressive friendly eyes as the focal point, warm harmonious palette.
@@ -92,13 +92,13 @@ Make at most one seasonal design per week.
 
 **Common ending.** Always append it:
 
-> Ideal for a paint-by-numbers canvas. **All the main subjects (`<list them>`) must be smaller and sit entirely within the central 60% of the picture.** Fill the outer 20% on every side with calm background only: `<sky / wall / canopy>` across the top, `<hills / foliage / wall>` on the left and right, `<grass / water / tabletop>` along the bottom. One single continuous painting, full bleed, no inset, no picture-in-picture, no frame, no border, no duplicated subjects, no tiny fiddly details, no text, no lettering, no signature, no watermark.
+> Ideal for a paint-by-numbers canvas. **All the main subjects (`<list them>`) must sit fully inside the picture, clear of the outer 5% on every side.** Keep the edges as calm background: `<sky / wall / canopy>` across the top, `<hills / foliage / wall>` on the left and right, `<grass / water / tabletop>` along the bottom. One single continuous painting, full bleed, no inset, no picture-in-picture, no frame, no border, no duplicated subjects, no tiny fiddly details, no text, no lettering, no signature, no watermark.
 
 - **Don't** use Higgsfield `outpaint_image`, and don't paste a smaller image onto a padded canvas. Both were tried. Outpaint barely zooms out, and padding produced a visible picture-in-picture seam with a duplicate mountain.
 
 ### 3. Check the result at full resolution before going on
 - Download the `result_url` (the CDN host is allowed).
-- Draw the visible window as a rectangle: left `0.156W`, top `0.195H`, right `0.795W`, bottom `0.837H`.
+- Draw the safety window as a rectangle: left `0.05W`, top `0.05H`, right `0.95W`, bottom `0.95H`.
 - Inspect it at about 1200 px wide. Also crop and inspect the top 45% and the bottom 45% at about 1200 px wide.
 - Reject the image if any of these is true:
   - a main subject crosses or lies outside the window;
@@ -116,8 +116,8 @@ Make at most one seasonal design per week.
 - File name: `<Design> - Paint by Numbers Kit - 50x40 cm.png`.
 - Call `upload_image(path, file_name)` to get the image id.
 - Design tags: up to 4 short tags (each 20 characters or fewer). The **first tag is always the category** (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical` or `Seasonal`); the rest are subject tags, such as place, country or flower.
-- Call `create_design` for the framed kit, `BRRKR`, isWhole 1, Surface, fill. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Framed)`.
-- Call `create_design` for the kit only, `WJMTR`, isWhole 0, with A and B both set to the same image, fill. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Kit only)`.
+- Framed: run `python3 pbn/wrap.py <upscaled.png> <wrapped.png>`, convert the result to JPEG at quality 92 (the PNG is about 19 MB), upload it as `<Design> - Paint by Numbers Kit - 50x40 cm (Framed).jpg`, then call `create_design` for `BRRKR`, isWhole 1, Surface, **contain**, with that image id. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Framed)`.
+- Call `create_design` for the kit only, `WJMTR`, isWhole 0, with A and B both set to the plain (unwrapped) upscaled image, fill. Name it `<Design> - Paint by Numbers Kit - 50x40 cm (Kit only)`.
 - Fetch each design's mockups (`GET /api/v1/design/{code}` → `designImageUrls`). Look at the framed main mockup and the frameless canvas mockup and confirm the main subjects are fully visible.
 
 ### 6. Save the artwork to Shopify Files (for the polish step's first image)
