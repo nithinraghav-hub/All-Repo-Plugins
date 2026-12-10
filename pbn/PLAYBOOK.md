@@ -141,7 +141,7 @@ Send a short notification (the run summary) that includes:
 ## A. Polish: new PrintKK drafts in Shopify
 
 ### Find candidates
-Candidates are Shopify products with status `DRAFT` whose title contains "Paint by Numbers" and that **don't** have the tag `Standard Paint-by-Numbers`. Ignore products with "Custom" in the title. If there are none, skip this part.
+Candidates are Shopify products with status `DRAFT` whose title contains "Paint by Numbers" and that are **not yet polished**: their product type isn't `Paint-by-Numbers Kit`, **or** they have no option named `Style`. Don't use the `Standard Paint-by-Numbers` tag to decide: PrintKK drafts can arrive with it already (Twelve Apostles, 2026-12-09). Ignore products with "Custom" in the title. If there are none, skip this part.
 
 ### Apply the house standard to each candidate
 Use "Santa at Work - Paint by Numbers Kit - 50x40 cm" as the reference product. Read it live and copy its structure.
