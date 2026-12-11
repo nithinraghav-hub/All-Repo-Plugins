@@ -64,13 +64,20 @@ def call(method, path, params=None, files=None):
         return r.status_code, r.text[:500]
 
 
-def upload_image(local_path, file_name):
-    with open(local_path, "rb") as f:
-        st, b = call("POST", "/api/v1/image", {"fileName": file_name},
-                     files={"file": (file_name, f, "image/png")})
-    if st != 200 or not b.get("success"):
-        raise RuntimeError(f"image upload failed: {st} {b}")
-    return b["data"]["id"]
+def upload_image(local_path, file_name, tries=4):
+    """Upload with retries: PrintKK sometimes answers "Buffer has already been freed"."""
+    import time
+    for attempt in range(tries):
+        try:
+            with open(local_path, "rb") as f:
+                st, b = call("POST", "/api/v1/image", {"fileName": file_name},
+                             files={"file": (file_name, f, "image/png")})
+            if st == 200 and isinstance(b, dict) and b.get("success"):
+                return b["data"]["id"]
+        except requests.RequestException as e:
+            st, b = "error", str(e)
+        time.sleep(15 * (attempt + 1))
+    raise RuntimeError(f"image upload failed after {tries} tries: {st} {b}")
 
 
 def create_design(body, name, timeout_s=300):
