@@ -20,10 +20,8 @@ The owner then (1) combines the two new designs in the PrintKK dashboard, (2) pr
 |---|---|---|---|
 | Framed, 16"x20" (sold as 50x40 cm) | `BRRKR` | 1 | Surface `1812673652333338626` |
 | Frameless horizontal, 16"x20" | `WJMTR` | 0 | A (canvas) `1812673652333338627`, B (packaging box) `1812780548839034882` |
-| Framed **portrait**, 16"x20", with easel stand | `N9Y1D` | 1 | Surface `1812673652333338626` |
-| Frameless **vertical**, 16"x20" | `WJMTQ` | 0 | A `1812673652333338627`, B `1812780548839034882` |
 
-- **Portrait paintings** (added 2026-12-11): BRRKR is landscape only. A portrait image on it loses about 20% top and bottom (grid test nLKSgJvlkGD), so portrait framed kits use `N9Y1D`. It shows the whole portrait on an easel; about 8.5% wraps on each side, and `pbn/wrap.py` pads 8% (`PORTRAIT`) for it (grid test nLKTkKzWSzO). The portrait kit-only uses `WJMTQ` with fill, which showed the whole image (grid test nLKSnhePkXO). `pbn/make_kit.py` picks the products from the image orientation.
+- **Landscape only, always one framed BRRKR + one kit-only WJMTR** (owner, 2026-12-11). No portrait products and no easel kits (`N9Y1D`). BRRKR is landscape only: a portrait image loses about 20% top and bottom (grid test nLKSgJvlkGD). If a theme or prompt is naturally tall, recompose it as a wide 5:4 scene; never change the product. `pbn/make_kit.py` refuses portrait images.
 
 - Framed kit (BRRKR): upload the **mirror-wrapped** image (see `pbn/wrap.py`) with `imageFillingMode: "contain"`. Frameless kit (WJMTR): upload the plain upscaled image with `imageFillingMode: "fill"`. Put the painting on both A and B (owner's choice, 2026-12-07).
 - The API cannot combine, publish or delete designs. `PUT /api/v1/design/{code}` can set designName, designTags and designKeywords.
@@ -72,7 +70,7 @@ Make at most one seasonal design per week.
 
 ### 2. Generate the painting with Higgsfield
 - Call `generate_image` with model `gpt_image_2_6`, `aspect_ratio: "5:4"`, `resolution: "2k"`, `quality: "high"` and `use_unlim: false`. The cost is about 2 credits.
-- Stay in landscape orientation (5:4) until a portrait test has been done.
+- Always landscape orientation (5:4): portrait was tested and rejected on 2026-12-11.
 - Every prompt is the **category opener** followed by the **common ending**.
 
 **Category openers.** Fill in `<...>`:
@@ -184,13 +182,10 @@ The owner supplied 55 prompts, saved in order in `pbn/prompt_list.json`. A separ
 
 1. **Polish** (part A) any unpolished drafts first, exactly as in part A.
 2. **Find the next prompt:** the lowest `day` whose `<design>` has no PrintKK design yet. List designs with `GET /api/v1/design/page` (page through all) and match on the name `<design> - Paint by Numbers Kit - 50x40 cm (Framed)`. If all 55 exist, make nothing, and tell the owner the list is finished.
-3. **Generate** with `generate_image`: model `gpt_image_2_6`, `resolution: "2k"`, `quality: "high"`, `use_unlim: false`. Use the item's `prompt` **word for word**, with only these changes:
-   - aspect: `orientation` portrait → `aspect_ratio "4:5"` and replace the prompt's "…aspect ratio x:y." sentence with "Portrait, aspect ratio 4:5."; landscape → `"5:4"` and "Landscape, aspect ratio 5:4.";
-   - add before "Output only the painting": "Keep faces and key details slightly inside the edges, away from the outer 5% of the frame.";
-   - replace "Van Gogh-inspired" with "post-impressionist swirling" (no named artists; see the theme rules).
+3. **Generate** with `generate_image`: model `gpt_image_2_6`, `aspect_ratio: "5:4"`, `resolution: "2k"`, `quality: "high"`, `use_unlim: false`. Use the item's `prompt` **word for word**. It is already adapted to a wide 5:4 composition, keeps details away from the edges and names no artists. (`original_prompt` is the owner's text, for reference only.)
 4. **Check** the image as in B step 3 (full resolution, safety window, no text, no seams). One regenerate is allowed; if it fails again, skip that day and tell the owner. Spend no more than 10 credits in this run.
-5. **Upscale** with `upscale_image` at 4k. Pass the 2K image's real size: portrait 1792×2240, landscape 2240×1792.
-6. **Create both designs:** `python3 pbn/make_kit.py "<design>" <4k result_url> '<tags JSON>' <scratch dir>`. Tags: up to 4, each 20 characters or fewer. The first tag is the category (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical`, `Seasonal` or `People`), then subjects. Look at the framed and kit mockups it saves and confirm the main subjects are fully visible.
+5. **Upscale** with `upscale_image` at 4k, width 2240, height 1792. If the 2K image is not landscape, regenerate it instead.
+6. **Create both designs:** `python3 pbn/make_kit.py "<design>" <4k result_url> '<tags JSON>' <scratch dir>`. Tags: up to 4, each 20 characters or fewer. The first tag is the category (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical`, `Seasonal` or `People`), then subjects. It creates the framed BRRKR and kit-only WJMTR designs. Look at the framed and kit mockups it saves and confirm the main subjects are fully visible.
 7. **Save the 2K artwork** to Shopify Files as in B step 6 (`<design-slug>-pbn-artwork.png`).
 8. **Email** the summary as in B step 7: the day number and design, both codes, "combine these two in PrintKK → Publish", drafts polished, and credits used.
 
