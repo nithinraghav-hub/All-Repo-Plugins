@@ -153,6 +153,8 @@ Use "Santa at Work - Paint by Numbers Kit - 50x40 cm" as the reference product. 
 - **Vendor:** `ToyGenie`.
 - **Product type:** `Paint-by-Numbers Kit`.
 - **Category** (Shopify product taxonomy, owner's requirement 2026-12-11): `Toys & Games > Toys > Art & Drawing Toys > Paint-By-Number Kits`. Set it in `productUpdate` as `category: "gid://shopify/TaxonomyCategory/tg-5-2-5"` and read it back.
+- **Google custom product flag** (owner, 2026-12-12): set the product metafield `mm-google-shopping.custom_product` (type `boolean`) to `true` with `metafieldsSet`. These print-on-demand kits have no barcode (GTIN), and this flag lets Google list them without one.
+- **Variant order:** `Framed kit` first, then `Kit only` (the framed kit is the default variant). If PrintKK sends them the other way round, fix it with `productOptionsReorder`.
 - **Tags** (exactly these 7): `Curated Art Prints`, `DIY Kits`, `DIY painting`, `Paint By Numbers`, `Painting`, `relaxing activity`, `Standard Paint-by-Numbers`. The last one drives the collections.
 - **Options:**
   - `Style`, with values `Framed kit` and `Kit only`;
