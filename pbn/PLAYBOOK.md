@@ -143,7 +143,7 @@ Send a short notification (the run summary) that includes:
 ## A. Polish: new PrintKK drafts in Shopify
 
 ### Find candidates
-Candidates are Shopify products with status `DRAFT` whose title contains "Paint by Numbers" and that are **not yet polished**: their product type isn't `Paint-by-Numbers Kit`, **or** they have no option named `Style`. Don't use the `Standard Paint-by-Numbers` tag to decide: PrintKK drafts can arrive with it already (Twelve Apostles, 2026-12-09). Ignore products with "Custom" in the title. If there are none, skip this part.
+Candidates are Shopify products with status `DRAFT` whose title contains "Paint by Numbers" and that are **not yet polished**: their product type isn't `Paint-by-Numbers Kit`, **or** they have no option named `Style`, **or** their category isn't `Paint-By-Number Kits`. Don't use the `Standard Paint-by-Numbers` tag to decide: PrintKK drafts can arrive with it already (Twelve Apostles, 2026-12-09). Ignore products with "Custom" in the title. If there are none, skip this part.
 
 ### Apply the house standard to each candidate
 Use "Santa at Work - Paint by Numbers Kit - 50x40 cm" as the reference product. Read it live and copy its structure.
@@ -152,6 +152,7 @@ Use "Santa at Work - Paint by Numbers Kit - 50x40 cm" as the reference product. 
 - **Handle:** `<design-slug>-paint-by-numbers-kit-50x40-cm`.
 - **Vendor:** `ToyGenie`.
 - **Product type:** `Paint-by-Numbers Kit`.
+- **Category** (Shopify product taxonomy, owner's requirement 2026-12-11): `Toys & Games > Toys > Art & Drawing Toys > Paint-By-Number Kits`. Set it in `productUpdate` as `category: "gid://shopify/TaxonomyCategory/tg-5-2-5"` and read it back.
 - **Tags** (exactly these 7): `Curated Art Prints`, `DIY Kits`, `DIY painting`, `Paint By Numbers`, `Painting`, `relaxing activity`, `Standard Paint-by-Numbers`. The last one drives the collections.
 - **Options:**
   - `Style`, with values `Framed kit` and `Kit only`;
