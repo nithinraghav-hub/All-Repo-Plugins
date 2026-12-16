@@ -2,7 +2,7 @@
 
 **Promise:** Big kid questions. Short answers you can actually use.
 **Who it's for:** the grown-up who just got asked something by a curious kid (roughly 5–10) and wants an answer they can repeat, simply and correctly.
-**Length:** about 90 seconds (about 220 spoken words), so one cut works as an Instagram Reel and a YouTube Short.
+**Length:** 90–120 seconds (about 220–280 spoken words), so one cut works as an Instagram Reel and a YouTube Short.
 **Voices:** two characters, not parent and child.
 - **Pip:** the one who just got asked. Curious, a bit stumped, asks what the viewer is thinking.
 - **Dot:** the clue-finder. Calm, warm, explains in kid-sized steps.

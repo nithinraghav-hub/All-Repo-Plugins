@@ -1,6 +1,6 @@
 # Episode 001 — "How is glass made?"
 
-Pilot script · about 90 seconds · two voices (Pip, Dot)
+Pilot script · about 100 seconds · two voices (Pip, Dot)
 
 | Time | Visual | Voice |
 |---|---|---|
@@ -13,7 +13,7 @@ Pilot script · about 90 seconds · two voices (Pip, Dot)
 | 75–85s | Pip and Dot hold up a drinking glass. On-screen text shows the one-line answer. | **DOT:** So now you know how to tell your little scientist: "Glass is made by melting sand, really, really hot, until it goes runny, then shaping it and letting it cool." |
 | 85–90s | End card with the logo and a follow button. | **PIP:** Got a big kid question next? Follow, like and subscribe, and we'll crack the next one together! |
 
-**Spoken words:** about 230 (fits about 90 seconds at a relaxed pace).
+**Spoken words:** about 265 (about 100 seconds at a lively pace; Reels and Shorts both allow up to 3 minutes).
 
 ## Fact checks
 - Pliny's sailors-and-natron story is a legend; ordinary fires aren't hot enough to make glass. ([Corning Museum of Glass FAQ](https://libanswers.cmog.org/faq/143701), [History of glass](https://en.wikipedia.org/wiki/Glass_history))
