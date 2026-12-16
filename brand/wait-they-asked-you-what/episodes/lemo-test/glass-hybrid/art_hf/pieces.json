@@ -1,0 +1,170 @@
+{
+ "style": "In the same paper-craft children's pop-up book style as the reference (layered textured card, visible paper fibres and grain, each colour a separate cut layer with soft shadows between layers, simple rounded shapes, thin white die-cut border around the whole piece). Palette: ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream #F6EBD9, with small touches of teal and brown. Flat front view, single isolated object, transparent background, no text, no letters.",
+ "pieces": [
+  {
+   "name": "parent_stand",
+   "aspect": "2:3",
+   "what": "(base) friendly parent standing, hands in pockets"
+  },
+  {
+   "name": "child_ask",
+   "aspect": "2:3",
+   "what": "(base) 7-year-old girl, hand raised asking"
+  },
+  {
+   "name": "parent_shrug",
+   "aspect": "2:3",
+   "what": "parent shrugging, palms up"
+  },
+  {
+   "name": "parent_explain",
+   "aspect": "2:3",
+   "what": "parent explaining, finger up"
+  },
+  {
+   "name": "child_happy",
+   "aspect": "2:3",
+   "what": "girl delighted, hands clasped"
+  },
+  {
+   "name": "sailor",
+   "aspect": "2:3",
+   "what": "ancient sailor pointing down"
+  },
+  {
+   "name": "glassblower",
+   "aspect": "2:3",
+   "what": "Roman glassblower with pipe and glowing bubble"
+  },
+  {
+   "name": "kitchen_table",
+   "aspect": "3:2",
+   "what": "wooden kitchen table with a glass of water and a jug"
+  },
+  {
+   "name": "window",
+   "aspect": "1:1",
+   "what": "a kitchen window with a cream frame, four panes showing pale blue sky, small mustard curtains tied at the sides"
+  },
+  {
+   "name": "shelf",
+   "aspect": "3:2",
+   "what": "a small wall shelf holding three glass objects: a jar, a vase and a bottle, in pale teal glass with white highlight streaks"
+  },
+  {
+   "name": "campfire",
+   "aspect": "1:1",
+   "what": "a small beach campfire: crossed driftwood logs with tall tomato and mustard flames"
+  },
+  {
+   "name": "boat",
+   "aspect": "3:2",
+   "what": "a small ancient wooden sailing boat with a cream sail with one tomato stripe, side view"
+  },
+  {
+   "name": "sand_pile",
+   "aspect": "3:2",
+   "what": "a low mound of golden beach sand with tiny sparkling glass glints in it"
+  },
+  {
+   "name": "flame",
+   "aspect": "2:3",
+   "what": "a single tall cartoon flame, tomato outside, mustard middle, cream core"
+  },
+  {
+   "name": "bead_string",
+   "aspect": "3:2",
+   "what": "a string of small ancient glass beads, round and oval, in teal, deep blue, mustard and tomato, with tiny white highlights, hanging in a gentle curve"
+  },
+  {
+   "name": "arch",
+   "aspect": "2:3",
+   "what": "an ancient Roman stone arch, warm cream stone blocks, simple"
+  },
+  {
+   "name": "cups_bottles",
+   "aspect": "3:2",
+   "what": "a row of three ancient hand-blown glass objects: a small cup, a round-bellied bottle and a tall flask, in pale teal and amber glass with white highlights"
+  },
+  {
+   "name": "hopper",
+   "aspect": "1:1",
+   "what": "a big factory mixing hopper: a funnel-shaped steel bin on legs, painted navy with a mustard band, a pile of mixed sand and white powder peeking out at the top"
+  },
+  {
+   "name": "sack_sand",
+   "aspect": "1:1",
+   "what": "a bulging burlap sack overflowing with golden sand"
+  },
+  {
+   "name": "sack_soda",
+   "aspect": "1:1",
+   "what": "a bulging cream paper sack overflowing with white soda ash powder"
+  },
+  {
+   "name": "limestone",
+   "aspect": "1:1",
+   "what": "a small heap of pale grey-white limestone rocks"
+  },
+  {
+   "name": "cullet",
+   "aspect": "1:1",
+   "what": "a small heap of broken green, clear and amber glass pieces (recycled glass), safe and cartoon-like with white highlights"
+  },
+  {
+   "name": "furnace",
+   "aspect": "1:1",
+   "what": "a giant glass-melting furnace: chunky brick body in navy and brick red, a big arched mouth glowing bright orange and yellow with molten glass inside, a short chimney on top"
+  },
+  {
+   "name": "tin_bath",
+   "aspect": "21:9",
+   "what": "a long shallow industrial bath of shiny silver molten tin seen from the side, with a ribbon of glowing orange glass floating on top and spreading flat, steel rim"
+  },
+  {
+   "name": "glass_ribbon",
+   "aspect": "21:9",
+   "what": "a long flat sheet of clear pale-teal glass on rollers, with white shine streaks, seen from the side"
+  },
+  {
+   "name": "cooling_rack",
+   "aspect": "21:9",
+   "what": "a long factory cooling tunnel (lehr) seen from the side: a navy steel tunnel with small windows, rows of rollers underneath, flat glass sheets gliding through, gentle blue cool air swirls"
+  },
+  {
+   "name": "lightning",
+   "aspect": "2:3",
+   "what": "a bold zig-zag lightning bolt, mustard yellow with a white core and a cream outline"
+  },
+  {
+   "name": "fulgurite",
+   "aspect": "2:3",
+   "what": "a fulgurite: a branching rough tube of fused sandy glass, root-like, sandy beige with glassy shiny bits, standing upright"
+  },
+  {
+   "name": "volcano",
+   "aspect": "1:1",
+   "what": "a friendly cartoon volcano, dark purple-brown slopes, glowing tomato and mustard lava at the top and a puff of grey smoke"
+  },
+  {
+   "name": "obsidian",
+   "aspect": "1:1",
+   "what": "a chunk of glossy black obsidian volcanic glass with sharp shiny facets and white reflections"
+  },
+  {
+   "name": "recycle",
+   "aspect": "1:1",
+   "what": "three curved arrows chasing each other in a circle (recycling loop), mustard, teal and tomato"
+  },
+  {
+   "name": "bottle",
+   "aspect": "2:3",
+   "what": "a clear glass bottle with a pale teal tint and white highlights"
+  },
+  {
+   "name": "paper_glass",
+   "aspect": "2:3",
+   "what": "a simple clear drinking glass, pale teal tint, white highlight streaks, a little water inside"
+  }
+ ]
+}

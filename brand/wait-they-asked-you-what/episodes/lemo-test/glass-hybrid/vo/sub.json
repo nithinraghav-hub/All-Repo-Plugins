@@ -1,0 +1,230 @@
+{
+ "01": [
+  {
+   "clip": "01",
+   "t": 0.0,
+   "d": 2.16,
+   "text": "Wait... they asked you WHAT?!",
+   "take": 0
+  }
+ ],
+ "02": [
+  {
+   "clip": "02a",
+   "t": 0.0,
+   "d": 3.04,
+   "text": "So today your little one asked you, how is glass made?",
+   "take": 0
+  },
+  {
+   "clip": "02b",
+   "t": 3.3,
+   "d": 1.781,
+   "text": "And you didn't quite know the answer.",
+   "take": 0
+  },
+  {
+   "clip": "02c",
+   "t": 5.341,
+   "d": 2.155,
+   "text": "Don't worry, let's find out together.",
+   "take": 0
+  }
+ ],
+ "03": [
+  {
+   "clip": "03a",
+   "t": 0.0,
+   "d": 3.641,
+   "text": "Long ago, an old Roman writer told a story.",
+   "take": 1
+  },
+  {
+   "clip": "03b",
+   "t": 3.901,
+   "d": 6.152,
+   "text": "Sailors on a beach lit a fire, and the next morning, they found shiny glass in the sand.",
+   "take": 1
+  }
+ ],
+ "04": [
+  {
+   "clip": "04a",
+   "t": 0.0,
+   "d": 1.48,
+   "text": "Is that true?",
+   "take": 1
+  },
+  {
+   "clip": "04b",
+   "t": 1.74,
+   "d": 3.78,
+   "text": "Probably just a legend. A beach fire isn't hot enough.",
+   "take": 1
+  },
+  {
+   "clip": "04c",
+   "t": 5.78,
+   "d": 4.121,
+   "text": "But the real secret really is sand, plus a lot of heat.",
+   "take": 0
+  }
+ ],
+ "05": [
+  {
+   "clip": "05",
+   "t": 0.0,
+   "d": 5.451,
+   "text": "The very first glass things were tiny beads, made about four and a half thousand years ago.",
+   "take": 1
+  }
+ ],
+ "06": [
+  {
+   "clip": "06a",
+   "t": 0.0,
+   "d": 5.796,
+   "text": "Much later, about two thousand years ago, people learned to blow into hot glass through a long pipe,",
+   "take": 1
+  },
+  {
+   "clip": "06b",
+   "t": 6.056,
+   "d": 2.645,
+   "text": "like blowing a bubble, to make cups and bottles.",
+   "take": 0
+  }
+ ],
+ "07": [
+  {
+   "clip": "07",
+   "t": 0.0,
+   "d": 2.703,
+   "text": "Today, it's the same idea, just bigger.",
+   "take": 0
+  }
+ ],
+ "08": [
+  {
+   "clip": "08",
+   "t": 0.0,
+   "d": 4.921,
+   "text": "One. Mix sand with soda ash and limestone, plus old broken glass.",
+   "take": 1
+  }
+ ],
+ "09": [
+  {
+   "clip": "09a",
+   "t": 0.0,
+   "d": 3.048,
+   "text": "Two. Melt it in a giant furnace.",
+   "take": 1
+  },
+  {
+   "clip": "09b",
+   "t": 3.308,
+   "d": 1.76,
+   "text": "How hot do you think it is?",
+   "take": 1
+  },
+  {
+   "clip": "09c",
+   "t": 5.328,
+   "d": 3.735,
+   "text": "About fifteen hundred degrees Celsius.",
+   "take": 1
+  },
+  {
+   "clip": "09d",
+   "t": 9.323,
+   "d": 2.837,
+   "text": "That's about six times hotter than the hottest kitchen oven!",
+   "take": 1
+  }
+ ],
+ "10": [
+  {
+   "clip": "10a",
+   "t": 0.0,
+   "d": 5.497,
+   "text": "Three. For windows, the runny glass floats on a pool of melted metal called tin,",
+   "take": 1
+  },
+  {
+   "clip": "10b",
+   "t": 5.757,
+   "d": 2.069,
+   "text": "so it spreads out perfectly flat.",
+   "take": 0
+  }
+ ],
+ "11": [
+  {
+   "clip": "11",
+   "t": 0.0,
+   "d": 4.479,
+   "text": "Four. It cools down slowly, so it doesn't crack.",
+   "take": 0
+  }
+ ],
+ "12": [
+  {
+   "clip": "12",
+   "t": 0.0,
+   "d": 5.213,
+   "text": "Fun fact! When lightning hits sand, it can make glass tubes!",
+   "take": 0
+  }
+ ],
+ "13": [
+  {
+   "clip": "13",
+   "t": 0.0,
+   "d": 4.98,
+   "text": "Fun fact! Volcanoes make a natural black glass, called obsidian.",
+   "take": 0
+  }
+ ],
+ "14": [
+  {
+   "clip": "14",
+   "t": 0.0,
+   "d": 4.9,
+   "text": "Fun fact! Glass can be melted and recycled, again and again.",
+   "take": 0
+  }
+ ],
+ "15": [
+  {
+   "clip": "15a",
+   "t": 0.0,
+   "d": 3.424,
+   "text": "So now you know how to tell your little scientist.",
+   "take": 0
+  },
+  {
+   "clip": "15b",
+   "t": 3.684,
+   "d": 4.779,
+   "text": "Glass is made by melting sand, really, really hot, until it goes runny.",
+   "take": 0
+  },
+  {
+   "clip": "15c",
+   "t": 8.723,
+   "d": 2.421,
+   "text": "Then shaping it, and letting it cool.",
+   "take": 1
+  }
+ ],
+ "16": [
+  {
+   "clip": "16",
+   "t": 0.0,
+   "d": 5.821,
+   "text": "Got a big kid question next? Follow, like and subscribe, and we'll crack the next one together!",
+   "take": 1
+  }
+ ]
+}

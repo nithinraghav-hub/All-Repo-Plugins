@@ -1,0 +1,10 @@
+How is glass made? (Wait, They Asked You What? episode 001, hybrid build)
+
+Characters and props: paper-craft cut-outs generated with Higgsfield (GPT Image 2.6), 35 images.
+Pop-up book, animation, captions and labels: drawn and animated in code (three.js r170, Canvas2D) with the Lemo-Opuscar Paper Pop-up Book engine (MIT).
+Voice: Higgsfield Seed Audio 1.0, preset voice Benji (28 clips, best of two takes each).
+Fonts: Alfa Slab One, Nunito (SIL Open Font License 1.1).
+Room light and desk: Poly Haven (CC0): lythwood_lounge HDRI, american_walnut_veneer, desk_lamp_arm_01, tea_set_01.
+Sound effects: synthesised in code.
+Music: original score written for this film, played on sampled instruments:
+Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
