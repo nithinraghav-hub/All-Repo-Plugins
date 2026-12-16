@@ -1,0 +1,308 @@
+{
+ "id": "002",
+ "slug": "how-is-chocolate-made",
+ "title": "How is chocolate made?",
+ "assets_dir": "002-assets",
+ "assets_dir_16x9": "002-assets-16x9",
+ "voice": {
+  "model": "seed_audio",
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji"
+ },
+ "music": {
+  "model": "elevenlabs_music_v2_5",
+  "force_instrumental": true,
+  "prompt": "Playful, curious detective underscore for a kids' science explainer: pizzicato strings, soft upright bass walking line, light glockenspiel and brushed snare, warm and a little mysterious, steady medium tempo, no vocals, sits quietly under narration."
+ },
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.35,
+   "tts": "Wait... they asked you WHAT?!",
+   "captions": [
+    "Wait… they asked you WHAT?!"
+   ]
+  },
+  {
+   "id": "02",
+   "gap": 0.5,
+   "tts": "So today your little one asked you, how is chocolate made? And you didn't quite know the answer. Don't worry, let's find out together.",
+   "captions": [
+    "So today your little one asked you,",
+    "“How is chocolate made?”",
+    "And you didn't quite know the answer.",
+    "Don't worry, let's find out together."
+   ]
+  },
+  {
+   "id": "03",
+   "gap": 0.5,
+   "tts": "The Aztecs told a story. A god called Quetzalcoatl brought the cacao tree down from the sky, as a gift to people.",
+   "captions": [
+    "The Aztecs told a story.",
+    "A god called Quetzalcoatl",
+    "brought the cacao tree down from the sky,",
+    "as a gift to people."
+   ]
+  },
+  {
+   "id": "04",
+   "gap": 0.4,
+   "tts": "Is that true? It's just a legend. But here's the real secret: chocolate grows on a tree, inside big pods full of cacao beans.",
+   "captions": [
+    "Is that true? It's just a legend.",
+    "But here's the real secret:",
+    "chocolate grows on a tree,",
+    "inside big pods full of cacao beans."
+   ]
+  },
+  {
+   "id": "05",
+   "gap": 0.5,
+   "tts": "People in South America were using cacao more than five thousand years ago.",
+   "captions": [
+    "People in South America were using cacao",
+    "more than five thousand years ago."
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.4,
+   "tts": "The Aztecs drank it as a bitter, frothy, spicy drink. Cacao beans were so precious, people used them as money!",
+   "captions": [
+    "The Aztecs drank it",
+    "as a bitter, frothy, spicy drink.",
+    "Cacao beans were so precious,",
+    "people used them as money!"
+   ]
+  },
+  {
+   "id": "07",
+   "gap": 0.4,
+   "tts": "The first chocolate bar was made in England, only about one hundred and eighty years ago. Today, it takes four steps.",
+   "captions": [
+    "The first chocolate bar was made in England,",
+    "only about 180 years ago.",
+    "Today, it takes four steps."
+   ]
+  },
+  {
+   "id": "08",
+   "gap": 0.5,
+   "tts": "One. Pick the pods, scoop out the beans, and leave them in a warm pile for about a week, so they get less bitter.",
+   "captions": [
+    "One: pick the pods, scoop out the beans,",
+    "and leave them in a warm pile for about a week,",
+    "so they get less bitter."
+   ]
+  },
+  {
+   "id": "09",
+   "gap": 0.4,
+   "tts": "Two. Dry the beans in the sun, then roast them, like toasting nuts, until they smell chocolatey.",
+   "captions": [
+    "Two: dry the beans in the sun,",
+    "then roast them, like toasting nuts,",
+    "until they smell chocolatey."
+   ]
+  },
+  {
+   "id": "10",
+   "gap": 0.4,
+   "tts": "Three. Crack off the shells, and grind the insides into a thick, runny chocolate paste.",
+   "captions": [
+    "Three: crack off the shells,",
+    "and grind the insides",
+    "into a thick, runny chocolate paste."
+   ]
+  },
+  {
+   "id": "11",
+   "gap": 0.4,
+   "tts": "Four. Mix in sugar, and milk for milk chocolate, then stir. How long do you think they stir it? Sometimes up to three days! Then it cools into bars.",
+   "captions": [
+    "Four: mix in sugar,",
+    "and milk for milk chocolate, then stir.",
+    "How long do you think they stir it?",
+    "Sometimes up to three days!",
+    "Then it cools into bars."
+   ]
+  },
+  {
+   "id": "12",
+   "gap": 0.6,
+   "tts": "Fun fact! Chocolate melts just below body temperature. That's why it melts in your mouth!",
+   "captions": [
+    "Fun fact! Chocolate melts",
+    "just below body temperature.",
+    "That's why it melts in your mouth!"
+   ]
+  },
+  {
+   "id": "13",
+   "gap": 0.5,
+   "tts": "Fun fact! White chocolate has no brown cocoa in it at all. Just cocoa butter, sugar and milk.",
+   "captions": [
+    "Fun fact! White chocolate",
+    "has no brown cocoa in it at all.",
+    "Just cocoa butter, sugar and milk."
+   ]
+  },
+  {
+   "id": "14",
+   "gap": 0.5,
+   "tts": "Fun fact! Chocolate can make dogs very sick. So never share it with your dog!",
+   "captions": [
+    "Fun fact! Chocolate can make dogs very sick.",
+    "So never share it with your dog!"
+   ]
+  },
+  {
+   "id": "15",
+   "gap": 0.6,
+   "tts": "So now you know how to tell your little scientist: chocolate is made from the seeds of the cacao tree. They're dried, roasted, ground up, and mixed with sugar until smooth.",
+   "captions": [
+    "So now you know how to tell your little scientist:",
+    "chocolate is made from the seeds of the cacao tree.",
+    "They're dried, roasted, ground up,",
+    "and mixed with sugar until smooth."
+   ],
+   "answer_from": 2
+  },
+  {
+   "id": "16",
+   "gap": 0.6,
+   "tts": "Got a big kid question next? Follow, like and subscribe, and we'll crack the next one together!",
+   "captions": [
+    "Got a big kid question next?",
+    "Follow, like and subscribe,",
+    "and we'll crack the next one together!"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "01-title-card.jpg",
+   "cue": "start",
+   "role": "title",
+   "image_prompt": "A cream paper case-file folder fills the frame; a big magnifying glass whose lens is a speech bubble in the centre showing a chocolate bar with one square broken off; numbered evidence tags and a dotted red clue trail. Top third and bottom quarter plain paper. No words."
+  },
+  {
+   "image": "02-kitchen-question.jpg",
+   "cue": "02",
+   "image_prompt": "A cosy kitchen in the morning, a sunny window, a half-unwrapped chocolate bar and a mug of cocoa on the table, a small child's hand pointing at the chocolate, a big tomato-red question mark above. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "03-aztec-legend.jpg",
+   "cue": "03",
+   "image_prompt": "A night sky over ancient Aztec temples; a friendly feathered-serpent god made of cut paper glides down from the stars carrying a small cacao tree with pods, as a gift; a red rubber-stamp mark reading LEGEND? in the top right. Bottom quarter plain paper. The only text is LEGEND?"
+  },
+  {
+   "image": "04-cacao-tree.jpg",
+   "cue": "04",
+   "image_prompt": "A cacao tree in a sunny tropical rainforest with big ribbed mustard and tomato-coloured pods growing straight from its trunk; one pod is cut open showing creamy white pulp and rows of purple-brown cacao beans, pinned with a numbered tag. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "05-ancient-cacao.jpg",
+   "cue": "05",
+   "label": [
+    "THE OLDEN DAYS",
+    "about 5,000 years ago"
+   ],
+   "image_prompt": "An ancient South American village in green mountain forest; a clay pot with painted patterns holding cacao beans and a cacao pod beside it, a small cooking fire, a dotted red line linking pot and pod. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "06-aztec-drink.jpg",
+   "cue": "06",
+   "label": [
+    "THE OLDEN DAYS",
+    "about 500 years ago"
+   ],
+   "image_prompt": "An Aztec cook pouring a frothy brown cacao drink from one cup into another held low, making foam; a small chilli pepper beside them; a woven basket of cacao beans with a few beans laid out like coins on a cloth market stall. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "07-first-bar.jpg",
+   "cue": "07",
+   "label": [
+    "THE OLDEN DAYS",
+    "about 180 years ago"
+   ],
+   "image_prompt": "A Victorian-era English chocolate workshop: a worker in an apron lifting a fresh dark chocolate bar out of a metal mould, copper pots and brick walls behind, warm lamplight. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "08-step1-ferment.jpg",
+   "cue": "08",
+   "label": [
+    "STEP 1",
+    "Pick & ferment"
+   ],
+   "image_prompt": "Farm workers' hands cutting a cacao pod from a tree with a small knife; scooped-out pulpy beans piled in a wooden box under banana leaves, warm and steaming gently; a big mustard numeral 1 badge. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "09-step2-roast.jpg",
+   "cue": "09",
+   "label": [
+    "STEP 2",
+    "Dry & roast"
+   ],
+   "image_prompt": "Cacao beans spread out drying in bright sunshine on a raised wooden tray, and next to it a round drum roaster tumbling roasting beans with wavy scent lines; a big mustard numeral 2 badge. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "10-step3-grind.jpg",
+   "cue": "10",
+   "label": [
+    "STEP 3",
+    "Crack & grind"
+   ],
+   "image_prompt": "Cracked cacao shells flying away from broken nibs, the nibs falling into a stone grinder that pours out a thick glossy river of runny dark chocolate paste; a big mustard numeral 3 badge. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "11-step4-mix-stir.jpg",
+   "cue": "11",
+   "label": [
+    "STEP 4",
+    "Mix & stir"
+   ],
+   "image_prompt": "A huge mixing tank with a big rolling stirring arm swirling smooth chocolate; a sugar sack and a milk churn pouring in; a little paper clock showing time going round; finished chocolate bars cooling in moulds at the side; a big mustard numeral 4 badge. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "12-fact-melts.jpg",
+   "cue": "12",
+   "label": [
+    "FUN FACT #1",
+    "Melts in your mouth"
+   ],
+   "image_prompt": "A square of chocolate melting on a child's tongue-shaped paper cut-out next to a red thermometer showing warm body heat, little melting drips and a happy glow. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "13-fact-white.jpg",
+   "cue": "13",
+   "label": [
+    "FUN FACT #2",
+    "White chocolate"
+   ],
+   "image_prompt": "A bar of white chocolate beside a bar of dark chocolate on a cream table, a yellow block of cocoa butter, a sugar bowl and a milk jug around the white bar; a dotted red line circling the white bar. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "14-fact-dogs.jpg",
+   "cue": "14",
+   "label": [
+    "FUN FACT #3",
+    "Not for dogs"
+   ],
+   "image_prompt": "A cute cartoon paper-cut dog looking hopefully at a chocolate bar on a table, a big tomato-red cross-out circle over the chocolate, and a bowl of dog biscuits offered instead. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "15-answer-kitchen.jpg",
+   "cue": "15",
+   "image_prompt": "The same cosy kitchen; a parent and child at the window from behind, the child holding up a chocolate bar in triumph, a cacao pod on the table beside a magnifying glass and a notebook. Bottom quarter plain paper. No words."
+  },
+  {
+   "image": "16-end-card.jpg",
+   "cue": "16",
+   "role": "end",
+   "image_prompt": "Ink-navy paper background, a dotted red clue trail winding down to a closed cream case file at the bottom, small evidence tags at the edges, a large empty middle for the logo. No words."
+  }
+ ]
+}
