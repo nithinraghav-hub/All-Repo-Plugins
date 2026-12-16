@@ -11,8 +11,8 @@ The weekly competitor-learning task reads this file. Edit the lists below.
 - @lifenoggin (animated, short answers to everyday science questions; closest format match)
 - @kurzgesagt (animated science explainers; benchmark for illustration and storytelling)
 - @scishow (question-led science explainers)
-- @wonderopolis (kids' everyday "wonder" questions; closest audience match)
-- @veritasium (live action, so study hooks and curiosity framing only, not visuals)
+- @zackdfilms (short animated "how does this work?" Reels; the viral benchmark for animated explainers)
+- @theinfographicsshow (animated, question-led explainers)
 
 ## Limits
 - Posts per competitor per week: 30
