@@ -2,6 +2,10 @@
 
 **Video:** `001-how-is-glass-made.mp4`, 1080×1920 (9:16), 30 fps, about 113 s, loudness normalised to about −14 LUFS. It works for Instagram Reels, YouTube Shorts and Facebook Reels.
 
+**Other formats (same audio and timing):**
+- `001-how-is-glass-made-youtube.mp4`, 1920×1080 (16:9), for YouTube. Stills outpainted to 16:9 in Higgsfield (`001-assets-16x9/`, sources in its `SOURCES.txt`); the title card was redrawn because the outpaint added words. 32 credits, including two test images.
+- `001-how-is-glass-made-facebook.mp4`, 1080×1350 (4:5), for the Facebook feed. Crops the 9:16 stills. No credits.
+
 ## Look: Direction A, the cut-paper case file
 - 14 cut-paper scenes made with Higgsfield (gpt_image_2_6), each using the A1 logo as a style reference.
 - Captions sit on a torn paper card that ends at y = 1520, so the bottom ~400 px (under the Reels/Shorts buttons and description) holds only plain paper.

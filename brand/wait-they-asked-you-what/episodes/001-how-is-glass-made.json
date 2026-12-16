@@ -3,6 +3,7 @@
  "slug": "how-is-glass-made",
  "title": "How is glass made?",
  "assets_dir": "001-assets",
+ "assets_dir_16x9": "001-assets-16x9",
  "voice": {
   "model": "seed_audio",
   "voice_type": "preset",
@@ -190,7 +191,10 @@
   {
    "image": "03-beach-legend.jpg",
    "cue": "03",
-   "image_prompt": "An ancient sandy beach at night, sailors around a small campfire, a cooking pot resting on blocks, a tiny glittery drip in the sand, an ancient ship at sea; a red rubber-stamp mark reading LEGEND? in the top right. The only text is LEGEND?"
+   "image_prompt": "An ancient sandy beach at night, sailors around a small campfire, a cooking pot resting on blocks, a tiny glittery drip in the sand, an ancient ship at sea; a red rubber-stamp mark reading LEGEND? in the top right. The only text is LEGEND?",
+   "crop_y": {
+    "facebook": 0.0
+   }
   },
   {
    "image": "04-ancient-beads.jpg",

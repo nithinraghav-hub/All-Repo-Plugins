@@ -7,7 +7,13 @@ mustard label scraps top-left, paper-slide transitions with a soft swish, a quie
 music bed, title logo and end card, loudness normalised to about -14 LUFS.
 
 Usage:
-  python3 tools/wtayw/render_episode.py EPISODE_JSON --work WORKDIR [--preview] [--out OUT.mp4]
+  python3 tools/wtayw/render_episode.py EPISODE_JSON --work WORKDIR [--format reels|youtube|facebook]
+                                        [--preview] [--out OUT.mp4]
+
+Formats (same voice, music, timing and captions):
+  reels     1080x1920 (9:16)  Instagram Reels, YouTube Shorts, Facebook Reels (default)
+  youtube   1920x1080 (16:9)  YouTube videos. Needs 16:9 scene images in "assets_dir_16x9".
+  facebook  1080x1350 (4:5)   Facebook feed. Crops the 9:16 scene images.
 
 WORKDIR holds the raw downloads that are not committed:
   WORKDIR/vo/<line id>.wav   one voice clip per line (as generated)
@@ -23,10 +29,21 @@ BRAND = os.path.join(REPO, 'brand', 'wait-they-asked-you-what')
 SLAB = os.path.join(HERE, 'fonts', 'AlfaSlabOne.ttf')
 NUN = os.path.join(HERE, 'fonts', 'Nunito.ttf')
 
-W, H, FPS = 1080, 1920, 30
+FPS = 30
 NAVY, TOMATO, MUSTARD, PAPER = (31, 42, 68), (229, 83, 61), (242, 179, 61), (246, 235, 217)
-CAPTION_BOTTOM = 1520      # captions end here; below is under the app UI
-LABEL_POS = (20, 235)      # label scrap, top-left, below the app header
+# per-format layout. cap_bottom: captions end here (on reels, below is under the app UI).
+# crop_y: which part of a taller image stays in frame (0 top, 0.5 centre, 1 bottom).
+LAYOUTS = {
+    'reels': dict(size=(1080, 1920), cap_bottom=1520, cap_size=72, cap_maxw=890, cap_full=True, label=(20, 235),
+                  title_logo=(640, 350), end_logo=(680, 850), button_y=1335, promise_y=1415, end_cap_y=215,
+                  crop_y=0.5, title_crop_y=0.5, suffix=''),
+    'youtube': dict(size=(1920, 1080), cap_bottom=1035, cap_size=62, cap_maxw=1400, cap_full=False, label=(30, 30),
+                    title_logo=(520, 430), title_logo_x=0.27, end_logo=(400, 285), button_y=610, promise_y=690, end_cap_y=None,
+                    crop_y=0.5, title_crop_y=0.5, suffix='-youtube', assets_key='assets_dir_16x9'),
+    'facebook': dict(size=(1080, 1350), cap_bottom=1300, cap_size=64, cap_maxw=900, cap_full=True, label=(20, 30),
+                     title_logo=(520, 330), end_logo=(500, 520), button_y=900, promise_y=980, end_cap_y=30,
+                     crop_y=0.42, title_crop_y=0.0, suffix='-facebook'),
+}
 TRANSITION = 0.32
 MUSIC_VOLUME = 0.13
 TAIL = 1.6
@@ -39,15 +56,23 @@ VO_CLEAN = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0
 ap = argparse.ArgumentParser()
 ap.add_argument('episode')
 ap.add_argument('--work', required=True)
+ap.add_argument('--format', choices=sorted(LAYOUTS), default='reels')
 ap.add_argument('--preview', action='store_true')
 ap.add_argument('--out')
 args = ap.parse_args()
 
 EP = json.load(open(args.episode))
 EP_DIR = os.path.dirname(os.path.abspath(args.episode))
-ASSETS = os.path.join(EP_DIR, EP['assets_dir'])
+L = LAYOUTS[args.format]
+W, H = L['size']
+CAPTION_BOTTOM, LABEL_POS = L['cap_bottom'], L['label']
+akey = L.get('assets_key', 'assets_dir')
+if akey not in EP:
+    sys.exit(f'{args.format} needs "{akey}" in the episode JSON (a folder of scene images at that aspect)')
+ASSETS = os.path.join(EP_DIR, EP[akey])
 WORK = os.path.abspath(args.work)
-OUT = args.out or os.path.join(EP_DIR, f"{EP['id']}-{EP['slug']}.mp4")
+OUT = args.out or os.path.join(EP_DIR, f"{EP['id']}-{EP['slug']}{L['suffix']}.mp4")
+PREVIEW = os.path.join(WORK, f"preview{L['suffix']}.jpg")
 
 
 def nunito(size, weight=b'ExtraBold'):
@@ -162,7 +187,7 @@ def wrap(text, font, maxw):
     return lines
 
 
-CAP_FONT, ANS_FONT = nunito(72, b'ExtraBold'), nunito(76, b'Black')
+CAP_FONT, ANS_FONT = nunito(L['cap_size'], b'ExtraBold'), nunito(L['cap_size'] + 4, b'Black')
 _cap_cache = {}
 
 
@@ -171,15 +196,18 @@ def caption_img(text, answer=False, dark=False):
     if key in _cap_cache:
         return _cap_cache[key]
     font = ANS_FONT if answer else CAP_FONT
-    lines = wrap(text, font, W - 190)
+    lines = wrap(text, font, L['cap_maxw'])
     lh = int(font.size * 1.22)
     th = lh * len(lines)
+    cw = W - 70 if L['cap_full'] else int(max(font.getlength(x) for x in lines)) + 140
+    cx = (W - cw) // 2
     im = Image.new('RGBA', (W, th + 110), (0, 0, 0, 0))
     if dark:
-        im.alpha_composite(torn_rect(1000, th + 70, NAVY + (235,), seed=32, jag=6), (40, 30))
+        dw = min(1000, W - 80) if L['cap_full'] else cw
+        im.alpha_composite(torn_rect(dw, th + 70, NAVY + (235,), seed=32, jag=6), ((W - dw) // 2, 30))
     else:
-        card = torn_rect(W - 70, th + 70, PAPER + (244,), seed=len(text), jag=6)
-        im.alpha_composite(shadowed(card, off=(4, 6), blur=8, alpha=90).crop((24, 24, 24 + W - 60, 24 + th + 80)), (35, 30))
+        card = torn_rect(cw, th + 70, PAPER + (244,), seed=len(text), jag=6)
+        im.alpha_composite(shadowed(card, off=(4, 6), blur=8, alpha=90).crop((24, 24, 24 + cw + 10, 24 + th + 80)), (cx, 30))
     d = ImageDraw.Draw(im)
     y = 72
     for ln in lines:
@@ -213,7 +241,7 @@ def load_scene(name):
 
 IMGS = [load_scene(s['image']) for s in SC]
 LABELS = [label_scrap(*s['label'], seed=i + 3) if s.get('label') else None for i, s in enumerate(SC)]
-LOGO_TITLE, LOGO_END = logo_card(640, 11), logo_card(680, 12)
+LOGO_TITLE, LOGO_END = logo_card(L['title_logo'][0], 11), logo_card(L['end_logo'][0], 12)
 BTN = button('FOLLOW • LIKE • SUBSCRIBE')
 PROMISE_FONT = nunito(42, b'Bold')
 PANEL_PROMISE = torn_rect(820, 150, NAVY + (235,), seed=31, jag=6)
@@ -241,7 +269,10 @@ def scene_frame(idx, lt, length):
     ch = min(im.width / z * H / W, im.height)
     cw = ch * W / H
     dx = (im.width - cw) * (0.5 + (0.35 if idx % 3 else -0.35) * (p - 0.5))
-    dy = (im.height - ch) * 0.5
+    cy = SC[idx].get('crop_y', {}).get(args.format)   # optional per-scene override, e.g. {"facebook": 0.2}
+    if cy is None:
+        cy = L['title_crop_y'] if SC[idx].get('role') == 'title' else L['crop_y']
+    dy = (im.height - ch) * cy
     return im.transform((W, H), Image.EXTENT, (dx, dy, dx + cw, dy + ch), Image.BILINEAR).convert('RGBA')
 
 
@@ -268,21 +299,22 @@ def compose(tt):
         e = back_out(max(0, tt - 0.05) / 0.45)
         if e > 0.01:
             lg = pop(LOGO_TITLE, e)
-            fr.alpha_composite(lg, (int(W / 2 - lg.width / 2), int(350 - lg.height / 2)))
+            fr.alpha_composite(lg, (int(W * L.get('title_logo_x', 0.5) - lg.width / 2), int(L['title_logo'][1] - lg.height / 2)))
     if role == 'end':
         e = back_out(lt / 0.45)
         if e > 0.01:
             lg = pop(LOGO_END, e)
-            fr.alpha_composite(lg, (int(W / 2 - lg.width / 2), int(850 - lg.height / 2)))
+            fr.alpha_composite(lg, (int(W / 2 - lg.width / 2), int(L['end_logo'][1] - lg.height / 2)))
         e2 = back_out((lt - 1.4) / 0.4)
         if e2 > 0.01:
             b = pop(BTN, e2 * (1 + 0.03 * math.sin(max(0, lt - 1.8) * 6)))
-            fr.alpha_composite(b, (int(W / 2 - b.width / 2), int(1335 - b.height / 2)))
+            fr.alpha_composite(b, (int(W / 2 - b.width / 2), int(L['button_y'] - b.height / 2)))
         if lt > 0.8:
-            fr.alpha_composite(PANEL_PROMISE, (int(W / 2 - PANEL_PROMISE.width / 2), 1415))
+            py = L['promise_y']
+            fr.alpha_composite(PANEL_PROMISE, (int(W / 2 - PANEL_PROMISE.width / 2), py))
             d = ImageDraw.Draw(fr)
             for i, ln in enumerate(PROMISE):
-                d.text(((W - PROMISE_FONT.getlength(ln)) / 2, 1440 + i * 56), ln, font=PROMISE_FONT, fill=PAPER)
+                d.text(((W - PROMISE_FONT.getlength(ln)) / 2, py + 25 + i * 56), ln, font=PROMISE_FONT, fill=PAPER)
     if LABELS[idx] is not None and lt > 0.25:
         fr.alpha_composite(pop(LABELS[idx], back_out((lt - 0.25) / 0.35)), LABEL_POS)
     for cs, ce, text, answer in CAPS:
@@ -290,7 +322,7 @@ def compose(tt):
             dark = role == 'end'
             cap = caption_img(text, answer, dark)
             a = ease_out((tt - cs + 0.05) / 0.18)
-            ybase = 215 if dark else CAPTION_BOTTOM - cap.height
+            ybase = L['end_cap_y'] if dark and L['end_cap_y'] is not None else CAPTION_BOTTOM - cap.height
             fr.alpha_composite(cap, (0, int(ybase + 30 * (1 - a))))
             break
     return fr.convert('RGB')
@@ -327,16 +359,17 @@ if __name__ == '__main__':
     print(f'length {TOTAL:.1f}s, {len(SC)} scenes, {len(CAPS)} captions')
     if args.preview:
         # one frame per scene, 60% of the way through it, as a contact sheet
-        frames = [compose(SC_T[i] + 0.6 * (SC_T[i + 1] - SC_T[i])).resize((270, 480)) for i in range(len(SC))]
-        cols = 7
-        sheet = Image.new('RGB', (270 * cols, 480 * math.ceil(len(frames) / cols)), 'white')
+        tw, th = W // 4, H // 4
+        frames = [compose(SC_T[i] + 0.6 * (SC_T[i + 1] - SC_T[i])).resize((tw, th)) for i in range(len(SC))]
+        cols = 7 if W < H else 4
+        sheet = Image.new('RGB', (tw * cols, th * math.ceil(len(frames) / cols)), 'white')
         for i, f in enumerate(frames):
-            sheet.paste(f, ((i % cols) * 270, (i // cols) * 480))
-        out = os.path.join(WORK, 'preview.jpg')
+            sheet.paste(f, ((i % cols) * tw, (i // cols) * th))
+        out = PREVIEW
         sheet.save(out, quality=85)
         print('preview:', out)
         sys.exit()
-    mix_path, raw = os.path.join(WORK, 'mix.wav'), os.path.join(WORK, 'raw.mp4')
+    mix_path, raw = os.path.join(WORK, f"mix{L['suffix']}.wav"), os.path.join(WORK, f"raw{L['suffix']}.mp4")
     build_audio(mix_path)
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                           '-r', str(FPS), '-i', '-', '-i', mix_path, '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',

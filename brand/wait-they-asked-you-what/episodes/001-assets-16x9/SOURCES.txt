@@ -1,0 +1,15 @@
+Higgsfield outpaint (16:9) of the 9:16 stills in ../001-assets, 2 credits each.
+01-title-card.jpg  job 6fb3ceb7-4f2e-46e1-9dfa-80e28fd6be55 (redrawn at 16:9 with gpt_image_2_6, 1 credit: the outpaint added words)
+02-kitchen-question.jpg  job 42172a38-f166-4abb-8ac6-3f4917a0a8a3
+03-beach-legend.jpg  job e62bfe22-3476-4145-8cce-46c9b4581436
+04-ancient-beads.jpg  job 7570ff77-2dfc-48d8-9819-91de64983078
+05-roman-glassblower.jpg  job 786520c7-9510-4e3e-983a-407008c73197
+06-step1-mix.jpg  job fb3a16b2-6915-4722-a2d1-73c21abf558a
+07-step2-melt.jpg  job dd2f97a7-e226-4949-a648-5339292bc3ab
+08-step3-float-on-tin.jpg  job 1483b507-7db5-4796-8cf7-f004b4d6afde
+09-step4-cool-slowly.jpg  job 1657f0ac-5f16-471a-aeb1-bc43fa3b6094
+10-fact-lightning.jpg  job e7554546-8430-4b1b-bda2-c62e960a0063
+11-fact-obsidian.jpg  job 43e2041f-5d47-4f32-aae8-04b2f10b3035
+12-fact-recycling.jpg  job 07d976b2-1a6d-45e9-a0a0-37a6a940b594 (second outpaint: the first added a wooden frame)
+13-answer-kitchen.jpg  job 27cd10d5-dfee-4352-836a-4529d8ef89f4
+14-end-card.jpg  job 8d0ff24d-6303-40a7-b20a-c8293ab19061

@@ -40,6 +40,7 @@ Set by the approved episode 001 (v2). Change it only when the creator asks.
 | Area | Standard |
 |---|---|
 | Format | 1080×1920 (9:16), 30 fps, H.264 + AAC, about 90–120 s. One cut serves Instagram Reels, YouTube Shorts and Facebook Reels. |
+| Other formats | Same voice, music, timing and captions. **YouTube** 1920×1080 (16:9): each still outpainted to 16:9 in Higgsfield (`outpaint_image`, 2 credits each, about 28 an episode) into `NNN-assets-16x9/`, set as `assets_dir_16x9` in the episode JSON. Check them for invented words or frames; redraw any that fail with gpt_image_2_6 at 16:9 using the original still as a reference (1 credit). **Facebook feed** 1080×1350 (4:5): crops the 9:16 stills, no credits; a scene whose subject sits high can take `"crop_y": {"facebook": 0.0}`. |
 | Look | Direction A, cut-paper case file: hand-cut paper collage, paper grain, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, paper #F6EBD9. Original artwork only. |
 | Scenes | One still per beat, generated with Higgsfield (model `auto`, 9:16), each using the A1 logo (job `476af51c-ce09-48e9-9595-d4fd0000ede5`) as a style reference. Prompts ask for the **bottom quarter plain paper** and **no words**. Numerals (1–4) and a legend stamp are allowed; never "SOLVED", "CASE" or other stamps. Scene 1 is the title card and the last scene is the navy end card. |
 | Voice | One narrator: Higgsfield `seed_audio`, preset **Benji** (`e6f9b893-51b1-51d3-afe9-9e0482cb7ac1`). One clip per line, **no quotation marks** in the text. Leave the speed as generated; long pauses are trimmed to about 0.4 s. |
@@ -55,5 +56,5 @@ Set by the approved episode 001 (v2). Change it only when the creator asks.
 2. **Generate.** Scene images go in `episodes/NNN-assets/`, saved as JPEG. Voice clips go in a work folder outside the repo, at `<work>/vo/<line id>.wav`. The music goes at `<work>/music.wav`.
 3. **Check the voice:** run `python3 tools/wtayw/check_voice.py episodes/NNN-slug.json --work <work>`. Regenerate any line it flags (TAIL means the voice ran past the script; PACE means words were probably added or dropped).
 4. **Preview:** run `python3 tools/wtayw/render_episode.py episodes/NNN-slug.json --work <work> --preview`. Look at the contact sheet: labels, captions, and that no text in the artwork clashes with the rules.
-5. **Render:** the same command without `--preview` writes `episodes/NNN-slug.mp4`. Grab a few frames to check, then commit the video, JSON, script and assets, and send the video to the creator.
+5. **Render:** the same command without `--preview` writes `episodes/NNN-slug.mp4`. Add `--format youtube` or `--format facebook` (preview first) for `NNN-slug-youtube.mp4` and `NNN-slug-facebook.mp4`. Grab a few frames to check, then commit the video, JSON, script and assets, and send the video to the creator.
 6. **Tell the creator what wasn't checked.** There is no transcription here, so ask them to listen through once.
