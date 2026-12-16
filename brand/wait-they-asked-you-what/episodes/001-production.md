@@ -1,6 +1,6 @@
 # Episode 001: production notes
 
-**Video:** `001-how-is-glass-made.mp4`, 1080×1920 (9:16), 30 fps, 113.5 s, loudness normalised to about −14 LUFS. It works for Instagram Reels, YouTube Shorts and Facebook Reels.
+**Video:** `001-how-is-glass-made.mp4`, 1080×1920 (9:16), 30 fps, about 113 s, loudness normalised to about −14 LUFS. It works for Instagram Reels, YouTube Shorts and Facebook Reels.
 
 ## Look: Direction A, the cut-paper case file
 - 14 cut-paper scenes made with Higgsfield (gpt_image_2_6), each using the A1 logo as a style reference.
@@ -8,20 +8,17 @@
 - Each scene gets a mustard evidence-tag label: Today's case, Clue #1, The olden days, Step 1–4, Fun fact #1–3, Case solved.
 - Paper-slide transitions with a soft swish. Slow push-in and push-out on each still.
 
-## Voices (Higgsfield seed_audio presets)
-| Character | Role | Voice |
-|---|---|---|
-| Pip | got asked; stumped | Benji (male) |
-| Dot | finds the clues; explains | Juno (female) |
+## Voice
+One narrator, Higgsfield seed_audio preset **Benji**, speaking to the parent as a monologue (v2). Long pauses inside each line are trimmed to about 0.4 s; the speed is left as generated.
 
-Pauses inside each line are trimmed to about 0.28 s, then everything is sped up 1.07×.
+**v1 → v2 changes (from the creator's review):** the two-character Pip/Dot dialogue became one narrator; speaker tags, "Um", "No way" and the spoken "first clue" were removed; the "Clue #1", "Today's case" and "Case solved" labels were removed (the stamp is gone from the final kitchen scene too); "How hot do you think it is?" is now asked and answered by the narrator; the garbled audio after "plus a lot of heat" and after "your little scientist" was regenerated. The cause was the voice model running past the end of the text (and quotation marks in the prompt).
 
 ## Music
 ElevenLabs Music v2.5 through Higgsfield: a playful detective underscore (pizzicato, walking bass, glockenspiel), instrumental, mixed low under the voices.
 
 ## Credits used (approximate)
-- Voice lines: 14
-- Scene images: about 28
+- Voice lines: 14 (v1) + 16 (v2)
+- Scene images: about 30
 - Music: about 17
 
 ## Rebuild
@@ -29,4 +26,3 @@ ElevenLabs Music v2.5 through Higgsfield: a playful detective underscore (pizzic
 
 ## Before publishing
 - Re-check the three fun facts (fulgurites, obsidian, recycling) against a source, as the script notes.
-- The hook in the script is Pip and Dot together; this cut uses Pip alone because the two takes have different rhythms.

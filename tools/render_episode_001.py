@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D = '/tmp/claude-0/s/093488742317/scratchpad/ep1'
 BRAND = '/home/user/All-Repo-Plugins/brand/wait-they-asked-you-what'
 W, H, FPS = 1080, 1920, 30
-TEMPO = 1.07
+TEMPO = 1.0
 NAVY, TOMATO, MUSTARD, PAPER = (31, 42, 68), (229, 83, 61), (242, 179, 61), (246, 235, 217)
 PREVIEW = '--preview' in sys.argv
 
@@ -39,30 +39,33 @@ def silences(p):
 
 # ---------------------------------------------------------------- script
 LINES = [  # id, speaker, gap before (s), caption chunks
-    ('00', 'PIP', 0.35, ['Wait… they asked you WHAT?!']),
-    ('02', 'PIP', 0.55, ['So today your little one asked you:', '“How is glass made?” … Um.']),
-    ('03', 'DOT', 0.55, ["Here's the first clue.", 'An old Roman writer told a story:', 'sailors on a beach lit a fire,', 'and the next morning they found shiny glass in the sand.']),
-    ('04', 'PIP', 0.25, ['Is that true?']),
-    ('05', 'DOT', 0.25, ['Probably just a legend.', "A beach fire isn't hot enough.", 'But the real secret really is…', 'sand, plus a lot of heat.']),
-    ('06', 'DOT', 0.55, ['The very first glass things were tiny beads,', 'made about 4,500 years ago.', 'Much later, about 2,000 years ago,', 'people learned to blow into hot glass', 'through a long pipe, like blowing a bubble,', 'to make cups and bottles.']),
-    ('07', 'DOT', 0.55, ["Today it's the same idea, just bigger.", 'One: mix sand with soda ash and limestone,', 'plus old broken glass.', 'Two: melt it in a giant furnace,', 'about 1,500°C.']),
-    ('08', 'PIP', 0.2, ['How hot is that?']),
-    ('09', 'DOT', 0.2, ['About six times hotter than the hottest kitchen oven!', 'Three: for windows, the runny glass floats', 'on a pool of melted metal called tin,', 'so it spreads out perfectly flat.', 'Four: it cools down slowly,', "so it doesn't crack."]),
-    ('10', 'PIP', 0.55, ['No way. Fun facts?']),
-    ('11', 'DOT', 0.25, ['When lightning hits sand,', 'it can make glass tubes!', 'Volcanoes make a natural black glass', 'called obsidian.', 'And glass can be melted and recycled,', 'again and again.']),
-    ('12', 'DOT', 0.6, ['So now you know how to tell your little scientist:', '“Glass is made by melting sand, really, really hot,', 'until it goes runny.', 'Then shaping it, and letting it cool.”']),
-    ('13', 'PIP', 0.6, ['Got a big kid question next?', 'Follow, like and subscribe,', "and we'll crack the next one together!"]),
+    ('01', '', 0.35, ['Wait… they asked you WHAT?!']),
+    ('02', '', 0.5, ['So today your little one asked you,', '“How is glass made?”', "And you didn't quite know the answer.", "Don't worry, let's find out together."]),
+    ('03', '', 0.5, ['Long ago, an old Roman writer told a story.', 'Sailors on a beach lit a fire,', 'and the next morning,', 'they found shiny glass in the sand.']),
+    ('04', '', 0.3, ['Is that true?', 'Probably just a legend.', "A beach fire isn't hot enough.", 'But the real secret really is', 'sand, plus a lot of heat.']),
+    ('05', '', 0.5, ['The very first glass things were tiny beads,', 'made about 4,500 years ago.']),
+    ('06', '', 0.4, ['Much later, about 2,000 years ago,', 'people learned to blow into hot glass', 'through a long pipe, like blowing a bubble,', 'to make cups and bottles.']),
+    ('07', '', 0.5, ["Today, it's the same idea, just bigger."]),
+    ('08', '', 0.35, ['One: mix sand with soda ash and limestone,', 'plus old broken glass.']),
+    ('09', '', 0.35, ['Two: melt it in a giant furnace.', 'How hot do you think it is?', 'About 1,500°C.', "That's about six times hotter", 'than the hottest kitchen oven!']),
+    ('10', '', 0.35, ['Three: for windows, the runny glass floats', 'on a pool of melted metal called tin,', 'so it spreads out perfectly flat.']),
+    ('11', '', 0.35, ['Four: it cools down slowly,', "so it doesn't crack."]),
+    ('12', '', 0.5, ['Fun fact! When lightning hits sand,', 'it can make glass tubes!']),
+    ('13', '', 0.35, ['Fun fact! Volcanoes make a natural black glass,', 'called obsidian.']),
+    ('14', '', 0.35, ['Fun fact! Glass can be melted and recycled,', 'again and again.']),
+    ('15', '', 0.5, ['So now you know how to tell your little scientist:', 'Glass is made by melting sand, really, really hot,', 'until it goes runny.', 'Then shaping it, and letting it cool.']),
+    ('16', '', 0.5, ['Got a big kid question next?', 'Follow, like and subscribe,', "and we'll crack the next one together!"]),
 ]
 TAIL = 1.6
 
 # tempo-adjusted voice files
-os.makedirs(f'{D}/vo/s', exist_ok=True)
+os.makedirs(f'{D}/vo2/s', exist_ok=True)
 t = 0.0
 cues = {}
 for lid, spk, gap, chunks in LINES:
-    src, dst = f'{D}/vo/c_{lid}.wav', f'{D}/vo/s/{lid}.wav'
+    src, dst = f'{D}/vo2/{lid}.wav', f'{D}/vo2/s/{lid}.wav'
     if not os.path.exists(dst):
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', f'atempo={TEMPO}', '-ar', '44100', '-ac', '1', dst], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.42', '-ar', '44100', '-ac', '1', dst], check=True)
     t += gap
     d = dur(dst)
     cues[lid] = (t, d, spk, chunks, silences(dst))
@@ -91,21 +94,20 @@ for lid, (st, d, spk, chunks, sil) in cues.items():
 # scenes: image, start time, label (or None)
 SC = [
     ('01', 0.0, None),
-    ('02', at('02') - 0.2, ('TODAY’S CASE:', 'How is glass made?')),
-    ('03', at('03') - 0.2, ('CLUE #1', 'An accident?')),
-    ('04', at('06') - 0.2, ('THE OLDEN DAYS', 'about 4,500 years ago')),
-    ('05', at('06', 5.6) , ('THE OLDEN DAYS', 'about 2,000 years ago')),
-    ('06', at('07', 2.0), ('STEP 1', 'Mix')),
-    ('07', at('07', 9.3), ('STEP 2', 'Melt ~1,500°C')),
-    ('08', at('09', 3.2), ('STEP 3', 'Float on tin')),
-    ('09', at('09', 10.9), ('STEP 4', 'Cool slowly')),
-    ('10', at('10') - 0.2, ('FUN FACT #1', 'Lightning glass')),
-    ('11', at('11', 3.9), ('FUN FACT #2', 'Volcano glass')),
-    ('12', at('11', 8.6), ('FUN FACT #3', 'Recycle forever')),
-    ('13', at('12') - 0.2, ('CASE SOLVED', 'Your one-line answer')),
-    ('14', at('13') - 0.3, None),
+    ('02', at('02') - 0.2, None),
+    ('03', at('03') - 0.2, None),
+    ('04', at('05') - 0.2, ('THE OLDEN DAYS', 'about 4,500 years ago')),
+    ('05', at('06') - 0.2, ('THE OLDEN DAYS', 'about 2,000 years ago')),
+    ('06', at('08') - 0.2, ('STEP 1', 'Mix')),
+    ('07', at('09') - 0.2, ('STEP 2', 'Melt ~1,500°C')),
+    ('08', at('10') - 0.2, ('STEP 3', 'Float on tin')),
+    ('09', at('11') - 0.2, ('STEP 4', 'Cool slowly')),
+    ('10', at('12') - 0.2, ('FUN FACT #1', 'Lightning glass')),
+    ('11', at('13') - 0.2, ('FUN FACT #2', 'Volcano glass')),
+    ('12', at('14') - 0.2, ('FUN FACT #3', 'Recycle forever')),
+    ('13', at('15') - 0.2, None),
+    ('14', at('16') - 0.3, None),
 ]
-# A 'today' card in between: the step-1 image appears with 'Today' line; keep the glassblower through 'Today it's the same idea'
 SC_T = [s[1] for s in SC] + [TOTAL]
 
 # ---------------------------------------------------------------- assets
@@ -183,11 +185,12 @@ def caption_img(spk, text, big=False, dark=False):
         card = torn_rect(W - 70, th + 70, PAPER + (244,), seed=len(text), jag=6)
         im.alpha_composite(shadowed(card, off=(4, 6), blur=8, alpha=90).crop((24, 24, 24 + W - 70 + 10, 24 + th + 80)), (35, 30))
     d = ImageDraw.Draw(im)
-    tagc = TOMATO if spk == 'PIP' else MUSTARD
-    tw = TAG_FONT.getlength(spk) + 40
-    tag = torn_rect(int(tw), 52, tagc + (255,), seed=len(spk) + (7 if spk == 'PIP' else 2), jag=4)
-    ImageDraw.Draw(tag).text((20, 6), spk, font=TAG_FONT, fill=PAPER if spk == 'PIP' else NAVY)
-    im.alpha_composite(tag.rotate(-4, expand=True, resample=Image.BICUBIC), (int(W / 2 - tw / 2), 0))
+    if spk:
+      tagc = TOMATO if spk == 'PIP' else MUSTARD
+      tw = TAG_FONT.getlength(spk) + 40
+      tag = torn_rect(int(tw), 52, tagc + (255,), seed=len(spk) + (7 if spk == 'PIP' else 2), jag=4)
+      ImageDraw.Draw(tag).text((20, 6), spk, font=TAG_FONT, fill=PAPER if spk == 'PIP' else NAVY)
+      im.alpha_composite(tag.rotate(-4, expand=True, resample=Image.BICUBIC), (int(W / 2 - tw / 2), 0))
     y = 72
     for ln in lines:
         lw = font.getlength(ln)
@@ -300,7 +303,7 @@ def compose(tt):
     # caption
     for cs, ce, spk, text, lid in CAPS:
         if cs - 0.05 <= tt < ce:
-            big = lid == '12' and text.startswith('“') or (lid == '12' and text.endswith('”')) or (lid == '12' and text == 'until it goes runny.')
+            big = lid == '15' and not text.startswith('So now')
             cap = caption_img(spk, text, big=big, dark=(k == '14'))
             a = ease_out((tt - cs + 0.05) / 0.18)
             ybase = (1520 - cap.height) if k != '14' else 215
@@ -331,7 +334,7 @@ def recolor_for_dark(cap):
 def build_audio():
     inputs, filt, mix = [], [], []
     for i, (lid, (st, d, spk, ch, sil)) in enumerate(cues.items()):
-        inputs += ['-i', f'{D}/vo/s/{lid}.wav']
+        inputs += ['-i', f'{D}/vo2/s/{lid}.wav']
         filt.append(f'[{i}:a]adelay={int(st * 1000)}|{int(st * 1000)},apad=whole_dur={TOTAL}[v{i}]')
         mix.append(f'[v{i}]')
     n = len(cues)
@@ -358,7 +361,7 @@ if __name__ == '__main__':
     json.dump({'total': TOTAL, 'scenes': SC_T, 'caps': CAPS}, open(f'{D}/timeline.json', 'w'), indent=1, default=str)
     print('TOTAL', round(TOTAL, 2))
     if PREVIEW:
-        for tt in [0.6, at('02') + 1, at('03') + 2, at('06') + 1, at('07', 5), at('09', 1), at('11', 6), at('12') + 3, at('13') + 2.5]:
+        for tt in [0.6, at('02') + 1, at('04') + 5, at('05') + 1, at('08') + 1, at('09') + 2.5, at('13') + 1, at('15') + 4, at('16') + 2.5, at('07') + 0.5]:
             compose(tt).resize((540, 960)).save(f'{D}/prev_{tt:06.2f}.jpg', quality=85)
         sys.exit()
     build_audio()
