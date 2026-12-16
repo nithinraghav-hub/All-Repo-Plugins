@@ -22,7 +22,7 @@ ElevenLabs Music v2.5 through Higgsfield: a playful detective underscore (pizzic
 - Music: about 17
 
 ## Rebuild
-`tools/render_episode_001.py` rebuilds the cut from the downloaded voice lines, images and music. Paths at the top of the script point at a scratch folder, so change `D` before rerunning.
+Everything that defines this episode is in `001-how-is-glass-made.json`: voice text, captions, scenes, labels and image prompts. Put the voice clips in `<work>/vo/` and the music in `<work>/music.wav`, then run `tools/wtayw/render_episode.py` (see "How to build an episode" in `episode-format.md`).
 
 ## Before publishing
 - Re-check the three fun facts (fulgurites, obsidian, recycling) against a source, as the script notes.

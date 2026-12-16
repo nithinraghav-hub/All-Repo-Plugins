@@ -1,0 +1,289 @@
+{
+ "id": "001",
+ "slug": "how-is-glass-made",
+ "title": "How is glass made?",
+ "assets_dir": "001-assets",
+ "voice": {
+  "model": "seed_audio",
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji"
+ },
+ "music": {
+  "model": "elevenlabs_music_v2_5",
+  "force_instrumental": true,
+  "prompt": "Playful, curious detective underscore for a kids' science explainer: pizzicato strings, soft upright bass walking line, light glockenspiel and brushed snare, warm and a little mysterious, steady medium tempo, no vocals, sits quietly under narration."
+ },
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.35,
+   "tts": "Wait... they asked you WHAT?!",
+   "captions": [
+    "Wait… they asked you WHAT?!"
+   ]
+  },
+  {
+   "id": "02",
+   "gap": 0.5,
+   "tts": "So today your little one asked you, how is glass made? And you didn't quite know the answer. Don't worry, let's find out together.",
+   "captions": [
+    "So today your little one asked you,",
+    "“How is glass made?”",
+    "And you didn't quite know the answer.",
+    "Don't worry, let's find out together."
+   ]
+  },
+  {
+   "id": "03",
+   "gap": 0.5,
+   "tts": "Long ago, an old Roman writer told a story. Sailors on a beach lit a fire, and the next morning, they found shiny glass in the sand.",
+   "captions": [
+    "Long ago, an old Roman writer told a story.",
+    "Sailors on a beach lit a fire,",
+    "and the next morning,",
+    "they found shiny glass in the sand."
+   ]
+  },
+  {
+   "id": "04",
+   "gap": 0.3,
+   "tts": "Is that true? Probably just a legend. A beach fire isn't hot enough. But the real secret really is sand, plus a lot of heat.",
+   "captions": [
+    "Is that true?",
+    "Probably just a legend.",
+    "A beach fire isn't hot enough.",
+    "But the real secret really is",
+    "sand, plus a lot of heat."
+   ]
+  },
+  {
+   "id": "05",
+   "gap": 0.5,
+   "tts": "The very first glass things were tiny beads, made about four and a half thousand years ago.",
+   "captions": [
+    "The very first glass things were tiny beads,",
+    "made about 4,500 years ago."
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.4,
+   "tts": "Much later, about two thousand years ago, people learned to blow into hot glass through a long pipe, like blowing a bubble, to make cups and bottles.",
+   "captions": [
+    "Much later, about 2,000 years ago,",
+    "people learned to blow into hot glass",
+    "through a long pipe, like blowing a bubble,",
+    "to make cups and bottles."
+   ]
+  },
+  {
+   "id": "07",
+   "gap": 0.5,
+   "tts": "Today, it's the same idea, just bigger.",
+   "captions": [
+    "Today, it's the same idea, just bigger."
+   ]
+  },
+  {
+   "id": "08",
+   "gap": 0.35,
+   "tts": "One. Mix sand with soda ash and limestone, plus old broken glass.",
+   "captions": [
+    "One: mix sand with soda ash and limestone,",
+    "plus old broken glass."
+   ]
+  },
+  {
+   "id": "09",
+   "gap": 0.35,
+   "tts": "Two. Melt it in a giant furnace. How hot do you think it is? About fifteen hundred degrees Celsius. That's about six times hotter than the hottest kitchen oven!",
+   "captions": [
+    "Two: melt it in a giant furnace.",
+    "How hot do you think it is?",
+    "About 1,500°C.",
+    "That's about six times hotter",
+    "than the hottest kitchen oven!"
+   ]
+  },
+  {
+   "id": "10",
+   "gap": 0.35,
+   "tts": "Three. For windows, the runny glass floats on a pool of melted metal called tin, so it spreads out perfectly flat.",
+   "captions": [
+    "Three: for windows, the runny glass floats",
+    "on a pool of melted metal called tin,",
+    "so it spreads out perfectly flat."
+   ]
+  },
+  {
+   "id": "11",
+   "gap": 0.35,
+   "tts": "Four. It cools down slowly, so it doesn't crack.",
+   "captions": [
+    "Four: it cools down slowly,",
+    "so it doesn't crack."
+   ]
+  },
+  {
+   "id": "12",
+   "gap": 0.5,
+   "tts": "Fun fact! When lightning hits sand, it can make glass tubes!",
+   "captions": [
+    "Fun fact! When lightning hits sand,",
+    "it can make glass tubes!"
+   ]
+  },
+  {
+   "id": "13",
+   "gap": 0.35,
+   "tts": "Fun fact! Volcanoes make a natural black glass, called obsidian.",
+   "captions": [
+    "Fun fact! Volcanoes make a natural black glass,",
+    "called obsidian."
+   ]
+  },
+  {
+   "id": "14",
+   "gap": 0.35,
+   "tts": "Fun fact! Glass can be melted and recycled, again and again.",
+   "captions": [
+    "Fun fact! Glass can be melted and recycled,",
+    "again and again."
+   ]
+  },
+  {
+   "id": "15",
+   "gap": 0.5,
+   "tts": "So now you know how to tell your little scientist. Glass is made by melting sand, really, really hot, until it goes runny. Then shaping it, and letting it cool.",
+   "captions": [
+    "So now you know how to tell your little scientist:",
+    "Glass is made by melting sand, really, really hot,",
+    "until it goes runny.",
+    "Then shaping it, and letting it cool."
+   ],
+   "answer_from": 1
+  },
+  {
+   "id": "16",
+   "gap": 0.5,
+   "tts": "Got a big kid question next? Follow, like and subscribe, and we'll crack the next one together!",
+   "captions": [
+    "Got a big kid question next?",
+    "Follow, like and subscribe,",
+    "and we'll crack the next one together!"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "01-title-card.jpg",
+   "cue": "start",
+   "role": "title",
+   "image_prompt": "A cream paper case-file folder fills the frame; a big magnifying glass whose lens is a speech bubble in the centre (a glass with sand pouring in); numbered evidence tags and a dotted red clue trail. Top third and bottom quarter plain paper. No words."
+  },
+  {
+   "image": "02-kitchen-question.jpg",
+   "cue": "02",
+   "image_prompt": "A cosy kitchen in the morning, a sunny window, a clear drinking glass and a jam jar on the table, a small child's hand pointing at the glass, a big tomato-red question mark above. No words."
+  },
+  {
+   "image": "03-beach-legend.jpg",
+   "cue": "03",
+   "image_prompt": "An ancient sandy beach at night, sailors around a small campfire, a cooking pot resting on blocks, a tiny glittery drip in the sand, an ancient ship at sea; a red rubber-stamp mark reading LEGEND? in the top right. The only text is LEGEND?"
+  },
+  {
+   "image": "04-ancient-beads.jpg",
+   "cue": "05",
+   "label": [
+    "THE OLDEN DAYS",
+    "about 4,500 years ago"
+   ],
+   "image_prompt": "An ancient Mesopotamian workshop lit by a small clay furnace; tiny glowing glass beads in blue, mustard and red on a cloth, pinned with a numbered tag and a dotted red line. No words."
+  },
+  {
+   "image": "05-roman-glassblower.jpg",
+   "cue": "06",
+   "label": [
+    "THE OLDEN DAYS",
+    "about 2,000 years ago"
+   ],
+   "image_prompt": "A Roman glassblower blowing through a long metal pipe, a glowing orange bubble of glass at its end, a glowing furnace behind, cups and bottles on a shelf. No words."
+  },
+  {
+   "image": "06-step1-mix.jpg",
+   "cue": "08",
+   "label": [
+    "STEP 1",
+    "Mix"
+   ],
+   "image_prompt": "Four ingredient piles with numbered tags (sand, soda ash, limestone, broken glass) pouring into one big hopper; a mustard circle with the numeral 1 top left. The only text is 1."
+  },
+  {
+   "image": "07-step2-melt.jpg",
+   "cue": "09",
+   "label": [
+    "STEP 2",
+    "Melt ~1,500°C"
+   ],
+   "image_prompt": "A giant glass furnace with a glowing pool of molten glass, a tall thermometer with the red line at the top, a tiny kitchen oven at its foot for comparison; a mustard circle with the numeral 2 top left. The only text is 2."
+  },
+  {
+   "image": "08-step3-float-on-tin.jpg",
+   "cue": "10",
+   "label": [
+    "STEP 3",
+    "Float on tin"
+   ],
+   "image_prompt": "Cutaway of a float-glass line: a ribbon of glowing glass floating flat on a shiny silver pool of melted tin, small arrows showing it spreading; a mustard circle with the numeral 3 top left. The only text is 3."
+  },
+  {
+   "image": "09-step4-cool-slowly.jpg",
+   "cue": "11",
+   "label": [
+    "STEP 4",
+    "Cool slowly"
+   ],
+   "image_prompt": "Glass sheets sliding along rollers through a long cooling tunnel, orange fading to cool blue, a little snail beside the line, finished panes stacked at the end; a mustard circle with the numeral 4 top left. The only text is 4."
+  },
+  {
+   "image": "10-fact-lightning.jpg",
+   "cue": "12",
+   "label": [
+    "FUN FACT #1",
+    "Lightning glass"
+   ],
+   "image_prompt": "A lightning bolt striking a sand dune at night; below the surface a cutaway of a branching hollow glassy tube (a fulgurite). No words."
+  },
+  {
+   "image": "11-fact-obsidian.jpg",
+   "cue": "13",
+   "label": [
+    "FUN FACT #2",
+    "Volcano glass"
+   ],
+   "image_prompt": "A volcano with a red lava flow; in front a large shiny jet-black chunk of obsidian. No words."
+  },
+  {
+   "image": "12-fact-recycling.jpg",
+   "cue": "14",
+   "label": [
+    "FUN FACT #3",
+    "Recycle forever"
+   ],
+   "image_prompt": "A recycling bin of green, brown and clear bottles; a dotted red arrow loops into a glowing furnace and back out as new bottles. No words."
+  },
+  {
+   "image": "13-answer-kitchen.jpg",
+   "cue": "15",
+   "image_prompt": "Back in the cosy kitchen: a parent and young child seen from behind at the table, the child proudly holding up a sparkling clear glass to the sunny window; a plain notebook, pencil and magnifying glass on the table. No words, no stamps."
+  },
+  {
+   "image": "14-end-card.jpg",
+   "cue": "16",
+   "offset": -0.3,
+   "role": "end",
+   "image_prompt": "Ink-navy paper background, a dotted red clue trail winding down to a closed cream case file at the bottom, small evidence tags at the edges, a large empty middle for the logo. No words."
+  }
+ ]
+}
