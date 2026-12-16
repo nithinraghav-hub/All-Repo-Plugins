@@ -380,7 +380,7 @@ export function fulgurite(wm) {   // branching glass tube
   return cut(wm, wm * .55, (x, W, H) => {
     const br = [[[W * .5, 0], [W * .48, H * .4], [W * .55, H * .7], [W * .5, H]], [[W * .48, H * .35], [W * .25, H * .6], [W * .15, H * .9]], [[W * .55, H * .55], [W * .75, H * .75], [W * .85, H * .95]]];
     for (const b of br) { line(x, b, 42, INK); line(x, b, 30, '#e9dcc0'); line(x, b, 10, '#ffffff'); }
-  }, { ay: 0 });
+  });
 }
 export function volcano(wm) {
   return cut(wm, wm * .8, (x, W, H) => {

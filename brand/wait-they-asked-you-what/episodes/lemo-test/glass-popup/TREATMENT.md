@@ -6,13 +6,13 @@ Test film for "Wait, They Asked You What?" episode 001: the finalised v2 monolog
 
 1. **One book, one spread per beat** (a chapter book: kitchen → beach → olden days → factory → facts → kitchen). Clear, matches the script 1:1, but 14 page turns in 95 s is a flip-book, not a film.
 2. **Two books facing each other** — "then" on the left desk, "now" on the right; the camera pans between them. Strong for olden-days-vs-today, weak for the hook and the fun facts.
-3. **One case-file book, five spreads, the factory spread pulled again and again.** The book is the channel's case file (navy cloth, mustard foil title). Spread A: the kitchen question. Spread B: the beach legend, then its pieces fold flat ("Probably just a legend"). Spread C: the olden days, beads then the glassblower. Spread D: the factory, **one spread, four pull-tab steps** — each step is a tab pull that changes the same machine. Spread E: three fun facts as three quick pop-ups on one page, each flipping over the last. Back to spread A for the answer; the book closes on the end card.
+3. **One case-file book, five spreads, the factory spread pulled again and again.** The book is the channel's case file (navy cloth, mustard foil title). Spread A: the kitchen question. Spread B: the beach legend, then its pieces fold flat ("Probably just a legend"). Spread C: the olden days, beads then the glassblower. Spread D: the factory, **one spread, four pull-tab steps** — each step is a tab pull that changes the same machine. Spread E: three fun facts as three quick pop-ups on one page, each flipping over the last. Back to spread A for the answer; the book stays open for the end card.
 
 **Chosen: 3.** It keeps the beats readable (five places, not fourteen), the factory as one machine you watch change is the clearest way to teach "steps", and the kitchen bookends the film so the answer lands where the question was asked.
 
 **Opening image:** not the book opening slowly — a hook in the first second: the closed case file slams onto the desk (cardboard thump) as "Wait… they asked you WHAT?!" lands, and it bursts open on the word "WHAT".
 
-**Ending:** the book closes, one piece stays up — the paper glass from the answer page stays standing on the closed cover next to a real drinking glass on the desk; the follow card drops on strings.
+**Ending (as built):** the book stays open on the kitchen spread. The other pieces fold flat, and the paper glass from the answer stays standing next to a real drinking glass on the desk. A navy promise card and the FOLLOW • LIKE / SUBSCRIBE sign drop in on strings. (The first plan had the book closing; an open spread read better in the vertical frame.)
 
 **Score shape:** a curious pizzicato/glockenspiel "detective" figure (same brief as v2's music), quiet under speech, a lift at the factory, a music-box sparkle for fun facts, a warm resolve for the answer.
 
@@ -41,7 +41,7 @@ Setup (question, legend) → turn (sand + heat is the real secret; the factory d
 | 8 | 08–11 | Locked medium on the factory, one tab pull per step (Step 1–4 label swaps) | small push to the active station each step | the trick is the event |
 | 9 | 12–14 | Close on spread E: lightning/sand, volcano/obsidian, recycle loop flip over in turn | locked, a flip per fact | quick, rhythmic facts |
 | 10 | 15 | Medium on spread A again; rack focus from paper glass to a real glass on the desk | rack focus | the answer touches the real world |
-| 11 | 16 | Full: book closes, one paper glass stays up, follow sign drops on strings | rising crane | ending, call to action |
+| 11 | 16 | Full: pieces fold, the paper glass stays up beside the real glass, promise card and follow sign drop on strings | rising crane | ending, call to action |
 
 ## 5. Beat sheet
 
@@ -55,7 +55,7 @@ Times come from the voice: each line starts after the previous one plus its gap 
 - D (07–11): brushed snare + walking bass, one glockenspiel "ding" per tab pull.
 - E (12–14): music-box sparkle on each "Fun fact!".
 - Answer (15): strings sustain, resolve to tonic on "letting it cool".
-- End (16): motif returns, final chord on the book close.
+- End (16): motif returns, final harp chord as the follow sign lands.
 
 ## 7. Sound design
 
@@ -68,7 +68,7 @@ Times come from the voice: each line starts after the previous one plus its gap 
 | Factory | low furnace rumble | tab slides, snaps, glass clink on Step 4 | walking bass + snare |
 | Fun facts | room tone | thunder-crack (small), rumble, recycle whoosh | music-box sparkles |
 | Answer | room tone | glass clink when focus reaches the real glass | strings resolve |
-| End | room tone | book close thump, string-drop tinks | final chord |
+| End | room tone | fold whisper, string-drop tinks | final chord |
 
 Voice high-passed and compressed, about 10 dB over the music, music ducked under speech; master −14 LUFS.
 
