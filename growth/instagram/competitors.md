@@ -4,11 +4,15 @@ The weekly competitor-learning task reads this file. Edit the lists below.
 
 ## My account(s)
 <!-- The Instagram account(s) we are growing, one handle per line, e.g. @myhandle -->
-- TODO
+- Wait, They Asked You What? (Instagram account not launched yet: skip the own-results step until a handle is added here)
 
 ## Competitor accounts to track (max 5)
 <!-- One Instagram handle or profile URL per line -->
-- TODO
+- @lifenoggin (animated, short answers to everyday science questions; closest format match)
+- @kurzgesagt (animated science explainers; benchmark for illustration and storytelling)
+- @scishow (question-led science explainers)
+- @wonderopolis (kids' everyday "wonder" questions; closest audience match)
+- @veritasium (live action, so study hooks and curiosity framing only, not visuals)
 
 ## Limits
 - Posts per competitor per week: 30
