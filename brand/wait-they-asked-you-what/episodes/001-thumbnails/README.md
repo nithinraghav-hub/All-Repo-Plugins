@@ -9,3 +9,5 @@
 | `C-sand-to-glowing-bubble.jpg` | A handful of sand and a glowing molten glass bubble on a blowpipe. |
 
 **Chosen:** `A-sand-to-glass-headline.jpg`, thumbnail A with the headline "SAND → GLASS?" in the channel style (Alfa Slab One on torn mustard and tomato paper scraps, navy outline). Made with `tools/wtayw/thumbnail_headline.py`, which can be reused for any episode: `python3 tools/wtayw/thumbnail_headline.py IMAGE "TOP" "BOTTOM" OUT.jpg`.
+
+**Facebook:** `facebook-sand-to-glass-headline.jpg`, 1080×1350 (4:5) to match the Facebook feed video. The same sand-to-glass scene, redrawn tall with Nano Banana Pro (4 credits) using thumbnail A as the reference, with the same headline. The script picks the 4:5 layout by itself when the image is taller than it is wide.

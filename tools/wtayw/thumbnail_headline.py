@@ -3,14 +3,17 @@
 Alfa Slab One, ink navy / tomato / mustard / cream, torn-paper scraps:
 a small mustard scrap with the first word and an arrow, a big tomato scrap with the second.
 Usage: python3 tools/wtayw/thumbnail_headline.py IMAGE "SAND" "GLASS?" OUT.jpg
-Output is 1920x1080 JPEG. Text sits bottom-left, clear of YouTube's duration badge.
+A landscape image gives a 1920x1080 JPEG (YouTube): text bottom-left, clear of the duration badge.
+A portrait image gives a 1080x1350 JPEG (Facebook feed, 4:5): text centred along the bottom.
 """
 import os, sys, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 F=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')+'/'
 NAVY,TOM,MUS,CREAM=(31,42,68),(229,83,61),(242,179,61),(246,235,217)
-W,H=3840,2160
-bg=Image.open(sys.argv[1]).convert('RGB').resize((W,H),Image.LANCZOS).convert('RGBA')
+src=Image.open(sys.argv[1]).convert('RGB')
+PORTRAIT=src.height>src.width
+W,H,OUT_SIZE=(2160,2700,(1080,1350)) if PORTRAIT else (3840,2160,(1920,1080))
+bg=src.resize((W,H),Image.LANCZOS).convert('RGBA')
 TOP, BOTTOM, out = sys.argv[2], sys.argv[3], sys.argv[4]
 slab=lambda s: ImageFont.truetype(F+'AlfaSlabOne.ttf',s)
 
@@ -52,7 +55,7 @@ def fit(text,maxw,fill,stroke=NAVY):
         im=word(text,s,fill,stroke)
         if im.width<=maxw: return im,s
         s-=10
-g,gs=fit(BOTTOM,1900,CREAM)
+g,gs=fit(BOTTOM,int(W*0.84) if PORTRAIT else 1900,CREAM)
 sc2=torn(g.width+40,int(g.height*0.86),TOM+(255,),9,jag=22)
 sc2.alpha_composite(g,(20,int(-g.height*0.07)))
 sc2=shadowed(sc2.rotate(-3,expand=True,resample=Image.BICUBIC))
@@ -60,10 +63,12 @@ s1=word(TOP,int(gs*0.72),NAVY,stroke=MUS,sw=3,shadow=False)
 sc1=torn(s1.width+60,int(s1.height*0.82),MUS+(255,),5,jag=18)
 sc1.alpha_composite(s1,(30,int(-s1.height*0.08)))
 sc1=shadowed(sc1.rotate(4,expand=True,resample=Image.BICUBIC))
-y2=H-sc2.height-10
+y2=H-sc2.height-(90 if PORTRAIT else 10)
 y1=y2-sc1.height+150
-bg.alpha_composite(sc1,(150,y1))
-a=shadowed(arrow(520,300,MUS).rotate(-12,expand=True,resample=Image.BICUBIC))
-bg.alpha_composite(a,(150+sc1.width-60,y1+(sc1.height-a.height)//2+30))
-bg.alpha_composite(sc2,(40,y2))
-bg.convert('RGB').resize((1920,1080),Image.LANCZOS).save(out,quality=92,optimize=True)
+x2=(W-sc2.width)//2 if PORTRAIT else 40
+x1=x2+110
+bg.alpha_composite(sc1,(x1,y1))
+a=shadowed(arrow(520,300,MUS).rotate(35 if PORTRAIT else -12,expand=True,resample=Image.BICUBIC))
+bg.alpha_composite(a,(x1+sc1.width-60,y1+(sc1.height-a.height)//2+30))
+bg.alpha_composite(sc2,(x2,y2))
+bg.convert('RGB').resize(OUT_SIZE,Image.LANCZOS).save(out,quality=92,optimize=True)
