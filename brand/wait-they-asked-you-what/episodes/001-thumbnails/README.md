@@ -7,3 +7,5 @@
 | `A-sand-to-glass.jpg` | Sand pours into a glowing furnace and comes out as a sparkling clear glass. The clearest "how?" |
 | `B-giant-glass-of-sand.jpg` | A small child with a magnifying glass looks up at a giant glass full of sand. At small sizes the sand can read as juice. |
 | `C-sand-to-glowing-bubble.jpg` | A handful of sand and a glowing molten glass bubble on a blowpipe. |
+
+**Chosen:** `A-sand-to-glass-headline.jpg`, thumbnail A with the headline "SAND → GLASS?" in the channel style (Alfa Slab One on torn mustard and tomato paper scraps, navy outline). Made with `tools/wtayw/thumbnail_headline.py`, which can be reused for any episode: `python3 tools/wtayw/thumbnail_headline.py IMAGE "TOP" "BOTTOM" OUT.jpg`.
