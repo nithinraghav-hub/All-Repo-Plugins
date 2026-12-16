@@ -5,6 +5,8 @@ a small mustard scrap with the first word and an arrow, a big tomato scrap with 
 Usage: python3 tools/wtayw/thumbnail_headline.py IMAGE "SAND" "GLASS?" OUT.jpg
 A landscape image gives a 1920x1080 JPEG (YouTube): text bottom-left, clear of the duration badge.
 A portrait image gives a 1080x1350 JPEG (Facebook feed, 4:5): text centred along the bottom.
+A tall image (9:16) gives a 1080x1920 JPEG (Instagram Reels cover): text centred, ending inside
+the middle 3:4 band that the profile grid shows (y 240-1680 at 1080x1920).
 """
 import os, sys, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -12,7 +14,8 @@ F=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')+'/'
 NAVY,TOM,MUS,CREAM=(31,42,68),(229,83,61),(242,179,61),(246,235,217)
 src=Image.open(sys.argv[1]).convert('RGB')
 PORTRAIT=src.height>src.width
-W,H,OUT_SIZE=(2160,2700,(1080,1350)) if PORTRAIT else (3840,2160,(1920,1080))
+TALL=src.height>src.width*1.5
+W,H,OUT_SIZE=(2160,3840,(1080,1920)) if TALL else (2160,2700,(1080,1350)) if PORTRAIT else (3840,2160,(1920,1080))
 bg=src.resize((W,H),Image.LANCZOS).convert('RGBA')
 TOP, BOTTOM, out = sys.argv[2], sys.argv[3], sys.argv[4]
 slab=lambda s: ImageFont.truetype(F+'AlfaSlabOne.ttf',s)
@@ -63,7 +66,7 @@ s1=word(TOP,int(gs*0.72),NAVY,stroke=MUS,sw=3,shadow=False)
 sc1=torn(s1.width+60,int(s1.height*0.82),MUS+(255,),5,jag=18)
 sc1.alpha_composite(s1,(30,int(-s1.height*0.08)))
 sc1=shadowed(sc1.rotate(4,expand=True,resample=Image.BICUBIC))
-y2=H-sc2.height-(90 if PORTRAIT else 10)
+y2=(int(H*0.865)-sc2.height) if TALL else H-sc2.height-(90 if PORTRAIT else 10)
 y1=y2-sc1.height+150
 x2=(W-sc2.width)//2 if PORTRAIT else 40
 x1=x2+110
