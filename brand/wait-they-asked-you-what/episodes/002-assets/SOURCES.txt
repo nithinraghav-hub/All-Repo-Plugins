@@ -1,0 +1,19 @@
+Scene stills for episode 002, Higgsfield gpt_image_2_6, 9:16, style reference: A1 logo job 476af51c-ce09-48e9-9595-d4fd0000ede5.
+Prompts are in 002-how-is-chocolate-made.json (scenes[].image_prompt).
+
+01-title-card.jpg  job 2604b10e-f5f9-4a50-b728-9645e69b188a
+02-kitchen-question.jpg  job 48a91d78-12be-4ed0-a0be-5aad2fdf79e2
+03-aztec-legend.jpg  job dc7a49c2-8192-47ad-89c5-5e0f3be8c3fc
+04-cacao-tree.jpg  job 40081e22-a3c7-446d-83e5-48ca18a5b123
+05-ancient-cacao.jpg  job 899d2508-9cbb-4c03-93be-446a5e6c9545
+06-aztec-drink.jpg  job 90e93bfe-0524-48c0-b6af-9f0d4921bb6f
+07-first-bar.jpg  job 2b0c14e9-3b2a-4d3b-8d58-50357a6a4fbb
+08-step1-ferment.jpg  job 453c5aa7-0685-4f25-919f-32683ca42060
+09-step2-roast.jpg  job 0c69403c-8b56-42a8-af4b-c3566dbc45fa
+10-step3-grind.jpg  job 09601b2b-3ce9-4f5a-a311-b11f36457e2c
+11-step4-mix-stir.jpg  job 1ad0d437-0536-4d83-ae28-7917d54c6a2b
+12-fact-melts.jpg  job 7f21d0c2-e8b8-4bfd-8c17-5017b1558758
+13-fact-white.jpg  job 8c18ea9d-30eb-44df-ab9d-4707284d19d9
+14-fact-dogs.jpg  job 746bb068-bd8d-43b1-ab36-d0756292ce01
+15-answer-kitchen.jpg  job 7371905f-cd0e-46cf-b061-86ac3449be9f
+16-end-card.jpg  job 4e5115f1-6919-4c32-9f7e-2ea920395f3a
