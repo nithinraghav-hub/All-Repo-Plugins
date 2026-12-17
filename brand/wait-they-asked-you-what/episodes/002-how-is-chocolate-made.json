@@ -38,23 +38,21 @@
   {
    "id": "03",
    "gap": 0.5,
-   "tts": "The Aztecs told a story. A god called Quetzalcoatl brought the cacao tree down from the sky, as a gift to people.",
+   "tts": "The Aztecs told a story. A god brought the cacao tree down from the sky, as a gift to people.",
    "captions": [
     "The Aztecs told a story.",
-    "A god called Quetzalcoatl",
-    "brought the cacao tree down from the sky,",
-    "as a gift to people."
+    "A god brought the cacao tree",
+    "down from the sky, as a gift to people."
    ]
   },
   {
    "id": "04",
    "gap": 0.4,
-   "tts": "Is that true? It's just a legend. But here's the real secret: chocolate grows on a tree, inside big pods full of cacao beans.",
+   "tts": "Is that true? It's just a legend. Really, chocolate grows on a tree, inside pods full of cacao beans.",
    "captions": [
     "Is that true? It's just a legend.",
-    "But here's the real secret:",
-    "chocolate grows on a tree,",
-    "inside big pods full of cacao beans."
+    "Really, chocolate grows on a tree,",
+    "inside pods full of cacao beans."
    ]
   },
   {
@@ -69,10 +67,10 @@
   {
    "id": "06",
    "gap": 0.4,
-   "tts": "The Aztecs drank it as a bitter, frothy, spicy drink. Cacao beans were so precious, people used them as money!",
+   "tts": "The Aztecs drank it as a bitter, spicy drink. Cacao beans were so precious, people used them as money!",
    "captions": [
     "The Aztecs drank it",
-    "as a bitter, frothy, spicy drink.",
+    "as a bitter, spicy drink.",
     "Cacao beans were so precious,",
     "people used them as money!"
    ]
@@ -90,41 +88,38 @@
   {
    "id": "08",
    "gap": 0.5,
-   "tts": "One. Pick the pods, scoop out the beans, and leave them in a warm pile for about a week, so they get less bitter.",
+   "tts": "One. Scoop the beans out of the pods, and leave them in a warm pile for about a week.",
    "captions": [
-    "One: pick the pods, scoop out the beans,",
-    "and leave them in a warm pile for about a week,",
-    "so they get less bitter."
+    "One: scoop the beans out of the pods,",
+    "and leave them in a warm pile for about a week."
    ]
   },
   {
    "id": "09",
    "gap": 0.4,
-   "tts": "Two. Dry the beans in the sun, then roast them, like toasting nuts, until they smell chocolatey.",
+   "tts": "Two. Dry the beans in the sun, then roast them, like toasting nuts.",
    "captions": [
     "Two: dry the beans in the sun,",
-    "then roast them, like toasting nuts,",
-    "until they smell chocolatey."
+    "then roast them, like toasting nuts."
    ]
   },
   {
    "id": "10",
    "gap": 0.4,
-   "tts": "Three. Crack off the shells, and grind the insides into a thick, runny chocolate paste.",
+   "tts": "Three. Crack off the shells, and grind the insides into a runny chocolate paste.",
    "captions": [
     "Three: crack off the shells,",
     "and grind the insides",
-    "into a thick, runny chocolate paste."
+    "into a runny chocolate paste."
    ]
   },
   {
    "id": "11",
    "gap": 0.4,
-   "tts": "Four. Mix in sugar, and milk for milk chocolate, then stir. How long do you think they stir it? Sometimes up to three days! Then it cools into bars.",
+   "tts": "Four. Mix in sugar, and sometimes milk, then stir. For how long? Sometimes up to three days! Then it cools into bars.",
    "captions": [
-    "Four: mix in sugar,",
-    "and milk for milk chocolate, then stir.",
-    "How long do you think they stir it?",
+    "Four: mix in sugar, and sometimes milk,",
+    "then stir. For how long?",
     "Sometimes up to three days!",
     "Then it cools into bars."
    ]
@@ -132,21 +127,21 @@
   {
    "id": "12",
    "gap": 0.6,
-   "tts": "Fun fact! Chocolate melts just below body temperature. That's why it melts in your mouth!",
+   "tts": "Fun fact! Chocolate melts just below body temperature, so it melts in your mouth!",
    "captions": [
     "Fun fact! Chocolate melts",
-    "just below body temperature.",
-    "That's why it melts in your mouth!"
+    "just below body temperature,",
+    "so it melts in your mouth!"
    ]
   },
   {
    "id": "13",
    "gap": 0.5,
-   "tts": "Fun fact! White chocolate has no brown cocoa in it at all. Just cocoa butter, sugar and milk.",
+   "tts": "Fun fact! White chocolate has no brown cocoa at all, just cocoa butter, sugar and milk.",
    "captions": [
     "Fun fact! White chocolate",
-    "has no brown cocoa in it at all.",
-    "Just cocoa butter, sugar and milk."
+    "has no brown cocoa at all,",
+    "just cocoa butter, sugar and milk."
    ]
   },
   {
@@ -161,14 +156,13 @@
   {
    "id": "15",
    "gap": 0.6,
-   "tts": "So now you know how to tell your little scientist: chocolate is made from the seeds of the cacao tree. They're dried, roasted, ground up, and mixed with sugar until smooth.",
+   "tts": "So now you know how to tell your little scientist: chocolate is made from the seeds of the cacao tree, roasted, ground, and mixed with sugar.",
    "captions": [
     "So now you know how to tell your little scientist:",
-    "chocolate is made from the seeds of the cacao tree.",
-    "They're dried, roasted, ground up,",
-    "and mixed with sugar until smooth."
+    "chocolate is made from the seeds of the cacao tree,",
+    "roasted, ground, and mixed with sugar."
    ],
-   "answer_from": 2
+   "answer_from": 1
   },
   {
    "id": "16",

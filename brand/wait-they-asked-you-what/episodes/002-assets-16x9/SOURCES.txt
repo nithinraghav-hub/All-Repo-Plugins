@@ -1,0 +1,18 @@
+16:9 stills for the YouTube cut of episode 002. Each is either an outpaint of the 9:16 still (2 credits) or a redraw at 16:9 with gpt_image_2_6 using the 9:16 still and the A1 logo as references (1 credit).
+
+01-title-card.jpg  job 5500adc6-37fc-4472-bac3-95178eee37a3  (title card drawn fresh at 16:9, left half plain for the logo)
+02-kitchen-question.jpg  job 8e6978f3-d779-4729-889f-f21418a7d2ac  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+03-aztec-legend.jpg  job 8d141ea4-a6f6-46a0-afb7-bc7c8f1b9a4c  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+04-cacao-tree.jpg  job a3acaa90-1e8c-4d82-a0a6-02ffa4ded24d  (outpaint)
+05-ancient-cacao.jpg  job 816c2c7c-0ab8-4c93-b8fb-c06baf4af894  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+06-aztec-drink.jpg  job 85ecc2ca-4ac3-4fc1-9549-07a1b27e6cea  (outpaint)
+07-first-bar.jpg  job b8a80ef2-2f8d-4c32-978f-d2b594d7b4ba  (outpaint)
+08-step1-ferment.jpg  job ae4db970-b1ea-466e-8544-e01f3f234fa6  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+09-step2-roast.jpg  job 74255dbb-c109-4304-aaa1-9905096266c4  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+10-step3-grind.jpg  job 77fe5baf-8445-482c-86b5-bfdcc09b7494  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+11-step4-mix-stir.jpg  job 17acea77-5c66-4807-a510-e3486b23ff83  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+12-fact-melts.jpg  job 5b8a40ae-249e-4075-aa7a-8888a181139e  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+13-fact-white.jpg  job 3424ebf5-7037-411f-9250-714ba62bde08  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+14-fact-dogs.jpg  job a3d2d989-b60a-48ed-9bcf-1a0132f87ac3  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+15-answer-kitchen.jpg  job 8530e7b6-9952-48a1-afd9-999d4bfeb4df  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
+16-end-card.jpg  job eab2c94f-1512-4364-ad7b-28870baddb60  (redrawn at 16:9 from the 9:16 still (the outpaint added words, frames, extra people or empty space))
