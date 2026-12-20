@@ -71,3 +71,10 @@ You approved "Swap, keep pet": the pet portrait stays in the Meta cut.
 - Copy, headline, link (genie-canvas collection), Shop Now button and UTM tags are the same as before (utm_content=pbn_video).
 - The ad kept its ID, so its history and spend stay together. After publishing it went back into Meta review (IN_PROCESS); the old version keeps delivering until the new one is approved.
 - AI disclosure (self_ai_disclosure) was left unset, as on earlier creatives. It only matters where AI-labelling rules apply (EU, India, Taiwan, California, New York), not in Australia.
+
+## Website (20 Dec 2026)
+
+- Homepage "Paint by Numbers" tile (genie-canvas collection, metafield custom.card_video) now plays a new 10 s silent square loop cut from the v2 ad, with no captions: photo, then numbered outline, then 25–100% painted, then the family painting together, then the framed painting on the wall.
+- New file: pbn-tile-loop-v2.mp4, gid://shopify/Video/47663895838938 (720×720).
+- Old tile video gid://shopify/Video/47058390941914 is still in Shopify Files, so it can be switched back.
+- The paint-by-numbers product pages have no videos (images only), so nothing else on the site was replaced. Theme files were not touched.
