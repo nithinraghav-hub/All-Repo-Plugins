@@ -1,4 +1,4 @@
-# Custom Paint by Numbers: new ad, script v2 (9:16 cut ready for review)
+# Custom Paint by Numbers: new ad, script v2 (approved 20 Dec, all versions made)
 
 **Changes from v1** (from your feedback on 20 Dec):
 - Hook A ("I can't paint") is confirmed.
@@ -49,4 +49,14 @@ The montage includes the golden-retriever pet portrait, as you asked. Your earli
 
 ## Status (20 Dec)
 - 9:16 master is done: 1080×1920, 26.6 s, music only. About 25 credits spent in total, against the v1 estimate of 100–130.
-- After approval: 4:5 (1080×1350) and 1:1 (1080×1080) versions rebuilt so captions stay in frame, then upload to Shopify Files and Meta.
+- Approved on 20 Dec. The 4:5 and 1:1 versions were laid out fresh for each size (not cropped), so captions, canvas cards and the end card all stay in frame.
+
+## Final files
+
+| Version | Size | Shopify Files | Meta video ID |
+|---|---|---|---|
+| Vertical 9:16 (Reels / Stories / TikTok / Shorts) | 1080×1920 | https://cdn.shopify.com/videos/c/o/v/541733e47cab482fa6ca3b628c5d1d19.mp4 (gid://shopify/Video/47663326068954) | 1196396722734174 |
+| Feed 4:5 (FB / IG feed, Meta fallback) | 1080×1350 | https://cdn.shopify.com/videos/c/o/v/16fdd58962384927ad36c9cca1f9df90.mp4 (gid://shopify/Video/47663326101722) | 1718429460061491 |
+| Square 1:1 (website, organic posts) | 1080×1080 | https://cdn.shopify.com/videos/c/o/v/00c3a2103f0d434fb2c836098c655f4c.mp4 (gid://shopify/Video/47663326134490) | n/a |
+
+All are 26.6 s with music only. Nothing on the live ads has changed yet: the current PBN ad (TG_Sale_Ads_PaintByNumbers_Video_v2) still runs its old video.
