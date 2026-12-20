@@ -59,4 +59,15 @@ The montage includes the golden-retriever pet portrait, as you asked. Your earli
 | Feed 4:5 (FB / IG feed, Meta fallback) | 1080×1350 | https://cdn.shopify.com/videos/c/o/v/16fdd58962384927ad36c9cca1f9df90.mp4 (gid://shopify/Video/47663326101722) | 1718429460061491 |
 | Square 1:1 (website, organic posts) | 1080×1080 | https://cdn.shopify.com/videos/c/o/v/00c3a2103f0d434fb2c836098c655f4c.mp4 (gid://shopify/Video/47663326134490) | n/a |
 
-All are 26.6 s with music only. Nothing on the live ads has changed yet: the current PBN ad (TG_Sale_Ads_PaintByNumbers_Video_v2) still runs its old video.
+All are 26.6 s with music only.
+
+## Live on Meta (20 Dec 2026)
+
+You approved "Swap, keep pet": the pet portrait stays in the Meta cut.
+
+- Ad: TG_Sale_Ads_PaintByNumbers_Video_v2 (120247738848020138), ad set TG_Sale_Custom_Gifting, campaign TG_Sale.
+- Old creative: 1173999295389535 (single video). New creative: **1175089548246681**, "TG_PBN_CustomPaintByNumbers_v2 (9x16 Stories/Reels + 4x5 Feed)".
+- Placement split: 9:16 video 1196396722734174 on FB Stories, FB Reels, IG Stories and IG Reels. 4:5 video 1718429460061491 everywhere else (fallback).
+- Copy, headline, link (genie-canvas collection), Shop Now button and UTM tags are the same as before (utm_content=pbn_video).
+- The ad kept its ID, so its history and spend stay together. After publishing it went back into Meta review (IN_PROCESS); the old version keeps delivering until the new one is approved.
+- AI disclosure (self_ai_disclosure) was left unset, as on earlier creatives. It only matters where AI-labelling rules apply (EU, India, Taiwan, California, New York), not in Australia.
