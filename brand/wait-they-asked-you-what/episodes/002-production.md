@@ -36,8 +36,10 @@ About 98 credits in all (748.8 → 650.6):
   - 13 for the 12 redraws and the title card.
   - 12 for 3 thumbnail images, one of them not used.
 
-## Not checked
-The audio was not listened to or transcribed here (no speech recognition is reachable from this environment). `check_voice.py` only checks length, pace and cut-off endings, so a mispronounced or garbled word would not be caught. Please listen through before posting.
+## Transcript check (2026-12-21)
+Every voice clip, and the finished Reels film, was transcribed with Whisper small (VoiceStudio, on this container) and compared with the script by `tools/wtayw/transcript_check.py`. All 16 lines match word for word; the only differences were numbers written as digits. The full-film transcript has every line in order, so the music doesn't mask any words.
+
+Still not checked: pronunciation, pace and tone. Speech recognition only shows which words are there.
 
 ## Rebuild
 Everything that defines this episode is in `002-how-is-chocolate-made.json`. Put the voice clips in `<work>/vo/` and the music in `<work>/music.wav`, then run `tools/wtayw/render_episode.py` with `--format reels`, `youtube` or `facebook` (see "How to build an episode" in `episode-format.md`).

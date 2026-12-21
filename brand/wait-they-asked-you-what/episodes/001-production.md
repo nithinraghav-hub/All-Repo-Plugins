@@ -28,5 +28,10 @@ ElevenLabs Music v2.5 through Higgsfield: a playful detective underscore (pizzic
 ## Rebuild
 Everything that defines this episode is in `001-how-is-glass-made.json`: voice text, captions, scenes, labels and image prompts. Put the voice clips in `<work>/vo/` and the music in `<work>/music.wav`, then run `tools/wtayw/render_episode.py` (see "How to build an episode" in `episode-format.md`).
 
+## Transcript check (2026-12-21)
+Every voice clip, and the finished Reels film, was transcribed with Whisper small (VoiceStudio) and compared with the script by `tools/wtayw/transcript_check.py`. Lines 02 to 16 match the script.
+
+**Line 01 (the opener) has an extra sound.** It runs "Wait… they— they asked you what?". There is a short extra syllable at about 1.2–1.6 s, between "Wait" and "they asked you what". All three transcriptions (the clip, that half-second on its own, and the finished film) heard it, and the waveform shows a separate burst there. It's in all three cuts (Reels, YouTube, Facebook), since they share the same audio. Listen at 0:01; if it sounds like a stumble, regenerate line 01 (about 1 credit) and re-render.
+
 ## Before publishing
 - Re-check the three fun facts (fulgurites, obsidian, recycling) against a source, as the script notes.
