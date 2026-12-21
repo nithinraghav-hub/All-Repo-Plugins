@@ -49,3 +49,9 @@ Re-rolling a clip that comes out wrong costs about 5 credits each, and I'll ask 
 **Primary text:** Swap the nightly scroll for an hour that's just yours 🎨 Saffron Crown is a 50×40 cm paint-by-numbers kit: every shape numbered, every colour matched, no experience needed. Finish with a striking piece you'll be proud to hang, or choose the framed kit as a gift.
 **Headline:** Saffron Crown – paint by numbers
 **Button:** Shop Now → the Saffron Crown product page (with `utm_content=pbn_saffron_v1`).
+
+## Production log (21 Dec 2026)
+- Approved and generated: 1 character reference image, 5 Muse 2.0 clips (5 s each), 1 ElevenLabs instrumental, 3 background/kit images (empty oak table, empty living-room wall, photoreal paint pots and brushes). Total ≈ 33 credits (448.8 → 416.2).
+- Every frame of the artwork comes from the real Saffron Crown file: numbered outline, 25/50/75/100% fill stages, framed on the wall at realistic 50 × 40 cm scale.
+- The drawn paint pots were replaced with a photoreal top-down pot set in Saffron Crown colours after feedback.
+- Outputs (26.3 s, H.264 + AAC 48 kHz): 9:16 Reels-safe 1080×1920, 4:5 1080×1350, square 1080×1080. Kept in the scratchpad, not committed.
