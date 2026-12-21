@@ -1,0 +1,5 @@
+Mascot concepts, 2026-12-21. Higgsfield gpt_image_2_6, 4:5, about 1 credit each.
+1-girl.png              job 35863c77-d5e6-4091-b72c-67b3da99531f  (references: child_ask ae7e4e2b…, A1 logo 476af51c…)
+2-question-creature.png job 61acd637-ed1d-484f-b698-643bd8d60579  (reference: A1 logo)
+3-octopus.png           job f6d64dd8-30a2-4cc6-a823-60078ae2e0e5  (reference: A1 logo)
+Pass the chosen job as a reference to draw new poses of the same character.
