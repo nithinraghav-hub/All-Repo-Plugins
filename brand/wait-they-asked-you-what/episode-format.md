@@ -39,7 +39,7 @@ Both cuts **open with the question** and **end by asking viewers to send it**. S
 - **One idea per line**, so it can be animated beat by beat.
 - **The repeatable answer** (beat 7) must stand on its own in one or two sentences. That's what the parent actually takes away.
 - **Visual style:** original cartoon illustration and everyday objects, following whichever identity direction is chosen. No live action.
-- **The mascot appears in at least three pictures:** the question (frame 1), the big moment, and the answer card. Pass its job (`61acd637-ed1d-484f-b698-643bd8d60579`) as an image reference with the A1 logo, and start the prompt with "The exact same round tomato-red paper creature with a question-mark tail as the reference…". It's the only character: no people as main characters, and it never has a speech bubble with words.
+- **The mascot appears in at least three pictures:** the question (frame 1), the big moment, and the answer card. Pass its job (`cb41b751-0aa0-4338-a3e8-ecd1cfa5edec`, the empty-handed reference) as an image reference with the A1 logo, and start the prompt with "The exact same round tomato-red paper creature with a question-mark tail as the reference…". It's the only character: no people as main characters, and it never has a speech bubble with words. Say in every prompt that its hands are empty unless the scene gives it something to hold. Never use the first concept (`61acd637…`) as the reference: it holds a blank card, and every picture copied the card.
 
 ## On-screen labels
 - Use: "The olden days", "Step 1–4", "Fun fact #1–3".

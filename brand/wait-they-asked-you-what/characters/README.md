@@ -20,6 +20,6 @@ Look: layered textured card, visible paper fibres, a thin white die-cut border, 
 
 # The mascot: the Question Creature (chosen 2026-12-21)
 
-`mascot.png`: a round tomato-red cut-paper creature with a question-mark tail, mustard feet and cheek dots. Higgsfield gpt_image_2_6, job `61acd637-ed1d-484f-b698-643bd8d60579`. It never speaks. The girl and parent above are from the earlier hybrid test and are no longer used in episodes.
+`mascot.png`: a round tomato-red cut-paper creature with a question-mark tail, mustard feet and cheek dots, waving with empty hands. Higgsfield gpt_image_2_6, job `cb41b751-0aa0-4338-a3e8-ecd1cfa5edec`, redrawn from the chosen concept (`mascot-concepts/2-question-creature.png`, job `61acd637…`) without the blank card the concept held, because every scene copied that card. It never speaks. The girl and parent above are from the earlier hybrid test and are no longer used in episodes.
 
-**New poses:** pass job `61acd637-…` and the A1 logo (`476af51c-ce09-48e9-9595-d4fd0000ede5`) as image references, and start the prompt with "The exact same round tomato-red paper creature with a question-mark tail as the reference…". The other concepts are in `mascot-concepts/`.
+**New poses:** pass job `cb41b751-…` and the A1 logo (`476af51c-ce09-48e9-9595-d4fd0000ede5`) as image references, and start the prompt with "The exact same round tomato-red paper creature with a question-mark tail as the reference…". The other concepts are in `mascot-concepts/`.
