@@ -36,13 +36,13 @@ NAVY, TOMATO, MUSTARD, PAPER = (31, 42, 68), (229, 83, 61), (242, 179, 61), (246
 LAYOUTS = {
     'reels': dict(size=(1080, 1920), cap_bottom=1520, cap_size=72, cap_maxw=890, cap_full=True, label=(20, 235),
                   title_logo=(640, 350), end_logo=(680, 850), button_y=1335, promise_y=1415, end_cap_y=215,
-                  crop_y=0.5, title_crop_y=0.5, suffix=''),
+                  crop_y=0.5, title_crop_y=0.5, headline_y=330, suffix=''),
     'youtube': dict(size=(1920, 1080), cap_bottom=1035, cap_size=62, cap_maxw=1400, cap_full=False, label=(30, 30),
                     title_logo=(520, 430), title_logo_x=0.27, end_logo=(400, 285), button_y=610, promise_y=690, end_cap_y=None,
-                    crop_y=0.5, title_crop_y=0.5, suffix='-youtube', assets_key='assets_dir_16x9'),
+                    crop_y=0.5, title_crop_y=0.5, headline_y=60, suffix='-youtube', assets_key='assets_dir_16x9'),
     'facebook': dict(size=(1080, 1350), cap_bottom=1300, cap_size=64, cap_maxw=900, cap_full=True, label=(20, 30),
                      title_logo=(520, 330), end_logo=(500, 520), button_y=900, promise_y=980, end_cap_y=30,
-                     crop_y=0.42, title_crop_y=0.0, suffix='-facebook'),
+                     crop_y=0.42, title_crop_y=0.0, headline_y=60, suffix='-facebook'),
 }
 TRANSITION = 0.32
 MUSIC_VOLUME = 0.13
@@ -114,12 +114,14 @@ for ln in EP['lines']:
     if not os.path.exists(src):
         sys.exit(f'missing voice clip {src}')
     if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', VO_CLEAN, '-ar', '44100', '-ac', '1', dst], check=True)
+        tempo = EP.get('voice_tempo')   # e.g. 1.12 to tighten a short Reel; pitch is kept
+        af = VO_CLEAN + (f',atempo={tempo}' if tempo else '')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', af, '-ar', '44100', '-ac', '1', dst], check=True)
     t += ln.get('gap', 0.4)
     d = dur(dst)
     cues[ln['id']] = dict(start=t, dur=d, line=ln, pauses=pause_points(dst), file=dst)
     t += d
-TOTAL = t + TAIL
+TOTAL = t + EP.get('tail', TAIL)
 
 # caption chunks, timed by length and snapped to the nearest pause
 CAPS = []
@@ -250,6 +252,21 @@ def load_scene(name):
     return im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
 
 
+def headline_img(text):
+    """The question in big type on a cream paper card, for the first frame (scene field "headline")."""
+    font = nunito(104 if W < H else 92, b'Black')
+    maxw = min(W - 160, 1300)
+    lines = wrap(text.upper(), font, maxw)
+    lh = int(font.size * 1.12)
+    cw = int(max(font.getlength(x) for x in lines)) + 110
+    card = torn_rect(cw, lh * len(lines) + 70, PAPER + (250,), seed=41, jag=8)
+    d = ImageDraw.Draw(card)
+    for i, ln in enumerate(lines):
+        d.text(((cw - font.getlength(ln)) / 2, 30 + i * lh), ln, font=font, fill=NAVY)
+    return shadowed(card.rotate(-1.5, expand=True, resample=Image.BICUBIC), off=(8, 12), blur=12, alpha=120)
+
+
+HEADLINES = [headline_img(s['headline']) if s.get('headline') else None for s in SC]
 IMGS = [load_scene(s['image']) for s in SC]
 LABELS = [label_scrap(*s['label'], seed=i + 3) if s.get('label') else None for i, s in enumerate(SC)]
 LOGO_TITLE, LOGO_END = logo_card(L['title_logo'][0], 11), logo_card(L['end_logo'][0], 12)
@@ -326,6 +343,9 @@ def compose(tt):
             d = ImageDraw.Draw(fr)
             for i, ln in enumerate(PROMISE):
                 d.text(((W - PROMISE_FONT.getlength(ln)) / 2, py + 25 + i * 56), ln, font=PROMISE_FONT, fill=PAPER)
+    if HEADLINES[idx] is not None:       # shown from the very first frame, no pop-in
+        hl = HEADLINES[idx]
+        fr.alpha_composite(hl, (int(W / 2 - hl.width / 2), L['headline_y']))
     if LABELS[idx] is not None and lt > 0.25:
         fr.alpha_composite(pop(LABELS[idx], back_out((lt - 0.25) / 0.35)), LABEL_POS)
     for cs, ce, text, answer in CAPS:
