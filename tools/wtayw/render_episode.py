@@ -47,6 +47,11 @@ LAYOUTS = {
 TRANSITION = 0.32
 MUSIC_VOLUME = 0.13
 TAIL = 1.6
+# The channel's answer sound plays just before the answer line, in every episode.
+ANSWER_SOUND = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'brand',
+                            'wait-they-asked-you-what', 'sounds', 'answer-C-bloop-bell.wav')
+ANSWER_SOUND_VOLUME = 0.35
+ANSWER_SOUND_LEAD = 0.35   # seconds before the answer caption appears
 PROMISE = ['Big kid questions.', 'Short answers you can actually use.']
 # trims lead/tail silence and shortens long pauses inside a line to ~0.42 s
 VO_CLEAN = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,'
@@ -132,6 +137,12 @@ for lid, c in cues.items():
     for i, x in enumerate(chunks):
         end = c['start'] + bounds[i + 1] + (0.25 if i == len(chunks) - 1 else 0)
         CAPS.append((c['start'] + bounds[i], end, x, ans_from is not None and i >= ans_from))
+
+# the answer sound: set "answer_sound": null in the episode JSON to leave it out
+ANSWER_T = next((cs for cs, ce, text, answer in CAPS if answer), None)
+_snd = EP.get('answer_sound', ANSWER_SOUND)
+ANSWER_FILE = (os.path.join(os.path.dirname(os.path.abspath(args.episode)), _snd)
+               if _snd and not os.path.isabs(_snd) and _snd != ANSWER_SOUND else _snd)
 
 SC = []
 for s in EP['scenes']:
@@ -348,6 +359,15 @@ def build_audio(path):
         mix.append('[mus]')
     else:
         print('note: no music.wav in the work folder; rendering without a music bed')
+    if ANSWER_FILE and ANSWER_T is not None:
+        if os.path.exists(ANSWER_FILE):
+            ms = int(max(0.0, ANSWER_T - ANSWER_SOUND_LEAD) * 1000)
+            inputs += ['-i', ANSWER_FILE]
+            filt.append(f'[{sum(1 for x in inputs if x == "-i") - 1}:a]aformat=channel_layouts=mono,'
+                        f'adelay={ms}|{ms},volume={ANSWER_SOUND_VOLUME},apad=whole_dur={TOTAL}[ans]')
+            mix.append('[ans]')
+        else:
+            print(f'note: answer sound not found at {ANSWER_FILE}; rendering without it')
     filt.append(f'{"".join(mix)}amix=inputs={len(mix)}:normalize=0,alimiter=limit=0.95,'
                 'aformat=sample_rates=44100:channel_layouts=stereo[out]')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', ';'.join(filt), '-map', '[out]',

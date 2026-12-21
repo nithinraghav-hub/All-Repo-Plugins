@@ -6,7 +6,7 @@
 - **Short Reel, 25–35 s** (about 70–90 spoken words): the main growth format for Instagram Reels, YouTube Shorts and Facebook Reels. Beats are in "The short Reel" below.
 - **Full episode, 90–120 s** (about 240–300 words): for YouTube (16:9) and the Facebook feed (4:5), with the legend, the olden days and all the fun facts.
 
-Both cuts **open with the question** and **end by asking viewers to send it**. Sends matter most for reaching new people on Instagram; the ask to follow goes in the caption. A silent cut-paper mascot holding the question bubble is planned for later, once the short Reel is proven; until then, no characters.
+Both cuts **open with the question** and **end by asking viewers to send it**. Sends matter most for reaching new people on Instagram; the ask to follow goes in the caption. **The mascot** (chosen 2026-12-21): the Question Creature (`characters/mascot.png`), a round tomato-red cut-paper creature with a question-mark tail. It never speaks; Benji stays the only voice. It holds the question card in the first frame, reacts at the big moment (amazed, confused, laughing), and holds up the answer card at the end. **The answer sound** (chosen the same day): `sounds/answer-C-bloop-bell.wav`, an upward bloop and a bell, which the renderer plays just before the answer line in every video.
 **Voice:** one narrator (Higgsfield preset "Benji"), speaking straight to the viewer as a monologue. The viewer is the parent who got the big question today and couldn't answer it; we're the ones learning. No characters, no speaker names, no acting out a stumped parent ("Um", "No way"). Rhetorical questions are fine when the narrator answers them ("Is that true? Probably just a legend." / "How hot do you think it is?").
 
 ## The short Reel (25–35 s, in this order)
@@ -39,6 +39,7 @@ Both cuts **open with the question** and **end by asking viewers to send it**. S
 - **One idea per line**, so it can be animated beat by beat.
 - **The repeatable answer** (beat 7) must stand on its own in one or two sentences. That's what the parent actually takes away.
 - **Visual style:** original cartoon illustration and everyday objects, following whichever identity direction is chosen. No live action.
+- **The mascot appears in at least three pictures:** the question (frame 1), the big moment, and the answer card. Pass its job (`61acd637-ed1d-484f-b698-643bd8d60579`) as an image reference with the A1 logo, and start the prompt with "The exact same round tomato-red paper creature with a question-mark tail as the reference…". It's the only character: no people as main characters, and it never has a speech bubble with words.
 
 ## On-screen labels
 - Use: "The olden days", "Step 1–4", "Fun fact #1–3".
@@ -63,6 +64,7 @@ Set by the approved episode 001 (v2), with the two-cut change of 2026-12-21. Cha
 | Captions | Every spoken phrase, no speaker names, Nunito ExtraBold on a torn-paper card that ends at y = 1520, so the bottom ~400 px (under the app's buttons and description text) holds only plain paper. The repeatable answer (beat 7) is shown in larger tomato-red text. |
 | Labels | Mustard paper scrap, top-left below the app header: "The olden days", "Step 1–4", "Fun fact #1–3". Nothing else. |
 | Motion | Slow push-in and push-out on each still. Each new scene slides up like a sheet of paper (0.32 s) with a soft swish. Logo pops in on the title card. The end card shows the logo, a Follow • Like • Subscribe button and the brand promise. |
+| Answer sound | `sounds/answer-C-bloop-bell.wav` at 0.35 volume, starting 0.35 s before the answer caption. Set `"answer_sound": null` in an episode JSON to leave it out. |
 | Music | A quiet instrumental bed (ElevenLabs Music v2.5 through Higgsfield, about 17 credits): playful detective underscore, under the voice at 0.13 volume. Reusing the episode 001 bed is fine. |
 | Loudness | The final file is normalised to about −14 LUFS. |
 | Budget | About 60 credits for a topic made in both cuts: about 16 voice lines, about 15 images, music. A short Reel made on its own: about 15–20 credits (6–8 images, 6–8 voice lines, reused music). |

@@ -2,6 +2,7 @@
 
 **Topic group:** Kitchen & Home
 **Status:** draft script, waiting for the creator's approval. Nothing has been generated yet.
+**Mascot and sound:** the Question Creature appears silently in the question, big-moment and answer pictures; the bloop-and-bell answer sound plays just before the answer line.
 **Cuts:** a 25–35 s Reel (Instagram Reels, YouTube Shorts, Facebook Reels) and the full episode (YouTube 16:9, Facebook feed 4:5), from the same pictures, voice and music.
 
 ---
@@ -21,16 +22,16 @@ Each one is said while the question is on screen in the first frame. Post one as
 
 | # | Beat | Spoken (Benji) | Picture | Label |
 |---|---|---|---|---|
-| 1 | Question | Your kid just asked: why does popcorn pop? Here's what to say. | A bowl of popcorn with one kernel mid-pop; the question in big type on a paper card | — |
+| 1 | Question | Your kid just asked: why does popcorn pop? Here's what to say. | The mascot holding up the question card beside a bowl of popcorn, one kernel mid-pop | — |
 | 2 | Twist | The secret is a tiny drop of water. | Cut-away of one kernel: a tiny water drop inside a tough shell | — |
 | 3 | Step 1 | Heat turns that water into steam. | Kernel in a pan, wavy heat lines, steam swirling inside | Step 1 |
-| 4 | Step 2 | The steam pushes harder and harder, until… POP! | The shell bulging, then cracking open | Step 2 |
+| 4 | Step 2 | The steam pushes harder and harder, until… POP! | The shell bulging and cracking; the mascot peeking from behind the pan, eyes wide | Step 2 |
 | 5 | Step 3 | The shell bursts, and the soft inside puffs into fluffy white foam. | A white popcorn cloud bursting out of the split kernel | Step 3 |
-| 6 | Wow fact | And that pop sound? It's not the shell cracking. It's the steam rushing out! | A puff of steam escaping with sound lines | Fun fact! |
-| 7 | Answer | So tell them: water inside turns to steam, and the steam bursts the kernel inside out. | The answer card, in big tomato-red type | — |
-| 8 | Send it | Now you know. Go tell them. Send this to a parent whose kid won't stop asking why. | The same bowl as frame 1, so the Reel loops | — |
+| 6 | Wow fact | And that pop sound? It's not the shell cracking. It's the steam rushing out! | A puff of steam escaping with sound lines; the mascot covering its ears and laughing | Fun fact! |
+| 7 | Answer | So tell them: water inside turns to steam, and the steam bursts the kernel inside out. | The mascot holding up the answer card, proud; the answer sound plays as it appears | — |
+| 8 | Send it | Now you know. Go tell them. Send this to a parent whose kid won't stop asking why. | Frame 1 again (mascot, question card, popcorn), so the Reel loops | — |
 
-**Pictures:** 7 (frame 8 reuses frame 1). **Voice lines:** 8. **Music:** the episode 001 bed, reused as the channel's sound.
+**Pictures:** 7 (frame 8 reuses frame 1). The Question Creature mascot appears in 4 of them. **Voice lines:** 8. **Music:** the episode 001 bed, reused as the channel's sound.
 **Estimated cost:** about 7 credits for pictures and 8–10 for voice, including two re-takes. About 15–17 in total.
 
 ---
@@ -39,19 +40,19 @@ Each one is said while the question is on screen in the first frame. Post one as
 
 | # | Beat | Spoken (Benji) | Picture | Label |
 |---|---|---|---|---|
-| 1 | Question | Your kid just asked: why does popcorn pop? And you didn't quite know the answer. Don't worry, let's find out together. | Same as Reel frame 1 | — |
+| 1 | Question | Your kid just asked: why does popcorn pop? And you didn't quite know the answer. Don't worry, let's find out together. | Same as Reel frame 1 (the mascot with the question card) | — |
 | 2 | Sting | Wait… they asked you WHAT?! | Title card with the logo | — |
 | 3 | Olden days | Nobody knows who popped the very first corn. But scientists digging in Peru, in South America, found corn cobs of a popping kind about six thousand seven hundred years old. | Archaeologists brushing ancient corn cobs out of sand | The olden days |
 | 4 | The accident | And microwave popcorn? That started by accident. In 1945, an engineer working next to a radar machine noticed the snack bar in his pocket had melted. So he tried some corn kernels… and they popped! | A 1940s lab, a melting snack bar, kernels popping near a machine (no real person's likeness) | — |
 | 5 | Today | Here's how every kernel pops. | Close-up of one kernel | — |
 | 6 | Step 1 | Each kernel holds a tiny drop of water, locked inside a super-tough shell. | Kernel cut-away | Step 1 |
 | 7 | Step 2 | Heat turns that water into steam, and the steam pushes and pushes, about ten times harder than the air around you. | Steam swirling inside a bulging kernel | Step 2 |
-| 8 | Step 3 | At about one hundred and eighty degrees Celsius, the shell can't hold on any more. It bursts! | The shell splitting | Step 3 |
+| 8 | Step 3 | At about one hundred and eighty degrees Celsius, the shell can't hold on any more. It bursts! | The shell splitting; the mascot jumping back, amazed | Step 3 |
 | 9 | Step 4 | The soft starch inside puffs up into a fluffy white foam, then cools into the popcorn we eat. | A popcorn cloud | Step 4 |
 | 10 | Fun fact 1 | Fun fact! The pop sound isn't the shell cracking. It's the steam rushing out. | Steam puff with sound lines | Fun fact #1 |
 | 11 | Fun fact 2 | Fun fact! Popcorn jumps. A little leg of puffed starch pushes on the pan, like a gymnast springing off the floor. | A kernel leaping, with a gymnast beside it | Fun fact #2 |
 | 12 | Fun fact 3 | Fun fact! Corn on the cob won't pop. Its shell is too leaky, so the steam escapes. | A corn cob next to popcorn kernels, steam leaking from a kernel | Fun fact #3 |
-| 13 | Answer | So now you know how to tell your little scientist. Popcorn pops because the water inside turns to steam, the steam bursts the shell, and the soft inside puffs up into fluffy foam. | Answer card | — |
+| 13 | Answer | So now you know how to tell your little scientist. Popcorn pops because the water inside turns to steam, the steam bursts the shell, and the soft inside puffs up into fluffy foam. | The mascot holding up the answer card; the answer sound plays | — |
 | 14 | Send it | Now you know. Go tell them. Send this to a parent whose kid won't stop asking why. | End card | — |
 
 **Extra for the full episode:** about 8 more pictures, 7 more voice lines, and about 16 pictures redrawn at 16:9 for YouTube.
