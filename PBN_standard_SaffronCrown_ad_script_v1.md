@@ -26,7 +26,7 @@ Captions sit in the middle third, clear of the Reels and Shorts buttons.
 | 6 | 13.5–16 s | She sips tea, music on, shoulders down; the phone still face-down. | Muse | My phone? Haven't touched it. |
 | 7 | 16–19 s | **Reveal:** the finished Saffron Crown framed on a living-room wall, slow push-in. | Ours | I painted this. |
 | 8 | 19–21.5 s | A friend walks in, stops, looks at the wall (painting off-frame), eyebrows up. | Muse | "Wait… YOU painted that?" |
-| 9 | 21.5–26 s | **End card** on cream: ToyGenie logo · Saffron Crown framed · **"Your calm, screen-free hour."** · ✦ 50 × 40 cm numbered canvas ✦ Matched paints & 3 brushes included ✦ Kit only or framed · button **Shop Saffron Crown at toygenie.com.au** | Ours | — |
+| 9 | 21.5–26 s | **End card** on cream: ToyGenie logo · Saffron Crown framed · **"Your calm, screen-free hour."** · ✦ 50 × 40 cm numbered canvas ✦ Matched paints & 3 brushes included ✦ Kit only or framed · button **Shop Paint by Numbers at toygenie.com.au** | Ours | — |
 
 **Music:** a new warm, mellow acoustic or neo-soul instrumental, no vocals (ElevenLabs).
 
