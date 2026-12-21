@@ -60,7 +60,7 @@ What's the hardest "why" question your kid has asked this week?
 
 ## YouTube Shorts
 
-**Title** (68 characters)
+**Title** (64 characters)
 ```
 Why Does Popcorn Pop? 🍿 Explained for Kids in 30 Seconds #Shorts
 ```
