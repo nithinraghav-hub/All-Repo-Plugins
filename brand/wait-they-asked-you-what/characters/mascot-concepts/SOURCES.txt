@@ -3,3 +3,6 @@ Mascot concepts, 2026-12-21. Higgsfield gpt_image_2_6, 4:5, about 1 credit each.
 2-question-creature.png job 61acd637-ed1d-484f-b698-643bd8d60579  (reference: A1 logo)
 3-octopus.png           job f6d64dd8-30a2-4cc6-a823-60078ae2e0e5  (reference: A1 logo)
 Pass the chosen job as a reference to draw new poses of the same character.
+4-goat-kid.png             job ab904ef9-80ad-47f8-9e0e-2ef3b04708d3  (reference: A1 logo)
+5-goat-professor.png       job bf98b6e6-8f4a-4ded-b1af-375235690456  (reference: A1 logo)
+6-goat-question-horns.png  job b74b36c5-2989-4b30-8712-c0c05dc385b6  (reference: A1 logo)
