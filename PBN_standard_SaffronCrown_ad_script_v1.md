@@ -55,3 +55,5 @@ Re-rolling a clip that comes out wrong costs about 5 credits each, and I'll ask 
 - Every frame of the artwork comes from the real Saffron Crown file: numbered outline, 25/50/75/100% fill stages, framed on the wall at realistic 50 × 40 cm scale.
 - The drawn paint pots were replaced with a photoreal top-down pot set in Saffron Crown colours after feedback.
 - Outputs (26.3 s, H.264 + AAC 48 kHz): 9:16 Reels-safe 1080×1920, 4:5 1080×1350, square 1080×1080. Kept in the scratchpad, not committed.
+- Meta (21 Dec): new ad **TG_Sale_Ads_PBN_SaffronCrown_Video_v1** (120247907122120138) in ad set TG_Sale_Custom_Gifting (campaign TG_Sale), creative 1245618884484037. The 9:16 video (1532637452109075) runs in FB/IG Stories and Reels; the 4:5 video (1032161446616179) runs everywhere else. Link: /collections/genie-canvas, Shop Now, utm_content=pbn_saffron_v1. Published ACTIVE; in Meta review. No budget change.
+- Shopify Files: gid://shopify/Video/47669363179738 (9:16), gid://shopify/Video/47669363212506 (4:5).
