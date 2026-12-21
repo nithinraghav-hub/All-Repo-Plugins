@@ -26,7 +26,7 @@ Send this to a parent whose kid won't stop asking why. Follow for a new answer e
 - **Audio:** original audio (keep it; it's indexed and counts as original content).
 - **Alt text:** Cartoon paper creature with a question-mark tail points at a kernel popping out of a bowl of popcorn. The video explains that water inside each kernel turns to steam, the steam bursts the shell, and the starch puffs into foam.
 - **Pin a first comment:** Which do you think is louder: the shell cracking or the steam escaping? 🤔 (Answer's in the video!)
-- **Trial Reels:** test hooks B and C (below) as Trial Reels once they're voiced.
+- **Trial Reels:** post hooks B and C (below) as Trial Reels.
 
 ---
 
@@ -92,8 +92,8 @@ Sources: Purdue University (popcorn moisture and hull); Virot & Ponomarenko, Jou
 | | Spoken first line | Status |
 |---|---|---|
 | A | Your kid just asked: why does popcorn pop? Here's what to say. | In the posted Reel |
-| B | Every kid asks this, and almost no grown-up knows: why does popcorn pop? | Not voiced yet (about 1 credit plus a re-render) |
-| C | Bet you can't answer this one: why does popcorn pop? | Not voiced yet (about 1 credit plus a re-render) |
+| B | Every kid asks this, and almost no grown-up knows: why does popcorn pop? | `003-why-does-popcorn-pop-reel-hookB.mp4` |
+| C | Bet you can't answer this one: why does popcorn pop? | `003-why-does-popcorn-pop-reel-hookC.mp4` |
 
 ---
 

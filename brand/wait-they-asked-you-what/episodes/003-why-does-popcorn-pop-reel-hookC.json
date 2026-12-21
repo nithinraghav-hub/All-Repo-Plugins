@@ -1,0 +1,165 @@
+{
+ "id": "003",
+ "slug": "why-does-popcorn-pop-reel-hookC",
+ "title": "Why does popcorn pop?",
+ "cut": "reel",
+ "assets_dir": "003-assets",
+ "voice": {
+  "model": "seed_audio",
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji"
+ },
+ "music": {
+  "reuse": "episode 001 music bed (the channel's music)"
+ },
+ "mascot_job": "cb41b751-0aa0-4338-a3e8-ecd1cfa5edec",
+ "style_job": "476af51c-ce09-48e9-9595-d4fd0000ede5",
+ "hooks": {
+  "A": "Your kid just asked: why does popcorn pop? Here's what to say.",
+  "B": "Every kid asks this, and almost no grown-up knows: why does popcorn pop?",
+  "C": "Bet you can't answer this one: why does popcorn pop?"
+ },
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.15,
+   "tts": "Bet you can't answer this one: why does popcorn pop?",
+   "captions": [
+    "Bet you can't answer this one:",
+    "Why does popcorn pop?"
+   ]
+  },
+  {
+   "id": "02",
+   "gap": 0.2,
+   "tts": "The secret is a tiny drop of water.",
+   "captions": [
+    "The secret is a tiny drop of water."
+   ]
+  },
+  {
+   "id": "03",
+   "gap": 0.15,
+   "tts": "Heat turns that water into steam.",
+   "captions": [
+    "Heat turns that water into steam."
+   ]
+  },
+  {
+   "id": "04",
+   "gap": 0.15,
+   "tts": "The steam pushes harder and harder, until... POP!",
+   "captions": [
+    "The steam pushes harder and harder,",
+    "until… POP!"
+   ]
+  },
+  {
+   "id": "05",
+   "gap": 0.15,
+   "tts": "The shell bursts, and the soft inside puffs into fluffy white foam.",
+   "captions": [
+    "The shell bursts,",
+    "and the soft inside puffs into fluffy white foam."
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.25,
+   "tts": "And that pop sound? It's not the shell cracking. It's the steam rushing out!",
+   "captions": [
+    "And that pop sound?",
+    "It's not the shell cracking.",
+    "It's the steam rushing out!"
+   ]
+  },
+  {
+   "id": "07",
+   "gap": 0.35,
+   "tts": "So tell them: water inside turns to steam, and the steam bursts the kernel inside out.",
+   "captions": [
+    "So tell them:",
+    "water inside turns to steam,",
+    "and the steam bursts the kernel inside out."
+   ],
+   "answer_from": 1
+  },
+  {
+   "id": "08",
+   "gap": 0.3,
+   "tts": "Now you know. Go tell them. Send this to a parent whose kid won't stop asking why.",
+   "captions": [
+    "Now you know. Go tell them.",
+    "Send this to a parent",
+    "whose kid won't stop asking why."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "01-question.jpg",
+   "cue": "start",
+   "headline": "Why does popcorn pop?",
+   "mascot": true,
+   "image_prompt": "The exact same round tomato-red paper creature with a question-mark tail as the first reference image (mustard feet, mustard cheek dots, big round eyes). It sits on a wooden kitchen table beside a big paper bowl of fluffy popcorn, looking up with wide curious eyes and pointing at one kernel popping in mid-air above the bowl. The top third of the picture is plain empty cream paper. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "02-water-drop.jpg",
+   "cue": "02",
+   "image_prompt": "One giant corn kernel cut in half like a friendly diagram: a tough golden-mustard shell, soft white starch inside, and one small shiny blue water drop glowing in the very centre. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "03-heat.jpg",
+   "cue": "03",
+   "label": [
+    "STEP 1",
+    "Heat"
+   ],
+   "image_prompt": "A single golden corn kernel sitting in a navy paper pan over tomato and mustard cut-paper flames, wavy heat lines rising; the kernel is drawn see-through and swirls of white steam spin inside it. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "04-pop.jpg",
+   "cue": "04",
+   "label": [
+    "STEP 2",
+    "Steam pushes"
+   ],
+   "mascot": true,
+   "image_prompt": "The exact same round tomato-red paper creature with a question-mark tail as the first reference image (mustard feet, mustard cheek dots, big round eyes). It peeks over the rim of a navy paper pan with huge amazed eyes as a golden kernel in the pan bulges and cracks open with a bright mustard starburst. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "05-foam.jpg",
+   "cue": "05",
+   "label": [
+    "STEP 3",
+    "Puff!"
+   ],
+   "image_prompt": "A big fluffy white popcorn cloud bursting out of a split golden kernel, little paper puffs of white starch flying outwards, a joyful explosion on a cream background. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "06-sound.jpg",
+   "cue": "06",
+   "label": [
+    "FUN FACT",
+    "The pop sound"
+   ],
+   "mascot": true,
+   "image_prompt": "The exact same round tomato-red paper creature with a question-mark tail as the first reference image (mustard feet, mustard cheek dots, big round eyes). It stands beside one big fluffy popped popcorn that has a small puff of white steam escaping, with curved sound lines around it; the creature covers its ears with its hands and laughs. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "07-answer.jpg",
+   "cue": "07",
+   "mascot": true,
+   "image_prompt": "The exact same round tomato-red paper creature with a question-mark tail as the first reference image (mustard feet, mustard cheek dots, big round eyes). It stands proudly on a kitchen table hugging a big paper bowl of popcorn, giving a happy thumbs up, popcorn pieces bouncing around it like confetti. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "01-question.jpg",
+   "cue": "08",
+   "headline": "Why does popcorn pop?"
+  }
+ ],
+ "voice_tempo": 1.12,
+ "tail": 1.0,
+ "hook": "C"
+}
