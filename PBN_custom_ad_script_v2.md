@@ -72,6 +72,12 @@ You approved "Swap, keep pet": the pet portrait stays in the Meta cut.
 - The ad kept its ID, so its history and spend stay together. After publishing it went back into Meta review (IN_PROCESS); the old version keeps delivering until the new one is approved.
 - AI disclosure (self_ai_disclosure) was left unset, as on earlier creatives. It only matters where AI-labelling rules apply (EU, India, Taiwan, California, New York), not in Australia.
 
+### Update 21 Dec 2026: Reels-safe vertical
+
+The original vertical's bottom captions and end-card button sat under the Reels/Stories overlay, including Meta's Shop Now button. A Reels-safe vertical (captions and end card moved into the clear middle area, audio at 48 kHz) replaced it.
+- Shopify Files: https://cdn.shopify.com/videos/c/o/v/552087d08c1a44dcb7038ba03435a36f.mp4 (gid://shopify/Video/47668917403866).
+- Meta video 29688633957465673. New creative **1206108622204882**, "TG_PBN_CustomPaintByNumbers_v2b (9x16 ReelsSafe + 4x5 Feed)", now on ad 120247738848020138. The 4:5 fallback, copy, link and UTM tags are unchanged. The previous creative was 1175089548246681.
+
 ## Website (20 Dec 2026)
 
 - Homepage "Paint by Numbers" tile (genie-canvas collection, metafield custom.card_video) now plays a new 10 s silent square loop cut from the v2 ad, with no captions: photo, then numbered outline, then 25–100% painted, then the family painting together, then the framed painting on the wall.
