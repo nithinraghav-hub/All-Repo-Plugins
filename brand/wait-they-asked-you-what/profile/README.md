@@ -4,6 +4,7 @@
 |---|---|---|
 | `profile-picture-mascot.png` | 1024×1024 | Profile picture on YouTube, Instagram and Facebook (each crops it to a circle; everything sits inside the circle). No text, so it reads at small sizes. |
 | `logo-square-mascot.png` | 1024×1024 | The full logo with the mascot: link page, posts, collab pitches, watermark-free brand image. Too detailed for a profile picture. |
+| `logo-square-mascot.jpg` | 1024×1024, 520 KB | The same logo under 1 MB, for uploads with a size limit. |
 | `youtube-banner-mascot.jpg` | 2560×1440 | YouTube banner: the A3 banner's strip at 78% size with the mascot beside it, all inside the 1546×423 area that phones, computers and TVs all show. |
 | `facebook-cover-mascot.jpg` | 2688×1152 | Facebook cover: the A4 cover with the mascot in place of the magnifying glass, scaled to 84% so everything sits inside the area both phones (centre 2048 px wide) and computers (centre 1022 px tall) show. |
 
