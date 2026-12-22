@@ -23,6 +23,7 @@ Send this to a parent whose kid won't stop asking why. Follow for a new answer e
 ```
 
 - **Cover text (first frame):** WHY DOES POPCORN POP?
+- **Cover image:** one per hook in `003-thumbnails/` (A for the main post, B and C for the Trial Reels).
 - **Audio:** original audio (keep it; it's indexed and counts as original content).
 - **Alt text:** Cartoon paper creature with a question-mark tail points at a kernel popping out of a bowl of popcorn. The video explains that water inside each kernel turns to steam, the steam bursts the shell, and the starch puffs into foam.
 - **Pin a first comment:** Which do you think is louder: the shell cracking or the steam escaping? 🤔 (Answer's in the video!)
