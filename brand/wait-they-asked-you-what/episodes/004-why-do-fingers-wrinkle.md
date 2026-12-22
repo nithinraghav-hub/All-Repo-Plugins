@@ -1,7 +1,7 @@
 # 004 — Why do fingers wrinkle in the bath?
 
 **Topic group:** My Body
-**Status:** draft Reel script, waiting for the creator's approval. Nothing has been generated yet.
+**Status:** Reel generated 2026-12-22: `004-why-do-fingers-wrinkle-reel.mp4` (31.2 s). See `004-production.md`.
 **New in this Reel:** a **head fake** straight after the question (the common wrong answer, named once and knocked down) and a **rehook** ("But here's the weird part…") before the fun fact. Both come from the storytelling-loop discussion on 2026-12-22. The wrong idea is said once only, and the answer line gives just the real answer, so kids remember the truth and not the myth.
 **Mascot and sound:** the Question Creature appears silently in the question, fun-fact and answer pictures; the bloop-and-bell answer sound plays just before the answer line.
 
