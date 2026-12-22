@@ -1,0 +1,165 @@
+{
+ "id": "004",
+ "slug": "why-do-fingers-wrinkle-reel-hookB",
+ "title": "Why do fingers wrinkle in the bath?",
+ "cut": "reel",
+ "assets_dir": "004-assets",
+ "voice": {
+  "model": "seed_audio",
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji"
+ },
+ "music": {
+  "reuse": "episode 001 music bed (the channel's music)"
+ },
+ "mascot_job": "cb41b751-0aa0-4338-a3e8-ecd1cfa5edec",
+ "style_job": "476af51c-ce09-48e9-9595-d4fd0000ede5",
+ "hooks": {
+  "A": "Your kid asked: why do fingers wrinkle in the bath?",
+  "B": "You've been answering this one wrong: why do fingers wrinkle in the bath?",
+  "C": "Bet you can't answer this one: why do fingers wrinkle in the bath?"
+ },
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.15,
+   "tts": "You've been answering this one wrong: why do fingers wrinkle in the bath?",
+   "captions": [
+    "You've been answering this one wrong:",
+    "Why do fingers wrinkle in the bath?"
+   ]
+  },
+  {
+   "id": "02",
+   "gap": 0.2,
+   "tts": "You'd think skin soaks up water like a sponge. Nope! Your nerves do it.",
+   "captions": [
+    "You'd think skin soaks up water",
+    "like a sponge.",
+    "Nope! Your nerves do it."
+   ]
+  },
+  {
+   "id": "03",
+   "gap": 0.15,
+   "tts": "Nerves in your fingertips feel the water.",
+   "captions": [
+    "Nerves in your fingertips feel the water."
+   ]
+  },
+  {
+   "id": "04",
+   "gap": 0.15,
+   "tts": "They tell tiny blood vessels to squeeze.",
+   "captions": [
+    "They tell tiny blood vessels to squeeze."
+   ]
+  },
+  {
+   "id": "05",
+   "gap": 0.2,
+   "tts": "The fingertips shrink, and the skin crinkles up!",
+   "captions": [
+    "The fingertips shrink,",
+    "and the skin crinkles up!"
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.25,
+   "tts": "But here's the weird part: wrinkles may help you grip wet things, like the bumps on your shoes!",
+   "captions": [
+    "But here's the weird part:",
+    "wrinkles may help you grip wet things,",
+    "like the bumps on your shoes!"
+   ]
+  },
+  {
+   "id": "07",
+   "gap": 0.35,
+   "tts": "So tell them: their nerves make the fingertips shrink, so the skin crinkles.",
+   "captions": [
+    "So tell them:",
+    "their nerves make the fingertips shrink,",
+    "so the skin crinkles."
+   ],
+   "answer_from": 1
+  },
+  {
+   "id": "08",
+   "gap": 0.3,
+   "tts": "Now you know. Go tell them. Send this to a parent whose kid won't stop asking why.",
+   "captions": [
+    "Now you know. Go tell them.",
+    "Send this to a parent",
+    "whose kid won't stop asking why."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "image": "01-question.jpg",
+   "cue": "start",
+   "headline": "Why do fingers wrinkle?",
+   "mascot": true,
+   "image_prompt": "The exact same round tomato-red paper creature with a question-mark tail as the first reference image (mustard feet, mustard cheek dots, big round eyes). It sits in a white paper bathtub full of cream-and-white paper bubbles, holding both hands up in front of its face and staring at its own wrinkly, crinkled fingertips with a puzzled, curious look. A mustard rubber duck floats beside it. Its hands hold nothing. The top third of the picture is plain empty cream paper. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "02-sponge.jpg",
+   "cue": "02",
+   "image_prompt": "A dripping mustard-yellow kitchen sponge soaking up a puddle of blue paper water, with a big bold tomato-red cut-paper X laid over it, as if to say this idea is wrong. Simple, centred, lots of cream space around it. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "03-nerves.jpg",
+   "cue": "03",
+   "label": [
+    "STEP 1",
+    "Nerves"
+   ],
+   "image_prompt": "A giant friendly diagram of one fingertip dipped in blue paper water, drawn as a cut-away: a navy nerve line runs up inside the finger and lights up with little mustard sparks, and a tiny cream paper envelope zips along the nerve like a message. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "04-squeeze.jpg",
+   "cue": "04",
+   "label": [
+    "STEP 2",
+    "Squeeze"
+   ],
+   "image_prompt": "Cut-away of the soft pad of a fingertip: under the skin, tiny tomato-red paper blood vessels like little hoses are being squeezed narrower in the middle, with small navy arrows pressing inwards on them. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "05-crinkle.jpg",
+   "cue": "05",
+   "label": [
+    "STEP 3",
+    "Crinkle!"
+   ],
+   "image_prompt": "Two big paper fingertips side by side: on the left a smooth, plump fingertip, on the right the same fingertip a little smaller with the skin folded into deep wavy wrinkles like a raisin, a mustard arrow pointing from left to right. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "06-grip.jpg",
+   "cue": "06",
+   "label": [
+    "FUN FACT",
+    "Better grip?"
+   ],
+   "mascot": true,
+   "image_prompt": "The exact same round tomato-red paper creature with a question-mark tail as the first reference image (mustard feet, mustard cheek dots, big round eyes). It grips a slippery wet pink bar of soap firmly with its wrinkly fingers, looking delighted and surprised that it doesn't slip; drops of blue water fly off the soap. Beside it, the bottom of a navy sneaker turned up to show its chunky grip bumps. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "07-answer.jpg",
+   "cue": "07",
+   "mascot": true,
+   "image_prompt": "The exact same round tomato-red paper creature with a question-mark tail as the first reference image (mustard feet, mustard cheek dots, big round eyes). It stands proudly with a big smile, holding up one hand with crinkled wrinkly fingertips for the viewer to see, other hand on its hip, mustard burst marks around it. Its hands hold nothing. A few paper bubbles float around. Hand-cut paper collage matching the style reference: layered textured card, visible paper fibres, soft layered shadows. Palette ink navy #1F2A44, tomato #E5533D, mustard #F2B33D, cream paper #F6EBD9. Bottom quarter plain cream paper. No words, no letters, no numbers anywhere."
+  },
+  {
+   "image": "01-question.jpg",
+   "cue": "08",
+   "headline": "Why do fingers wrinkle?",
+   "mascot": true
+  }
+ ],
+ "voice_tempo": 1.12,
+ "tail": 1.0
+}

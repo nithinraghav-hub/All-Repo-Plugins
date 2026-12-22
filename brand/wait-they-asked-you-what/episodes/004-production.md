@@ -33,10 +33,17 @@ Benji, 8 lines, `voice_tempo` 1.12. Line 6 ("But here's the weird part…") came
 | 08 | 4abb29b1-f60b-4ad3-92e0-4085f05cda1e |
 
 ## Credits
-About 19: 8 pictures (7 plus the answer redraw) and 11 voice lines (8 plus the garbled take and two re-takes).
+About 21: 8 pictures (7 plus the answer redraw), 11 voice lines for the main Reel (8 plus the garbled take and two re-takes), and 2 for hooks B and C. The covers cost nothing.
 
 ## Not checked
 Pronunciation, pace and tone: a transcript only shows the words are there. Listen once before posting, especially the "Nope!" in line 2, which carries the head fake.
 
 ## Trial Reels
-Hooks B ("You've been answering this one wrong…") and C are in the JSON (`hooks`) but not voiced. Each needs one voice line (about 1 credit) and a re-render.
+Hooks B and C are voiced and rendered. Each copies the main Reel and replaces only line 01; both first lines passed `check_voice.py` and `transcript_check.py` first time, and every line of both films transcribes to the script.
+
+| Hook | File | Voice job | Length |
+|---|---|---|---|
+| B | `004-why-do-fingers-wrinkle-reel-hookB.mp4` (`-hookB.json`) | 717da2be-dc29-45f6-bed6-35c8c68712d2 | 32.0 s, −14.4 LUFS |
+| C | `004-why-do-fingers-wrinkle-reel-hookC.mp4` (`-hookC.json`) | 05929af9-b2ee-4ce9-8144-f6607643c9ea | 32.2 s, −14.1 LUFS |
+
+Covers for all three hooks are in `004-thumbnails/`; captions and posting copy in `004-social-copy.md`.
