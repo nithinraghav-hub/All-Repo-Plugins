@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Timing and sound for an animated puppet episode (no credits used).
+
+  python3 sound.py timeline EPISODE_JSON --work WORK   -> WORK/timeline.json (line and caption times)
+  python3 sound.py mix      EPISODE_JSON --work WORK   -> WORK/mix.wav (voice, effects, answer sound, music)
+
+Needs WORK/vo/<line>.wav, WORK/music.wav, and VoiceStudio on port 3900 for the timeline.
+Effects are listed in the episode JSON: "sfx": [["pop", "02", 1, 0.2, 0.5], ...]
+(name, line, caption index, offset in seconds, volume).
+"""
+import argparse, json, os, re, subprocess
+import numpy as np
+from scipy.io import wavfile
+from scipy.signal import butter, lfilter
+HERE = os.path.dirname(os.path.abspath(__file__))
+ANSWER = os.path.join(HERE, '../../../brand/wait-they-asked-you-what/sounds/answer-C-bloop-bell.wav')
+SR = 44100
+CLEAN = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,'
+         'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,'
+         'silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.42')
+ap = argparse.ArgumentParser()
+ap.add_argument('cmd', choices=['timeline', 'mix']); ap.add_argument('episode'); ap.add_argument('--work', required=True)
+a = ap.parse_args(); ep = json.load(open(a.episode)); W = a.work
+words = lambda s: re.findall(r"[a-z0-9']+", s.lower().replace('’', "'"))
+
+def load(p):
+    raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'])
+    return np.frombuffer(raw, np.float32).astype(float)
+
+def timeline():
+    os.makedirs(f'{W}/vo/clean', exist_ok=True); t = 0; lines = {}; caps = []
+    for ln in ep['lines']:
+        src, dst = f"{W}/vo/{ln['id']}.wav", f"{W}/vo/clean/{ln['id']}.wav"
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', CLEAN + f",atempo={ep.get('voice_tempo', 1)}", '-ar', str(SR), '-ac', '1', dst], check=True)
+        dur = len(load(dst)) / SR; t += ln['gap']
+        r = json.loads(subprocess.check_output(['curl', '-s', 'localhost:3900/v1/audio/transcriptions', '-F', f'file=@{dst}', '-F',
+            'model=Systran/faster-whisper-small', '-F', 'language=en', '-F', 'response_format=verbose_json']))
+        wt = []                                    # a start time for every spoken word, spread inside each heard segment
+        for s in r['segments']:
+            ws = words(s['text']); tot = sum(len(w) + 1 for w in ws); acc = 0
+            for w in ws:
+                wt.append(s['start'] + (s['end'] - s['start']) * acc / tot); acc += len(w) + 1
+        n = 0; starts = []
+        for c in ln['captions']:
+            starts.append(0.0 if n == 0 else wt[min(n, len(wt) - 1)]); n += len(words(c))
+        if n != len(wt): print('note: word count differs on line', ln['id'], n, len(wt))
+        lines[ln['id']] = dict(start=t, end=t + dur, cues=[round(t + s, 3) for s in starts])
+        for i, c in enumerate(ln['captions']):
+            end = t + (starts[i + 1] if i + 1 < len(starts) else dur + .2)
+            caps.append(dict(start=round(t + starts[i], 3), end=round(end, 3), text=c, answer='answer_from' in ln and i >= ln['answer_from']))
+        t += dur
+    tl = dict(total=round(t + ep['tail'], 3), lines=lines, captions=caps)
+    json.dump(tl, open(f'{W}/timeline.json', 'w'), indent=1); print('total', tl['total'])
+    for c in caps: print(f"{c['start']:6.2f} {c['text']}")
+
+rng = np.random.default_rng(5)
+def T(d): return np.arange(int(d * SR)) / SR
+def noise(d, lo, hi):
+    b, g = butter(2, [lo / (SR / 2), hi / (SR / 2)], 'band'); x = lfilter(b, g, rng.standard_normal(int(d * SR))); return x / np.abs(x).max()
+def sweep(d, f0, f1): x = T(d); f = f0 * (f1 / f0) ** (x / d); return np.sin(2 * np.pi * np.cumsum(f) / SR)
+def fx(name):
+    if name == 'pop': x = T(.12); return sweep(.12, 380, 1100) * np.exp(-x * 30)
+    if name == 'unpop': x = T(.12); return sweep(.12, 1000, 300) * np.exp(-x * 28)
+    if name == 'squish': x = T(.32); return (sweep(.32, 260, 120) * .7 + noise(.32, 300, 1400) * .35 * (1 + np.sin(x * 160)) / 2) * np.sin(np.pi * x / .32)
+    if name == 'whoosh': x = T(.38); return noise(.38, 500, 3200) * np.sin(np.pi * x / .38) ** 2 * .7
+    if name == 'slide': x = T(.3); return noise(.3, 1500, 5000) * np.sin(np.pi * x / .3) ** 2 * .45
+    if name == 'click': x = T(.09); y = noise(.09, 1800, 7000) * np.exp(-x * 90); y[int(.045 * SR):] += .7 * y[:len(y) - int(.045 * SR)]; return y
+    if name == 'boing': x = T(.7); return np.sin(2 * np.pi * (190 * x + 6 * np.sin(2 * np.pi * 9 * x) * np.exp(-x * 4))) * np.exp(-x * 5)
+    if name == 'ding': x = T(.9); return (np.sin(2 * np.pi * 1318 * x) + .5 * np.sin(2 * np.pi * 2637 * x)) * np.exp(-x * 6) * .6
+    if name == 'crunch':
+        y = np.zeros(int(.42 * SR))
+        for s in (0, .06, .1, .19, .25, .31):
+            n = noise(.07, 900, 6000) * np.exp(-T(.07) * 60); i = int(s * SR); y[i:i + len(n)] += n * rng.uniform(.5, 1)
+        return y
+    if name == 'scratch': x = T(.36); return noise(.36, 700, 4500) * np.abs(np.sin(2 * np.pi * 5 * x ** 1.3)) * np.exp(-x * 3)
+    if name == 'ghost': x = T(.75); return np.sin(2 * np.pi * np.cumsum(520 + 160 * np.sin(np.pi * x / .75) + 14 * np.sin(2 * np.pi * 7 * x)) / SR) * np.sin(np.pi * x / .75) * .6
+    if name == 'tick': x = T(.05); return np.sin(2 * np.pi * 900 * x) * np.exp(-x * 90)
+    raise SystemExit('unknown effect ' + name)
+
+def mix():
+    tl = json.load(open(f'{W}/timeline.json')); N = int(tl['total'] * SR); out = np.zeros(N)
+    def add(x, t, v):
+        i = max(0, int(t * SR)); x = x[:max(0, N - i)]; out[i:i + len(x)] += x * v
+    for i, l in tl['lines'].items(): add(load(f'{W}/vo/clean/{i}.wav'), l['start'], 1)
+    for n, line, cue, off, vol in ep.get('sfx', []): add(fx(n), tl['lines'][line]['cues'][cue] + off, vol * .5)
+    ans = next((c['start'] for c in tl['captions'] if c['answer']), None)
+    if ans: add(load(ANSWER), ans - .35, .35)
+    m = load(f'{W}/music.wav'); m = np.tile(m, N // len(m) + 1)[:N]; f = int(1.2 * SR); m[-f:] *= np.linspace(1, .35, f)
+    out += m * .13; out = np.tanh(out * 1.05) / 1.05
+    wavfile.write(f'{W}/mix.wav', SR, (np.clip(out, -1, 1) * 32000).astype(np.int16)); print('mix ok', round(np.abs(out).max(), 2))
+timeline() if a.cmd == 'timeline' else mix()

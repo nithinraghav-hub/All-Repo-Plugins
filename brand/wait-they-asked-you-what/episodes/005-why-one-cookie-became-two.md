@@ -1,7 +1,7 @@
 # 005: Why does pressing one eye make you see double?
 
-**Status:** script for the creator's approval (topic suggested by the creator, 2026-12-24). Nothing generated yet.
-**Story shape:** mini mystery, about 50 s.
+**Status:** made as an animated film (topic suggested by the creator, 2026-12-24, who then asked for "an animated video, something less expensive but entertaining"). Animated in code; see `005-production.md`.
+**Story shape:** mini mystery, 55 s.
 **Topic score:** 9/10. Everyone has done it 2 · starts odd 2 · real clues and a late reveal 2 · visible on mute 1 (the blending idea needs a clear picture) · adults want it too 2.
 **Trouble line:** The mascot wants the second cookie, but its hand goes straight through it, and if it can't work out why, it's stuck with one.
 **Title:** Why One Cookie Just Became Two
@@ -20,12 +20,12 @@ Kids copy what they see, so nobody pokes an eye. The mascot is leaning its cheek
 - **Link back to the start:** two fingers appear just as the two cookies did.
 
 ## Timed script
-Times are estimates at Benji's usual pace with `voice_tempo` 1.12.
+Times are the plan from the script stage; the real ones are in `005-audio/timeline.json`. In the film, line 3 shows one mascot shutting each eye in turn, not two panels, and line 10 adds the brain whistling in a thought bubble.
 
 | # | Time | Spoken (Benji) | What moves | Label | Sound |
 |---|---|---|---|---|---|
 | 1 | 0–4 s | You rest your face on your fist, and now there are two cookies. | Mascot slumps on its fist, one eye pushes up, the cookie splits in two | TWO COOKIES? (headline) | soft squish, pop |
-| 2 | 4–8 s | So you grab the extra one. But your hand goes straight through it. | Mascot's hand passes through a see-through cookie | Not there! | whoosh |
+| 2 | 4–8 s | So you grab the extra one. But your hand goes straight through it. Ghost cookie! | Mascot's hand passes through a see-through cookie | Not there! | whoosh |
 | 3 | 8–14 s | Is the squashed eye broken? Close it. One cookie. Close the other one instead. Still one cookie. | Two panels: left eye shut, one cookie; right eye shut, one cookie | One. One. | two clicks |
 | 4 | 14–18 s | So each eye is fine on its own. But open both, and it's two again. | Both eyes open, cookie splits again; mascot throws up its hands | Both open: two | pop |
 | 5 | 18–23 s | That's because each eye takes its own picture, and your brain blends them into one. | Two paper photos slide from the eyes and overlap into one cookie | Two pictures, blended | paper slide |
@@ -68,13 +68,10 @@ Title 4 gives away the reveal. Title 2 is the best search phrase, so it goes in 
 
 "All day" is a simplification: it applies to things well in front of or behind what you're looking at.
 
-## Scenes to draw
-11 pictures, one per line, 9:16, cut-paper style. One continuous place: the mascot at a kitchen table with a plate. Every prompt says no finger or hand touches an eye.
-
 ## Cost
-About 11 pictures and 11 voice lines, music reused: **about 22 credits**, plus a few for redraws.
+11 voice lines: **11 credits**. The pictures, movement, sound effects and music cost none.
 
-## Final check (script stage)
+## Final check
 | Check | Result |
 |---|---|
 | Trouble or odd event in the first 3 s | Pass |
@@ -82,7 +79,7 @@ About 11 pictures and 11 voice lines, music reused: **about 22 credits**, plus a
 | Right story shape, 3–4 clues | Pass |
 | BUT or SO between beats | Pass |
 | Late reveal held back | Pass (line 10) |
-| Clear on mute | Check on the drawn pictures, especially lines 5–7 |
+| Clear on mute | Pass on the drawn frames (headline, labels and captions carry lines 5–7) |
 | Mascot doing something | Pass |
 | No fun-fact list, recap or follow request | Pass (closing line is the creator's exception) |
 | Ending connects to the opening | Pass (cheek back on the fist) |

@@ -1,0 +1,429 @@
+{
+ "id": "005",
+ "slug": "why-one-cookie-became-two",
+ "title": "Why One Cookie Just Became Two",
+ "kind": "animated puppet (tools/wtayw/puppet)",
+ "voice": {
+  "model": "seed_audio",
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji"
+ },
+ "voice_tempo": 1.12,
+ "tail": 0.9,
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.1,
+   "tts": "You rest your face on your fist, and now there are two cookies.",
+   "captions": [
+    "You rest your face on your fist,",
+    "and now there are two cookies."
+   ],
+   "voice_job": "b052a04b-0dcf-42bd-8dfc-1e975e513f69"
+  },
+  {
+   "id": "02",
+   "gap": 0.2,
+   "tts": "So you grab the extra one. But your hand goes straight through it. Ghost cookie!",
+   "captions": [
+    "So you grab the extra one.",
+    "But your hand goes straight through it.",
+    "Ghost cookie!"
+   ],
+   "voice_job": "f244e163-7ebf-468c-8549-76855c9f4867"
+  },
+  {
+   "id": "03",
+   "gap": 0.25,
+   "tts": "Is the squashed eye broken? Close it. One cookie. Close the other one instead. Still one cookie.",
+   "captions": [
+    "Is the squashed eye broken?",
+    "Close it.",
+    "One cookie.",
+    "Close the other one instead.",
+    "Still one cookie."
+   ],
+   "voice_job": "88cdd967-a2ee-432f-83f7-55e17f853f73"
+  },
+  {
+   "id": "04",
+   "gap": 0.2,
+   "tts": "So each eye is fine on its own. But open both, and it's two again.",
+   "captions": [
+    "So each eye is fine on its own.",
+    "But open both,",
+    "and it's two again."
+   ],
+   "voice_job": "6b487362-200d-4966-ad8a-1c3d3a267f71"
+  },
+  {
+   "id": "05",
+   "gap": 0.25,
+   "tts": "That's because each eye takes its own picture, and your brain blends them into one.",
+   "captions": [
+    "That's because each eye",
+    "takes its own picture,",
+    "and your brain blends them into one."
+   ],
+   "voice_job": "762fb3d9-c56d-4969-936f-4128cb01d362"
+  },
+  {
+   "id": "06",
+   "gap": 0.2,
+   "tts": "But that only works if both eyes aim at the same spot. And your fist just pushed one off target.",
+   "captions": [
+    "But that only works",
+    "if both eyes aim at the same spot.",
+    "And your fist",
+    "just pushed one off target."
+   ],
+   "voice_job": "6106ce8a-8bbc-4149-8636-b8b736909612"
+  },
+  {
+   "id": "07",
+   "gap": 0.2,
+   "tts": "So the pictures don't line up, and you get both.",
+   "captions": [
+    "So the pictures don't line up,",
+    "and you get both."
+   ],
+   "voice_job": "a54edc90-4d41-43eb-8da5-3357cab0d946"
+  },
+  {
+   "id": "08",
+   "gap": 0.25,
+   "tts": "Let go, and it's one cookie. Fixed!",
+   "captions": [
+    "Let go,",
+    "and it's one cookie.",
+    "Fixed!"
+   ],
+   "voice_job": "48f3706d-7684-42a1-a5be-2ddea9fea932"
+  },
+  {
+   "id": "09",
+   "gap": 0.45,
+   "tts": "Except, hold up one finger and look past it, at the wall. Don't touch your eyes. Two fingers!",
+   "captions": [
+    "Except,",
+    "hold up one finger",
+    "and look past it,",
+    "at the wall.",
+    "Don't touch your eyes.",
+    "Two fingers!"
+   ],
+   "voice_job": "91a91b88-d2e6-4f4a-8416-64ef3125daec"
+  },
+  {
+   "id": "10",
+   "gap": 0.5,
+   "tts": "You've been seeing double all day. Your brain just never mentioned it.",
+   "captions": [
+    "You've been seeing double all day.",
+    "Your brain just never mentioned it."
+   ],
+   "voice_job": "5a25f035-e77c-4e9d-914d-1f7ea61d0f69",
+   "answer_from": 0
+  },
+  {
+   "id": "11",
+   "gap": 0.35,
+   "tts": "Now you can explain why pressing one eye makes you see double.",
+   "captions": [
+    "Now you can explain",
+    "why pressing one eye makes you see double."
+   ],
+   "voice_job": "80695aa7-d3fb-4d3a-b2ae-64b8ee6ee353"
+  }
+ ],
+ "sfx": [
+  [
+   "squish",
+   "01",
+   0,
+   -0.05,
+   0.7
+  ],
+  [
+   "pop",
+   "01",
+   1,
+   -0.1,
+   0.9
+  ],
+  [
+   "whoosh",
+   "02",
+   0,
+   0.15,
+   0.5
+  ],
+  [
+   "whoosh",
+   "02",
+   1,
+   0.15,
+   0.6
+  ],
+  [
+   "whoosh",
+   "02",
+   1,
+   0.75,
+   0.5
+  ],
+  [
+   "whoosh",
+   "02",
+   1,
+   1.3,
+   0.45
+  ],
+  [
+   "ghost",
+   "02",
+   2,
+   0.35,
+   0.45
+  ],
+  [
+   "squish",
+   "03",
+   1,
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "03",
+   2,
+   0.3,
+   0.3
+  ],
+  [
+   "squish",
+   "03",
+   3,
+   0.1,
+   0.4
+  ],
+  [
+   "ding",
+   "03",
+   4,
+   0.3,
+   0.3
+  ],
+  [
+   "pop",
+   "04",
+   1,
+   0,
+   0.7
+  ],
+  [
+   "boing",
+   "04",
+   2,
+   0.2,
+   0.45
+  ],
+  [
+   "slide",
+   "05",
+   0,
+   -0.2,
+   0.5
+  ],
+  [
+   "click",
+   "05",
+   1,
+   0.1,
+   0.8
+  ],
+  [
+   "click",
+   "05",
+   1,
+   0.4,
+   0.8
+  ],
+  [
+   "slide",
+   "05",
+   2,
+   0.4,
+   0.5
+  ],
+  [
+   "pop",
+   "05",
+   2,
+   0.95,
+   0.7
+  ],
+  [
+   "slide",
+   "06",
+   0,
+   -0.15,
+   0.5
+  ],
+  [
+   "ding",
+   "06",
+   1,
+   0.3,
+   0.3
+  ],
+  [
+   "whoosh",
+   "06",
+   2,
+   0.2,
+   0.5
+  ],
+  [
+   "boing",
+   "06",
+   3,
+   0.1,
+   0.8
+  ],
+  [
+   "slide",
+   "07",
+   0,
+   -0.15,
+   0.5
+  ],
+  [
+   "slide",
+   "07",
+   0,
+   0.4,
+   0.4
+  ],
+  [
+   "slide",
+   "07",
+   0,
+   0.75,
+   0.4
+  ],
+  [
+   "unpop",
+   "07",
+   1,
+   0,
+   0.7
+  ],
+  [
+   "slide",
+   "08",
+   0,
+   -0.15,
+   0.5
+  ],
+  [
+   "unpop",
+   "08",
+   1,
+   0,
+   0.8
+  ],
+  [
+   "crunch",
+   "08",
+   2,
+   -0.15,
+   0.9
+  ],
+  [
+   "scratch",
+   "09",
+   0,
+   -0.1,
+   0.6
+  ],
+  [
+   "pop",
+   "09",
+   1,
+   0,
+   0.6
+  ],
+  [
+   "slide",
+   "09",
+   3,
+   -0.25,
+   0.5
+  ],
+  [
+   "tick",
+   "09",
+   4,
+   0.0,
+   0.8
+  ],
+  [
+   "pop",
+   "09",
+   5,
+   -0.05,
+   0.9
+  ],
+  [
+   "slide",
+   "10",
+   0,
+   -0.3,
+   0.4
+  ],
+  [
+   "pop",
+   "10",
+   0,
+   0.5,
+   0.4
+  ],
+  [
+   "pop",
+   "10",
+   0,
+   0.85,
+   0.4
+  ],
+  [
+   "pop",
+   "10",
+   1,
+   -0.1,
+   0.5
+  ],
+  [
+   "whoosh",
+   "11",
+   0,
+   0,
+   0.3
+  ],
+  [
+   "squish",
+   "11",
+   1,
+   0.8,
+   0.6
+  ],
+  [
+   "pop",
+   "11",
+   1,
+   1.05,
+   0.6
+  ]
+ ]
+}
