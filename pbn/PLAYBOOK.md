@@ -71,7 +71,7 @@ Make at most one seasonal design per week.
 ### 2. Generate the painting with Higgsfield
 - Call `generate_image` with model `gpt_image_2_6`, `aspect_ratio: "5:4"`, `resolution: "2k"`, `quality: "high"` and `use_unlim: false`. The cost is about 2 credits.
 - Always landscape orientation (5:4): portrait was tested and rejected on 2026-12-11.
-- Every prompt is the **category opener** followed by the **common ending**.
+- Every prompt is the **category opener** followed by the **common ending**, then the **PBN style note** from `.claude/skills/pbn-design-optimisation/SKILL.md` (owner, 2026-12-23). Read that skill in full before generating. It adds design rules and checks only: it does not change the openers, the common ending, the dimensions or the products.
 
 **Category openers.** Fill in `<...>`:
 
@@ -108,7 +108,8 @@ Make at most one seasonal design per week.
   - there are duplicated landmarks or animals;
   - there is text, a border or a signature;
   - there is a large, muddy area that would be hard to number.
-- After a rejection, regenerate once with a sharpened prompt. If the second try also fails, stop and notify the owner with the reason. Never upload a rejected image.
+- Then run the **PBN design check** from `.claude/skills/pbn-design-optimisation/SKILL.md` (`python3 pbn/pbn_check.py`, plus the visual score). Accept only a quality score of 90 or more with every check passed.
+- After a rejection, regenerate with one short sentence that fixes what failed. Up to **3 paintings per run** in all (owner, 2026-12-23); if none passes, stop and notify the owner with the scores, reasons and links. Never upload a rejected image.
 
 ### 4. Upscale
 - Call `upscale_image` with the job id, width 2240, height 1792 and `resolution: "4k"`. The cost is 2 credits and the result is about 4096×3291.
@@ -185,8 +186,8 @@ The owner supplied 55 prompts, saved in order in `pbn/prompt_list.json`. A separ
 
 1. **Polish** (part A) any unpolished drafts first, exactly as in part A.
 2. **Find the next prompt:** the lowest `day` whose `<design>` has no PrintKK design yet. List designs with `GET /api/v1/design/page` (page through all) and match on the **base name** `<design> - Paint by Numbers Kit - 50x40 cm`, ignoring any "(Framed)" or "(Kit only)" ending and case. A design counts as existing if any design has that base name. When the owner combines a pair in PrintKK, they rename the combined design to the base name (no "(Framed)"), because it covers both; the Framed kit / Kit only difference stays in the variants (owner, 2026-12-13). So the uncombined pair looks like `... (Framed)` + `... (Kit only)` and the combined one has the plain base name. Ignore designs named "DELETE ME". If all 55 exist, make nothing, and tell the owner the list is finished.
-3. **Generate** with `generate_image`: model `gpt_image_2_6`, `aspect_ratio: "5:4"`, `resolution: "2k"`, `quality: "high"`, `use_unlim: false`. Use the item's `prompt` **word for word**. It is already adapted to a wide 5:4 composition, keeps details away from the edges and names no artists. (`original_prompt` is the owner's text, for reference only.)
-4. **Check** the image as in B step 3 (full resolution, safety window, no text, no seams). One regenerate is allowed; if it fails again, skip that day and tell the owner. Spend no more than 10 credits in this run.
+3. **Generate** with `generate_image`: model `gpt_image_2_6`, `aspect_ratio: "5:4"`, `resolution: "2k"`, `quality: "high"`, `use_unlim: false`. Use the item's `prompt` **word for word**, then append the **PBN style note** from `.claude/skills/pbn-design-optimisation/SKILL.md` (owner, 2026-12-23; read that skill in full first). It is already adapted to a wide 5:4 composition, keeps details away from the edges and names no artists. (`original_prompt` is the owner's text, for reference only.)
+4. **Check** the image as in B step 3 (full resolution, safety window, no text, no seams) **and** with the PBN design check in the skill (`pbn/pbn_check.py` plus the visual score; quality score 90 or more). Up to **3 paintings** are allowed; if none passes, skip that day and tell the owner with the scores, reasons and links. Spend no more than 10 credits in this run.
 5. **Upscale** with `upscale_image` at 4k, width 2240, height 1792. If the 2K image is not landscape, regenerate it instead.
 6. **Create both designs:** `python3 pbn/make_kit.py "<design>" <4k result_url> '<tags JSON>' <scratch dir>`. Tags: up to 4, each 20 characters or fewer. The first tag is the category (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical`, `Seasonal` or `People`), then subjects. It creates the framed BRRKR and kit-only WJMTR designs. Look at the framed and kit mockups it saves and confirm the main subjects are fully visible.
 7. **Save the 2K artwork** to Shopify Files as in B step 6 (`<design-slug>-pbn-artwork.png`).
@@ -195,4 +196,4 @@ The owner supplied 55 prompts, saved in order in `pbn/prompt_list.json`. A separ
 ## Never
 - Never set a product Active, delete products, or change products already tagged `Standard Paint-by-Numbers`.
 - Never spend more than 10 Higgsfield credits in one run.
-- Never upload an image that failed the full-resolution check.
+- Never upload an image that failed the full-resolution check or the PBN design check.
