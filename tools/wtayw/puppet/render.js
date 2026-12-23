@@ -25,6 +25,6 @@ const shot = async (p, t, f) => fs.writeFileSync(f, Buffer.from(await p.evaluate
   const n = Math.round(tl.total * FPS), J = 4; let done = 0;
   const redo = arg('redo')?.split(',').map(r => r.split('-').map(Number)), list = [...Array(n).keys()].filter(k => !redo || redo.some(([a, b]) => k / FPS >= a && k / FPS <= b));
   await Promise.all([...Array(J).keys()].map(async j => { const [b, p] = await open(); for (let q = j; q < list.length; q += J) { const k = list[q]; await shot(p, k / FPS, `${dir}/${String(k).padStart(5, '0')}.jpg`); if (++done % 300 === 0) console.log(done, '/', list.length); } await b.close(); }));
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', FPS, '-i', dir + '/%05d.jpg', '-i', work + '/mix.wav', '-frames:v', n, '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', arg('out')]);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-framerate', FPS, '-i', dir + '/%05d.jpg', '-i', work + '/mix.wav', '-frames:v', n, '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,volume=1.3dB,alimiter=limit=0.84:level=0', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', arg('out')]);
   console.log('done', arg('out'));
 })();

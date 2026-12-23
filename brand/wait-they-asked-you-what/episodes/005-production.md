@@ -25,3 +25,4 @@ To make it again, turn `005-audio/*.flac` into `<work>/vo/NN.wav` and `music.mp3
 - The first drawing of the "off target" scene had the fist landing on the eyeball. Redrawn so it pushes the cheek. No finger or fist touches an eye in any scene.
 - **Not checked by ear:** pronunciation, tone, and how loud the effects feel under the voice.
 - **Reasoned fact:** no single source says that pressing an eye causes double vision. It follows from the sources in the script notes.
+- Final file: 55.2 s, 31 MB, −14.3 LUFS, no black or frozen stretches. The full-film transcript matches the script.
