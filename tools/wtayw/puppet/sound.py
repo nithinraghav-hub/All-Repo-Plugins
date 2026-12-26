@@ -12,6 +12,7 @@ import argparse, json, os, re, subprocess
 import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter
+from scipy.ndimage import minimum_filter1d, uniform_filter1d
 HERE = os.path.dirname(os.path.abspath(__file__))
 ANSWER = os.path.join(HERE, '../../../brand/wait-they-asked-you-what/sounds/answer-C-bloop-bell.wav')
 SR = 44100
@@ -86,6 +87,20 @@ def mix():
     ans = next((c['start'] for c in tl['captions'] if c['answer']), None)
     if ans: add(load(ANSWER), ans - .35, .35)
     m = load(f'{W}/music.wav'); m = np.tile(m, N // len(m) + 1)[:N]; f = int(1.2 * SR); m[-f:] *= np.linspace(1, .35, f)
-    out += m * .13; out = np.tanh(out * 1.05) / 1.05
+    out += m * .13
+    voice = np.zeros(N)
+    for i, l in tl['lines'].items(): x = load(f'{W}/vo/clean/{i}.wav'); k = int(l['start'] * SR); x = x[:N - k]; voice[k:k + len(x)] += x
+    # keep effects and music at least 8 dB under Benji while he talks; they stay at full volume in the gaps
+    k = int(.02 * SR); n = N // k; env = lambda x: uniform_filter1d(np.sqrt((x[:n * k].reshape(n, k) ** 2).mean(1)), 15) + 1e-6      # 0.3 s loudness
+    rest = out - voice; v = env(voice); talk = v > np.median(v[v > .01]) * .3
+    gain = np.where(talk, np.minimum(1, 10 ** (-8 / 20) * v / env(rest)), 1); gain = uniform_filter1d(minimum_filter1d(gain, 7), 5)
+    rest *= np.interp(np.arange(N), np.arange(n) * k + k / 2, gain); out = voice + rest
+    gap = 20 * np.log10(v / env(rest))
+    print(f'voice over effects and music while talking: median {np.median(gap[talk]):.0f} dB, closest {gap[talk].min():.0f} dB')
+    low = np.append(talk & (gap < 6), False); run = 0
+    for j, b in enumerate(low):                                                   # only stretches of 0.2 s or more; shorter ones are word edges
+        if not b and run >= 10: print(f'  CLOSE {(j - run) * .02:.1f}-{j * .02:.1f}s: down to {gap[j - run:j].min():.0f} dB. Turn that effect down')
+        run = run + 1 if b else 0
+    out = np.tanh(out * 1.05) / 1.05
     wavfile.write(f'{W}/mix.wav', SR, (np.clip(out, -1, 1) * 32000).astype(np.int16)); print('mix ok', round(np.abs(out).max(), 2))
 timeline() if a.cmd == 'timeline' else mix()
