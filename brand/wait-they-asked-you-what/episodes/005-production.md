@@ -27,3 +27,4 @@ To make it again, turn `005-audio/*.flac` into `<work>/vo/NN.wav` and `music.mp3
 - **Reasoned fact:** no single source says that pressing an eye causes double vision. It follows from the sources in the script notes.
 - Final file: 55.2 s, 31 MB, −14.3 LUFS, no black or frozen stretches. The full-film transcript matches the script.
 - **Sound rebuilt 2026-12-26:** measuring the separate tracks showed several effects as loud as Benji or louder while he spoke (worst: the ghost sound over "Ghost cookie!"). Effects and music now duck to about 8 dB under him while he talks. Pictures unchanged; loudness −14.4 LUFS; full-film transcript still matches.
+- **Gemini listening check: not completed.** The free daily limit ran out during testing (2026-12-26). Only the weaker lite model listened to the whole film; it flagged nothing, but it also missed known faults.
