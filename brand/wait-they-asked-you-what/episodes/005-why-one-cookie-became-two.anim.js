@@ -31,7 +31,7 @@ function table1(t0) {                                                  // lines 
   const rest = { type: 'open', x: 150, y: 1120, r: -.5 }, gh = [REAL[0] + GH[0] * spread, REAL[1] + GH[1] * spread];
   const over = { type: 'open', x: gh[0] - 20 + sw * 120, y: gh[1] - 18 + Math.abs(sw) * 26 - 60 * (1 - reach) , r: .25 + sw * .35, bend: 130 };
   const shrug = pulse(t, again, cue('05') + 1, .25), L = reach > .01 ? mix(rest, over, reach) : mix(rest, { type: 'open', x: 60, y: 900, r: -.35, bend: 90 }, shrug);
-  const spook = pulse(t, boo - .05, boo + 1.2, .15);
+  const spook = pulse(t, boo - .05, q - .15, .15);
   const m = { x: 500 + 14 * sq, y: 1222 + 18 * sq + 3 * Math.sin(t * 3), lean: .075 + (t > thru && t < boo ? .02 * Math.sin(t * 14) : 0) - .05 * spook, squash: .5, tail: .08 * Math.sin(t * 3.2) + .3 * spook * Math.sin(t * 24),
     eyes: { push: sq, lidL: Math.max(lidL, t < q ? blink(t + 1) : 0), lidR, lookX: t < q ? lerp(-.2, .25, reach) : lerp(-.35, .1, .5), lookY: .85, wide: spook + .5 * pulse(t, two, two + .9) + .6 * pulse(t, bo, bo + 1.6) },
     brow: spook ? 1 : t < two ? -.5 : t < grab ? .8 : t < q ? .3 : t < bo ? .4 : 1, mouth: spook ? 'big' : t < two ? 'flat' : t < grab + .2 ? 'o' : t < thru ? 'smile' : t < q ? 'wavy' : t < one1 ? 'flat' : t < sh2 ? 'smile' : t < fine ? 'smile' : t < bo ? 'smile' : t < again ? 'flat' : 'wavy', L, R: FIST };
@@ -41,7 +41,7 @@ function table1(t0) {                                                  // lines 
     if (leftSees > .02) cookie(REAL[0], REAL[1], 1, { alpha: leftSees });
     if (rightSees > .02) { const solid = lidL; cookie(gh[0], gh[1] - 90 * float * (1 + .2 * Math.sin(t * 9)), 1 + .06 * spook, { alpha: Math.max(.86 * spook, lerp(.62, 1, solid)) * rightSees, ghost: true, face: spook, r: .12 * Math.sin(t * 6) * spook }); }
   };
-  const z = 1 + .03 * Math.sin(t0 * .7) + .22 * pulse(t0, grab, boo - .05, .5) + .1 * pulse(t0, boo, boo + 1.1, .15) + .34 * pulse(t0, q, fine, .45);
+  const z = 1 + .03 * Math.sin(t0 * .7) + .22 * pulse(t0, grab, boo - .05, .5) + .16 * pulse(t0, boo, q - .15, .2) + .34 * pulse(t0, q, fine, .45);
   const fx = pulse(t0, grab, boo - .05, .5), fq = pulse(t0, q, fine, .45);
   cam(z, 540 - 60 * fx, 960 + 90 * fx + 20 * fq, () => room(t, { m, food }));
   headline('TWO COOKIES?', 1 - ramp(t0, grab - .1, .2));

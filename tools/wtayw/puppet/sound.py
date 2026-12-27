@@ -4,7 +4,7 @@
   python3 sound.py timeline EPISODE_JSON --work WORK   -> WORK/timeline.json (line and caption times)
   python3 sound.py mix      EPISODE_JSON --work WORK   -> WORK/mix.wav (voice, effects, answer sound, music)
 
-Needs WORK/vo/<line>.wav, WORK/music.wav, and VoiceStudio on port 3900 for the timeline.
+Needs WORK/vo/<line>.wav, WORK/music.wav, and VoiceStudio installed (its Whisper times every word) for the timeline.
 Effects are listed in the episode JSON: "sfx": [["pop", "02", 1, 0.2, 0.5], ...]
 (name, line, caption index, offset in seconds, volume).
 """
@@ -16,6 +16,7 @@ from scipy.ndimage import minimum_filter1d, uniform_filter1d
 HERE = os.path.dirname(os.path.abspath(__file__))
 ANSWER = os.path.join(HERE, '../../../brand/wait-they-asked-you-what/sounds/answer-C-bloop-bell.wav')
 SR = 44100
+VS_PY = '/root/VoiceStudio/.venv/bin/python'      # has faster-whisper and the small model
 CLEAN = ('silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,'
          'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse,'
          'silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.42')
@@ -28,19 +29,23 @@ def load(p):
     raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'])
     return np.frombuffer(raw, np.float32).astype(float)
 
+HEAR = """import sys, json, re, glob, os
+from faster_whisper import WhisperModel
+m = WhisperModel(glob.glob(os.path.expanduser('~/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/*'))[0], compute_type='int8'); out = {}
+for i in sys.argv[2:]:
+    out[i] = [round(w.start, 3) for s in m.transcribe(sys.argv[1] % i, language='en', word_timestamps=True)[0] for w in s.words for _ in re.findall(r"[a-z0-9']+", w.word.lower().replace('\u2019', "'"))]
+print(json.dumps(out))"""
+
 def timeline():
     os.makedirs(f'{W}/vo/clean', exist_ok=True); t = 0; lines = {}; caps = []
     for ln in ep['lines']:
         src, dst = f"{W}/vo/{ln['id']}.wav", f"{W}/vo/clean/{ln['id']}.wav"
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', CLEAN + f",atempo={ep.get('voice_tempo', 1)}", '-ar', str(SR), '-ac', '1', dst], check=True)
+    heard = json.loads(subprocess.check_output([VS_PY, '-c', HEAR, f'{W}/vo/clean/%s.wav'] + [l['id'] for l in ep['lines']]))
+    for ln in ep['lines']:
+        dst = f"{W}/vo/clean/{ln['id']}.wav"
         dur = len(load(dst)) / SR; t += ln['gap']
-        r = json.loads(subprocess.check_output(['curl', '-s', 'localhost:3900/v1/audio/transcriptions', '-F', f'file=@{dst}', '-F',
-            'model=Systran/faster-whisper-small', '-F', 'language=en', '-F', 'response_format=verbose_json']))
-        wt = []                                    # a start time for every spoken word, spread inside each heard segment
-        for s in r['segments']:
-            ws = words(s['text']); tot = sum(len(w) + 1 for w in ws); acc = 0
-            for w in ws:
-                wt.append(s['start'] + (s['end'] - s['start']) * acc / tot); acc += len(w) + 1
+        wt = heard[ln['id']]                       # a measured start time for every spoken word
         n = 0; starts = []
         for c in ln['captions']:
             starts.append(0.0 if n == 0 else wt[min(n, len(wt) - 1)]); n += len(words(c))

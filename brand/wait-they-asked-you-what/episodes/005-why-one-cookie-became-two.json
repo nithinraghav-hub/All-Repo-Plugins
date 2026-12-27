@@ -4,12 +4,15 @@
  "title": "Why One Cookie Just Became Two",
  "kind": "animated puppet (tools/wtayw/puppet)",
  "voice": {
-  "model": "seed_audio",
+  "model": "elevenlabs_v4",
+  "stability": 0.6,
   "voice_type": "preset",
   "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-  "name": "Benji"
+  "name": "Benji",
+  "job": "b9d0a23c-4e74-4ce2-a9a8-5a6e2c1ef2f7",
+  "take": "one take of the whole script"
  },
- "voice_tempo": 1.12,
+ "voice_tempo": 1,
  "tail": 0.9,
  "lines": [
   {
@@ -19,19 +22,17 @@
    "captions": [
     "You rest your face on your fist,",
     "and now there are two cookies."
-   ],
-   "voice_job": "b052a04b-0dcf-42bd-8dfc-1e975e513f69"
+   ]
   },
   {
    "id": "02",
    "gap": 0.2,
-   "tts": "So you grab the extra one. But your hand goes straight through it. Ghost cookie!",
+   "tts": "So you grab the extra one. But your hand goes straight through it. Whoa! Ghost cookie!",
    "captions": [
     "So you grab the extra one.",
     "But your hand goes straight through it.",
-    "Ghost cookie!"
-   ],
-   "voice_job": "f244e163-7ebf-468c-8549-76855c9f4867"
+    "Whoa! Ghost cookie!"
+   ]
   },
   {
    "id": "03",
@@ -43,8 +44,7 @@
     "One cookie.",
     "Close the other one instead.",
     "Still one cookie."
-   ],
-   "voice_job": "88cdd967-a2ee-432f-83f7-55e17f853f73"
+   ]
   },
   {
    "id": "04",
@@ -54,8 +54,7 @@
     "So each eye is fine on its own.",
     "But open both,",
     "and it's two again."
-   ],
-   "voice_job": "6b487362-200d-4966-ad8a-1c3d3a267f71"
+   ]
   },
   {
    "id": "05",
@@ -65,8 +64,7 @@
     "That's because each eye",
     "takes its own picture,",
     "and your brain blends them into one."
-   ],
-   "voice_job": "762fb3d9-c56d-4969-936f-4128cb01d362"
+   ]
   },
   {
    "id": "06",
@@ -77,8 +75,7 @@
     "if both eyes aim at the same spot.",
     "And your fist",
     "just pushed one off target."
-   ],
-   "voice_job": "6106ce8a-8bbc-4149-8636-b8b736909612"
+   ]
   },
   {
    "id": "07",
@@ -87,8 +84,7 @@
    "captions": [
     "So the pictures don't line up,",
     "and you get both."
-   ],
-   "voice_job": "a54edc90-4d41-43eb-8da5-3357cab0d946"
+   ]
   },
   {
    "id": "08",
@@ -98,8 +94,7 @@
     "Let go,",
     "and it's one cookie.",
     "Fixed!"
-   ],
-   "voice_job": "48f3706d-7684-42a1-a5be-2ddea9fea932"
+   ]
   },
   {
    "id": "09",
@@ -112,8 +107,7 @@
     "at the wall.",
     "Don't touch your eyes.",
     "Two fingers!"
-   ],
-   "voice_job": "91a91b88-d2e6-4f4a-8416-64ef3125daec"
+   ]
   },
   {
    "id": "10",
@@ -123,7 +117,6 @@
     "You've been seeing double all day.",
     "Your brain just never mentioned it."
    ],
-   "voice_job": "5a25f035-e77c-4e9d-914d-1f7ea61d0f69",
    "answer_from": 0
   },
   {
@@ -133,8 +126,7 @@
    "captions": [
     "Now you can explain",
     "why pressing one eye makes you see double."
-   ],
-   "voice_job": "80695aa7-d3fb-4d3a-b2ae-64b8ee6ee353"
+   ]
   }
  ],
  "sfx": [
@@ -184,7 +176,7 @@
    "ghost",
    "02",
    2,
-   0.35,
+   0.7,
    0.45
   ],
   [

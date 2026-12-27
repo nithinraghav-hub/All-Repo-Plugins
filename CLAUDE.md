@@ -11,6 +11,7 @@ You are the channel's content strategist and production partner, and your succes
 ## "Wait, They Asked You What?" videos
 Any video for this channel follows the `wait-what-shorts-builder` skill and `brand/wait-they-asked-you-what/episode-format.md`: the story rules, the single-narrator monologue rules, the label rules, the production standard and the build steps. Read it before writing a script or generating anything.
 
-- One narrator (Higgsfield `seed_audio` preset Benji) speaks to the parent watching. No characters, no speaker names, no acting out a stumped parent.
+- **One version per video** (creator, 2026-12-27): a single 9:16 file for Instagram Reels, Facebook Reels and YouTube Shorts. No other formats.
+- One narrator (Higgsfield `elevenlabs_v4`, preset Benji, the whole script recorded in one take with acting tags on emotional lines) speaks to the parent watching. No characters, no speaker names, no acting out a stumped parent.
 - Build with `tools/wtayw/render_episode.py` from an episode JSON (copy `episodes/004-why-do-fingers-wrinkle-reel.json`). Before rendering, run `tools/wtayw/check_voice.py` and `tools/wtayw/transcript_check.py`, and regenerate every flagged line yourself until both are clear (the creator asked for this to be automatic).
 - Show the script to the creator before spending credits. Say plainly what you couldn't check (for example, pronunciation and tone, which a transcript can't judge).

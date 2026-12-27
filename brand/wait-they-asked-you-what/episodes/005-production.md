@@ -1,7 +1,7 @@
 # 005 production notes
 
-**Film:** `005-why-one-cookie-became-two.mp4`, 9:16, 55 s, 1080×1920, 30 fps. Characters move at 15 poses a second for a stop-motion feel.
-**Credits used:** 11 (Benji only, one take a line). An AI video clip was quoted at 35 credits for 5 s, so about 385 for this length.
+**Film:** `005-why-one-cookie-became-two.mp4`, 9:16, 52 s, 1080×1920, 30 fps. Characters move at 15 poses a second for a stop-motion feel.
+**Credits used:** 24.77 on voice: 3.91 for the take in the film (Eleven v4), and 20.86 on rejected voices (11 line by line, 5.5 and 4.36 on tests). An AI video clip was quoted at 35 credits for 5 s, so about 385 for this length.
 
 ## How it's made
 The mascot is a jointed paper puppet drawn in code: eyes, lids, brows, mouth, cheeks, arms, hands and tail all move. The paper grain comes from `characters/mascot.png`.
@@ -12,6 +12,7 @@ The mascot is a jointed paper puppet drawn in code: eyes, lids, brows, mouth, ch
 | `tools/wtayw/puppet/render.js` | Draws the frames and makes the MP4 |
 | `tools/wtayw/puppet/sound.py` | Times each caption and movement to the voice, makes the effects, mixes the sound |
 | `episodes/005-why-one-cookie-became-two.anim.js` | This episode's scenes |
+| `episodes/005-cover.js` | The cover, `005-cover.jpg` (append it to the scenes file and draw with `--at 0`) |
 | `episodes/005-why-one-cookie-became-two.json` | Lines, captions and effect cues |
 
 To make it again, turn `005-audio/*.flac` into `<work>/vo/NN.wav` and `music.mp3` into `<work>/music.wav`, then from `tools/wtayw/puppet/`:
@@ -20,7 +21,13 @@ To make it again, turn `005-audio/*.flac` into `<work>/vo/NN.wav` and `music.mp3
 2. `node render.js EPISODE.anim.js --work WORK --at 0,5,10` for a contact sheet
 3. `node render.js EPISODE.anim.js --work WORK --out OUT.mp4` (about 10 minutes); `--redo 28-34` redraws only those seconds
 
-## Checks
+## New voice, 2026-12-27
+The creator heard speed and pitch jumps, "a different person at different places", and a flat "Ghost cookie!". The film now uses one Eleven v4 take of Benji (`005-audio/benji-full-take.mp3`), cut into lines in its pauses. The lines "So you grab… straight through it", 7, 10 and 11 are slowed 7 to 12%; pitch is untouched. The line is now "Whoa! Ghost cookie!", and the frightened pose lasts until the whisper ends. Captions and movement follow measured word times.
+
+- `check_voice.py`: all clear, after adding silence to the end of each clip (they are cut from one take, so its "ran past the script" test doesn't apply).
+- `transcript_check.py`: two lines flagged on single clips ("tool again", "1i"); the full mix transcribes both correctly, so they are mishearings and nothing was recorded again.
+
+## Checks on the first version, 2026-12-23 to 27
 - `check_voice.py`: all 11 lines clear. `transcript_check.py`: all 11 match the script. No regenerations.
 - The first drawing of the "off target" scene had the fist landing on the eyeball. Redrawn so it pushes the cheek. No finger or fist touches an eye in any scene.
 - **Not checked by ear:** pronunciation, tone, and how loud the effects feel under the voice.

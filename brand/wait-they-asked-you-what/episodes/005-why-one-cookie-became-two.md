@@ -25,7 +25,7 @@ Times are the plan from the script stage; the real ones are in `005-audio/timeli
 | # | Time | Spoken (Benji) | What moves | Label | Sound |
 |---|---|---|---|---|---|
 | 1 | 0–4 s | You rest your face on your fist, and now there are two cookies. | Mascot slumps on its fist, one eye pushes up, the cookie splits in two | TWO COOKIES? (headline) | soft squish, pop |
-| 2 | 4–8 s | So you grab the extra one. But your hand goes straight through it. Ghost cookie! | Mascot's hand passes through a see-through cookie | Not there! | whoosh |
+| 2 | 4–8 s | So you grab the extra one. But your hand goes straight through it. Whoa! Ghost cookie! | Mascot's hand passes through a see-through cookie | Not there! | whoosh |
 | 3 | 8–14 s | Is the squashed eye broken? Close it. One cookie. Close the other one instead. Still one cookie. | Two panels: left eye shut, one cookie; right eye shut, one cookie | One. One. | two clicks |
 | 4 | 14–18 s | So each eye is fine on its own. But open both, and it's two again. | Both eyes open, cookie splits again; mascot throws up its hands | Both open: two | pop |
 | 5 | 18–23 s | That's because each eye takes its own picture, and your brain blends them into one. | Two paper photos slide from the eyes and overlap into one cookie | Two pictures, blended | paper slide |
@@ -69,7 +69,7 @@ Title 4 gives away the reveal. Title 2 is the best search phrase, so it goes in 
 "All day" is a simplification: it applies to things well in front of or behind what you're looking at.
 
 ## Cost
-11 voice lines: **11 credits**. The pictures, movement, sound effects and music cost none.
+Final voice: one Eleven v4 take, **3.91 credits**. Rejected voices cost more: 11 for the first line-by-line version, plus 5.5 and 4.36 for tests (24.77 in all). The pictures, movement, sound effects and music cost none.
 
 ## Final check
 | Check | Result |
