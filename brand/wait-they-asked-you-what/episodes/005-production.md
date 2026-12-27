@@ -27,6 +27,9 @@ The creator heard speed and pitch jumps, "a different person at different places
 - `check_voice.py`: all clear, after adding silence to the end of each clip (they are cut from one take, so its "ran past the script" test doesn't apply).
 - `transcript_check.py`: two lines flagged on single clips ("tool again", "1i"); the full mix transcribes both correctly, so they are mishearings and nothing was recorded again.
 
+- Final file: 52.4 s, 31 MB, −13.7 LUFS, no black or frozen stretches; full-film transcript matches the script.
+- Gemini (gemini-3.5-flash) on the full mix: one narrator throughout, "Ghost cookie!" 8/10 for spooked or amazed, nothing robotic, no effect covering the voice. The creator's own listen is still needed.
+
 ## Checks on the first version, 2026-12-23 to 27
 - `check_voice.py`: all 11 lines clear. `transcript_check.py`: all 11 match the script. No regenerations.
 - The first drawing of the "off target" scene had the fist landing on the eyeball. Redrawn so it pushes the cheek. No finger or fist touches an eye in any scene.
