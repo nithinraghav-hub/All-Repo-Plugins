@@ -22,5 +22,7 @@ To make it again: `cut_take.py`, `sound.py timeline`, `sound.py mix`, then `rend
 - `transcript_check.py`: three spelling differences only ("butterside", "around"). Benji says "all the way around", so the caption does too. He also adds a groan, "Ugh", before "Again!", from the acting direction.
 - Transcript of the full mix: matches the script.
 - Mix: Benji sits a median 12 dB over the effects and music while he talks, with no stretch of 0.2 s or more where they compete.
+- Final file: 54.8 s, 32 MB, −14.2 LUFS, no black or frozen stretches. Frames checked across the whole film.
+- **Gemini listening check: NOT CHECKED** on 2026-12-28. Google's service timed out or answered 503 on every try so far.
 - **Not checked by ear:** pronunciation, tone, and how the effects feel. The creator's listen is needed.
 - **Fair, not firm, facts:** see the table in `006-why-toast-lands-butter-side-down.md`.
