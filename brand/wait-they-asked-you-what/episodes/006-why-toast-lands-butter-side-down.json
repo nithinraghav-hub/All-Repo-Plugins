@@ -1,0 +1,386 @@
+{
+ "id": "006",
+ "slug": "why-toast-lands-butter-side-down",
+ "title": "Trying to Drop Toast the Right Way Up",
+ "kind": "animated puppet (tools/wtayw/puppet)",
+ "voice": {
+  "model": "elevenlabs_v4",
+  "stability": 0.6,
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji",
+  "job": "fd379807-5b96-4895-8cb5-008bbe430c68",
+  "take": "one take of the whole script"
+ },
+ "voice_tempo": 1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.1,
+   "tts": "Your toast slides off the table, and lands butter side down. Again!",
+   "captions": [
+    "Your toast slides off the table,",
+    "and lands butter side down.",
+    "Again!"
+   ]
+  },
+  {
+   "id": "02",
+   "gap": 0.25,
+   "tts": "So you blame the butter. It must make that side heavier.",
+   "captions": [
+    "So you blame the butter.",
+    "It must make that side heavier."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "03",
+   "gap": 0.25,
+   "tts": "But try plain toast, with a B drawn on top. Drop it again and again, and it's mostly B side down.",
+   "captions": [
+    "But try plain toast,",
+    "with a B drawn on top.",
+    "Drop it again and again,",
+    "and it's mostly B side down."
+   ]
+  },
+  {
+   "id": "04",
+   "gap": 0.25,
+   "tts": "So it's not the butter. Look at the edge. One side tips over first, and that starts a spin.",
+   "captions": [
+    "So it's not the butter.",
+    "Look at the edge.",
+    "One side tips over first,",
+    "and that starts a spin."
+   ]
+  },
+  {
+   "id": "05",
+   "gap": 0.25,
+   "tts": "But a table is low. There's only time for about half a turn. Then, floor.",
+   "captions": [
+    "But a table is low.",
+    "There's only time for about half a turn.",
+    "Then,",
+    "floor."
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.3,
+   "tts": "So give it more time! Build a table as tall as a basketball hoop. Now it can turn all the way around.",
+   "captions": [
+    "So give it more time!",
+    "Build a table as tall as a basketball hoop.",
+    "Now it can turn all the way around."
+   ]
+  },
+  {
+   "id": "07",
+   "gap": 0.35,
+   "tts": "Butter side up! But now you can't reach breakfast.",
+   "captions": [
+    "Butter side up!",
+    "But now you can't reach breakfast."
+   ]
+  },
+  {
+   "id": "08",
+   "gap": 0.35,
+   "tts": "So tables stay low, because we're low. Your toast isn't cursed. You're just too short.",
+   "captions": [
+    "So tables stay low,",
+    "because we're low.",
+    "Your toast isn't cursed.",
+    "You're just too short."
+   ],
+   "answer_from": 2
+  },
+  {
+   "id": "09",
+   "gap": 0.45,
+   "tts": "Unless you're quick. Give slipping toast a sideways shove, and it flies off before it can flip. Butter side up! On the floor.",
+   "captions": [
+    "Unless you're quick.",
+    "Give slipping toast a sideways shove,",
+    "and it flies off before it can flip.",
+    "Butter side up!",
+    "On the floor."
+   ],
+   "slow": 0.95
+  },
+  {
+   "id": "10",
+   "gap": 0.45,
+   "tts": "Now you can explain why toast lands butter side down.",
+   "captions": [
+    "Now you can explain",
+    "why toast lands butter side down."
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "slip",
+   "01",
+   0,
+   0.5,
+   0.5
+  ],
+  [
+   "splat",
+   "01",
+   1,
+   0.75,
+   0.8
+  ],
+  [
+   "whoosh",
+   "02",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "boing",
+   "02",
+   1,
+   0.3,
+   0.4
+  ],
+  [
+   "scratch",
+   "03",
+   1,
+   0.1,
+   0.5
+  ],
+  [
+   "slide",
+   "03",
+   1,
+   0.5,
+   0.5
+  ],
+  [
+   "splat",
+   "03",
+   2,
+   0.1,
+   0.5
+  ],
+  [
+   "splat",
+   "03",
+   2,
+   0.5,
+   0.5
+  ],
+  [
+   "splat",
+   "03",
+   2,
+   0.9,
+   0.5
+  ],
+  [
+   "splat",
+   "03",
+   3,
+   0.3,
+   0.5
+  ],
+  [
+   "splat",
+   "03",
+   3,
+   0.7,
+   0.5
+  ],
+  [
+   "slide",
+   "04",
+   0,
+   -0.15,
+   0.5
+  ],
+  [
+   "whoosh",
+   "04",
+   1,
+   0.0,
+   0.4
+  ],
+  [
+   "tick",
+   "04",
+   2,
+   0.1,
+   0.7
+  ],
+  [
+   "whoosh",
+   "04",
+   3,
+   0.1,
+   0.5
+  ],
+  [
+   "slide",
+   "05",
+   0,
+   -0.15,
+   0.5
+  ],
+  [
+   "tick",
+   "05",
+   1,
+   0.2,
+   0.7
+  ],
+  [
+   "tick",
+   "05",
+   1,
+   0.6,
+   0.7
+  ],
+  [
+   "tick",
+   "05",
+   1,
+   1.0,
+   0.7
+  ],
+  [
+   "splat",
+   "05",
+   3,
+   0.1,
+   0.9
+  ],
+  [
+   "slide",
+   "06",
+   0,
+   -0.15,
+   0.4
+  ],
+  [
+   "ratchet",
+   "06",
+   1,
+   0.2,
+   0.5
+  ],
+  [
+   "whoosh",
+   "06",
+   2,
+   0.1,
+   0.5
+  ],
+  [
+   "whoosh",
+   "06",
+   2,
+   0.7,
+   0.4
+  ],
+  [
+   "ding",
+   "07",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "boing",
+   "07",
+   1,
+   0.4,
+   0.5
+  ],
+  [
+   "boing",
+   "07",
+   1,
+   1.2,
+   0.4
+  ],
+  [
+   "slide",
+   "08",
+   0,
+   0.0,
+   0.5
+  ],
+  [
+   "slip",
+   "08",
+   0,
+   0.2,
+   0.3
+  ],
+  [
+   "pop",
+   "08",
+   3,
+   0.4,
+   0.5
+  ],
+  [
+   "whoosh",
+   "09",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "slap",
+   "09",
+   1,
+   1.1,
+   0.9
+  ],
+  [
+   "whoosh",
+   "09",
+   2,
+   0.2,
+   0.5
+  ],
+  [
+   "ding",
+   "09",
+   3,
+   0.0,
+   0.4
+  ],
+  [
+   "trombone",
+   "09",
+   4,
+   0.55,
+   0.5
+  ],
+  [
+   "pop",
+   "10",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "slip",
+   "10",
+   1,
+   1.1,
+   0.4
+  ]
+ ]
+}

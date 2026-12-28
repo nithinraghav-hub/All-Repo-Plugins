@@ -57,7 +57,7 @@ Try it at dinner tonight, without touching your eyes: hold up one finger and loo
 
 ## YouTube Short
 
-**Title** (57 characters)
+**Title** (56 characters)
 ```
 Why Does Pressing One Eye Make You See Double? 🍪 #Shorts
 ```

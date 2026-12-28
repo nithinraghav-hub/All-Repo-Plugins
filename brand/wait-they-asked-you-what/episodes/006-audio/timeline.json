@@ -1,0 +1,298 @@
+{
+ "total": 54.773,
+ "lines": {
+  "01": {
+   "start": 0.1,
+   "end": 5.301179138321995,
+   "cues": [
+    0.1,
+    1.74,
+    4.4
+   ]
+  },
+  "02": {
+   "start": 5.551179138321995,
+   "end": 8.942902494331065,
+   "cues": [
+    5.551,
+    7.271
+   ]
+  },
+  "03": {
+   "start": 9.192902494331065,
+   "end": 15.744557823129252,
+   "cues": [
+    9.193,
+    10.333,
+    12.093,
+    13.693
+   ]
+  },
+  "04": {
+   "start": 15.994557823129252,
+   "end": 21.651972789115646,
+   "cues": [
+    15.995,
+    17.495,
+    18.675,
+    20.135
+   ]
+  },
+  "05": {
+   "start": 21.901972789115646,
+   "end": 26.670907029478457,
+   "cues": [
+    21.902,
+    23.382,
+    25.462,
+    25.822
+   ]
+  },
+  "06": {
+   "start": 26.970907029478457,
+   "end": 33.05083900226757,
+   "cues": [
+    26.971,
+    28.491,
+    31.291
+   ]
+  },
+  "07": {
+   "start": 33.400839002267574,
+   "end": 36.693061224489796,
+   "cues": [
+    33.401,
+    34.901
+   ]
+  },
+  "08": {
+   "start": 37.0430612244898,
+   "end": 42.2065306122449,
+   "cues": [
+    37.043,
+    38.143,
+    39.603,
+    41.183
+   ]
+  },
+  "09": {
+   "start": 42.6565306122449,
+   "end": 50.66950113378685,
+   "cues": [
+    42.657,
+    43.817,
+    45.897,
+    48.417,
+    49.617
+   ]
+  },
+  "10": {
+   "start": 51.119501133786855,
+   "end": 53.77317460317461,
+   "cues": [
+    51.12,
+    51.98
+   ]
+  }
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 1.74,
+   "text": "Your toast slides off the table,",
+   "answer": false
+  },
+  {
+   "start": 1.74,
+   "end": 4.4,
+   "text": "and lands butter side down.",
+   "answer": false
+  },
+  {
+   "start": 4.4,
+   "end": 5.501,
+   "text": "Again!",
+   "answer": false
+  },
+  {
+   "start": 5.551,
+   "end": 7.271,
+   "text": "So you blame the butter.",
+   "answer": false
+  },
+  {
+   "start": 7.271,
+   "end": 9.143,
+   "text": "It must make that side heavier.",
+   "answer": false
+  },
+  {
+   "start": 9.193,
+   "end": 10.333,
+   "text": "But try plain toast,",
+   "answer": false
+  },
+  {
+   "start": 10.333,
+   "end": 12.093,
+   "text": "with a B drawn on top.",
+   "answer": false
+  },
+  {
+   "start": 12.093,
+   "end": 13.693,
+   "text": "Drop it again and again,",
+   "answer": false
+  },
+  {
+   "start": 13.693,
+   "end": 15.945,
+   "text": "and it's mostly B side down.",
+   "answer": false
+  },
+  {
+   "start": 15.995,
+   "end": 17.495,
+   "text": "So it's not the butter.",
+   "answer": false
+  },
+  {
+   "start": 17.495,
+   "end": 18.675,
+   "text": "Look at the edge.",
+   "answer": false
+  },
+  {
+   "start": 18.675,
+   "end": 20.135,
+   "text": "One side tips over first,",
+   "answer": false
+  },
+  {
+   "start": 20.135,
+   "end": 21.852,
+   "text": "and that starts a spin.",
+   "answer": false
+  },
+  {
+   "start": 21.902,
+   "end": 23.382,
+   "text": "But a table is low.",
+   "answer": false
+  },
+  {
+   "start": 23.382,
+   "end": 25.462,
+   "text": "There's only time for about half a turn.",
+   "answer": false
+  },
+  {
+   "start": 25.462,
+   "end": 25.822,
+   "text": "Then,",
+   "answer": false
+  },
+  {
+   "start": 25.822,
+   "end": 26.871,
+   "text": "floor.",
+   "answer": false
+  },
+  {
+   "start": 26.971,
+   "end": 28.491,
+   "text": "So give it more time!",
+   "answer": false
+  },
+  {
+   "start": 28.491,
+   "end": 31.291,
+   "text": "Build a table as tall as a basketball hoop.",
+   "answer": false
+  },
+  {
+   "start": 31.291,
+   "end": 33.251,
+   "text": "Now it can turn all the way around.",
+   "answer": false
+  },
+  {
+   "start": 33.401,
+   "end": 34.901,
+   "text": "Butter side up!",
+   "answer": false
+  },
+  {
+   "start": 34.901,
+   "end": 36.893,
+   "text": "But now you can't reach breakfast.",
+   "answer": false
+  },
+  {
+   "start": 37.043,
+   "end": 38.143,
+   "text": "So tables stay low,",
+   "answer": false
+  },
+  {
+   "start": 38.143,
+   "end": 39.603,
+   "text": "because we're low.",
+   "answer": false
+  },
+  {
+   "start": 39.603,
+   "end": 41.183,
+   "text": "Your toast isn't cursed.",
+   "answer": true
+  },
+  {
+   "start": 41.183,
+   "end": 42.407,
+   "text": "You're just too short.",
+   "answer": true
+  },
+  {
+   "start": 42.657,
+   "end": 43.817,
+   "text": "Unless you're quick.",
+   "answer": false
+  },
+  {
+   "start": 43.817,
+   "end": 45.897,
+   "text": "Give slipping toast a sideways shove,",
+   "answer": false
+  },
+  {
+   "start": 45.897,
+   "end": 48.417,
+   "text": "and it flies off before it can flip.",
+   "answer": false
+  },
+  {
+   "start": 48.417,
+   "end": 49.617,
+   "text": "Butter side up!",
+   "answer": false
+  },
+  {
+   "start": 49.617,
+   "end": 50.87,
+   "text": "On the floor.",
+   "answer": false
+  },
+  {
+   "start": 51.12,
+   "end": 51.98,
+   "text": "Now you can explain",
+   "answer": false
+  },
+  {
+   "start": 51.98,
+   "end": 53.973,
+   "text": "why toast lands butter side down.",
+   "answer": false
+  }
+ ]
+}

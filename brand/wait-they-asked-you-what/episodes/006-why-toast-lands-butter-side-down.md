@@ -1,7 +1,7 @@
 # 006: Why does toast land butter side down?
 
-**Status:** script for the creator's approval. Nothing generated, no credits spent.
-**Story shape:** mini mystery, about 57 s.
+**Status:** made (script approved 2026-12-28). See `006-production.md`.
+**Story shape:** mini mystery, 55 s.
 **Topic score:** 10/10. Everyone has done it 2 · starts odd 2 · real clues and a late reveal 2 · visible on mute 2 · adults want it too 2.
 **Trouble line:** The mascot wants breakfast, but its toast keeps landing butter side down, and this is the last of the bread.
 **Title:** Trying to Drop Toast the Right Way Up
@@ -13,12 +13,12 @@
 - **Clue 1:** plain toast with a B drawn on top mostly lands B side down too.
 - **Clue 2:** toast tips over the edge, and the tip starts a spin.
 - **Clue 3:** from a normal table there is only time for about half a turn.
-- **Clue 4:** from a very tall table it can turn all the way round.
+- **Clue 4:** from a very tall table it can turn all the way around.
 - **Late reveal:** tables are only that low because we are. You're too short for safe toast.
-- **Link back to the start:** the mascot saves the toast's butter, sits down, and its elbow sends the next slice over the edge.
+- **Link back to the start:** the mascot reaches for a fresh slice and knocks it over the edge.
 
 ## Timed script
-Times are estimates until the voice is recorded.
+Times are the plan from the script stage; the real ones are in `006-audio/timeline.json`.
 
 | # | Time | Spoken (Benji) | What moves | Label | Sound |
 |---|---|---|---|---|---|
@@ -27,11 +27,11 @@ Times are estimates until the voice is recorded.
 | 3 | 8–15 s | But try plain toast, with a B drawn on top. Drop it again and again, and it's mostly B side down. | Mascot draws a B, slices rain down, a pile of face-down toast grows | No butter! | pen squeak, thuds |
 | 4 | 15–21 s | So it's not the butter. Look at the edge. One side tips over first, and that starts a spin. | Zoom to the table edge in slow motion; curved arrow follows the toast | It spins | creak, whoosh |
 | 5 | 21–27 s | But a table is low. There's only time for about half a turn. Then, floor. | Toast falls beside a half-circle dial that fills to halfway; splat | Half a turn | ticking, splat |
-| 6 | 27–34 s | So give it more time! Build a table as tall as a basketball hoop. Now it can turn all the way round. | Table legs shoot up past a hoop; the dial fills completely; toast lands butter up | Full turn! | ratchet, ding |
+| 6 | 27–34 s | So give it more time! Build a table as tall as a basketball hoop. Now it can turn all the way around. | Table legs shoot up past a hoop; the dial fills completely; toast lands butter up | Full turn! | ratchet, ding |
 | 7 | 34–37 s | Butter side up! But now you can't reach breakfast. | Mascot cheers, then jumps at the plate far above it | Too high! | cheer, boing |
 | 8 | 37–43 s | So tables stay low, because we're low. Your toast isn't cursed. You're just too short. | Table sinks back to mascot height; mascot measures itself against it, offended | Too short! | bloop-bell (reveal) |
 | 9 | 43–52 s | Unless you're quick. Give slipping toast a sideways shove, and it flies off before it can flip. Butter side up! On the floor. | Mascot swats the toast; it sails flat and lands butter up; mascot celebrates, then looks at the floor | Shove it! | swat, slap, sad trombone |
-| 10 | 52–57 s | Now you can explain why toast lands butter side down. | Mascot sits with a fresh slice; its elbow nudges it over the edge (loops to frame 1) | none | slide whistle |
+| 10 | 52–57 s | Now you can explain why toast lands butter side down. | Mascot reaches for a fresh slice and knocks it over the edge (loops to frame 1) | none | slide whistle |
 
 `answer_from` goes on "Your toast isn't cursed" in line 8.
 
@@ -71,7 +71,7 @@ The original paper couldn't be opened from this session (site blocked), so these
 Links: https://www.stalbertgazette.com/local-news/telus-exhibit-shows-how-you-too-can-do-science-1392863 · https://iol.co.za/news/2013-09-06-why-your-toast-falls-butter-side-down/ · https://www.scientificamerican.com/article/falling-buttered-toast/ · https://en.wikipedia.org/wiki/Buttered_toast_phenomenon · https://gwern.net/doc/science/physics/1995-matthews.pdf (seen through search only)
 
 ## Cost
-Voice: one Eleven v4 take, about 4 to 5 credits. Pictures, movement and sound effects are drawn in code, and the music is reused, so they cost none.
+Voice: one Eleven v4 take, 4.14 credits. Pictures, movement and sound effects are drawn in code, and the music is reused, so they cost none.
 
 ## Final check
 | Check | Result |
@@ -81,7 +81,7 @@ Voice: one Eleven v4 take, about 4 to 5 credits. Pictures, movement and sound ef
 | Right story shape, 3–4 clues | Pass (4) |
 | BUT or SO between beats | Pass (line 9 turns on "Unless") |
 | Late reveal held back | Pass (line 8) |
-| Clear on mute | To check on the drawn frames |
+| Clear on mute | Pass on the drawn frames |
 | Mascot doing something | Pass |
 | No fun-fact list, recap or follow request | Pass (closing line is the creator's exception) |
 | Ending connects to the opening | Pass |

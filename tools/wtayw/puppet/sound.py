@@ -8,7 +8,7 @@ Needs WORK/vo/<line>.wav, WORK/music.wav, and VoiceStudio installed (its Whisper
 Effects are listed in the episode JSON: "sfx": [["pop", "02", 1, 0.2, 0.5], ...]
 (name, line, caption index, offset in seconds, volume).
 """
-import argparse, json, os, re, subprocess
+import argparse, difflib, json, os, re, subprocess
 import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter
@@ -33,7 +33,7 @@ HEAR = """import sys, json, re, glob, os
 from faster_whisper import WhisperModel
 m = WhisperModel(glob.glob(os.path.expanduser('~/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/*'))[0], compute_type='int8'); out = {}
 for i in sys.argv[2:]:
-    out[i] = [round(w.start, 3) for s in m.transcribe(sys.argv[1] % i, language='en', word_timestamps=True)[0] for w in s.words for _ in re.findall(r"[a-z0-9']+", w.word.lower().replace('\u2019', "'"))]
+    out[i] = [(round(w.start, 3), _) for s in m.transcribe(sys.argv[1] % i, language='en', word_timestamps=True)[0] for w in s.words for _ in re.findall(r"[a-z0-9']+", w.word.lower().replace('\u2019', "'"))]
 print(json.dumps(out))"""
 
 def timeline():
@@ -45,11 +45,14 @@ def timeline():
     for ln in ep['lines']:
         dst = f"{W}/vo/clean/{ln['id']}.wav"
         dur = len(load(dst)) / SR; t += ln['gap']
-        wt = heard[ln['id']]                       # a measured start time for every spoken word
+        # a measured start time for every spoken word, matched letter by letter so "butterside" still lines up with "butter side"
+        letters = [t0 for t0, w in heard[ln['id']] for _ in w]; spoken = ''.join(w for _, w in heard[ln['id']]); script = ''.join(words(' '.join(ln['captions'])))
+        where = {x: b.b + x - b.a for b in difflib.SequenceMatcher(None, script, spoken, autojunk=False).get_matching_blocks() for x in range(b.a, b.a + b.size)}
         n = 0; starts = []
         for c in ln['captions']:
-            starts.append(0.0 if n == 0 else wt[min(n, len(wt) - 1)]); n += len(words(c))
-        if n != len(wt): print('note: word count differs on line', ln['id'], n, len(wt))
+            k = next((q for q in range(n, len(script)) if q in where), None)
+            starts.append(0.0 if n == 0 else letters[where[k]] if k is not None else dur); n += len(''.join(words(c)))
+        if script != spoken: print('note: heard differently on line', ln['id'], '-', spoken)
         lines[ln['id']] = dict(start=t, end=t + dur, cues=[round(t + s, 3) for s in starts])
         for i, c in enumerate(ln['captions']):
             end = t + (starts[i + 1] if i + 1 < len(starts) else dur + .2)
@@ -81,6 +84,15 @@ def fx(name):
     if name == 'scratch': x = T(.36); return noise(.36, 700, 4500) * np.abs(np.sin(2 * np.pi * 5 * x ** 1.3)) * np.exp(-x * 3)
     if name == 'ghost': x = T(.75); return np.sin(2 * np.pi * np.cumsum(520 + 160 * np.sin(np.pi * x / .75) + 14 * np.sin(2 * np.pi * 7 * x)) / SR) * np.sin(np.pi * x / .75) * .6
     if name == 'tick': x = T(.05); return np.sin(2 * np.pi * 900 * x) * np.exp(-x * 90)
+    if name == 'slip': x = T(.7); return sweep(.7, 1500, 420) * np.sin(np.pi * x / .7) ** .6 * .4
+    if name == 'splat': x = T(.3); return sweep(.3, 170, 60) * np.exp(-x * 16) + noise(.3, 250, 2200) * np.exp(-x * 22) * .8
+    if name == 'slap': x = T(.16); return noise(.16, 700, 6000) * np.exp(-x * 45) + sweep(.16, 240, 90) * np.exp(-x * 30) * .6
+    if name == 'ratchet':
+        y = np.zeros(int(.95 * SR))
+        for j in range(14): i = int((j * .065) * SR); n = noise(.04, 1200, 6000) * np.exp(-T(.04) * 120); y[i:i + len(n)] += n * .7
+        return y
+    if name == 'trombone':
+        y = np.concatenate([np.sin(2 * np.pi * f * T(d) + v * np.sin(2 * np.pi * 6 * T(d))) * np.minimum(1, np.minimum(T(d) * 30, (d - T(d)) * 20)) for f, d, v in ((233, .24, 0), (208, .6, .8))]); return np.tanh(y * 2) * .45
     raise SystemExit('unknown effect ' + name)
 
 def mix():
