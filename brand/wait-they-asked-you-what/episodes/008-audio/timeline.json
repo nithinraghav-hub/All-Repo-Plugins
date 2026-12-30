@@ -1,0 +1,320 @@
+{
+ "total": 43.897,
+ "lines": {
+  "01": {
+   "start": 0.1,
+   "end": 4.48015873015873,
+   "cues": [
+    0.1,
+    0.98,
+    2.48,
+    3.42
+   ]
+  },
+  "02": {
+   "start": 4.78015873015873,
+   "end": 8.227142857142857,
+   "cues": [
+    4.78,
+    5.7,
+    6.36
+   ]
+  },
+  "03": {
+   "start": 8.627142857142857,
+   "end": 13.274489795918367,
+   "cues": [
+    8.627,
+    9.827,
+    10.827,
+    12.167
+   ]
+  },
+  "04": {
+   "start": 13.574489795918367,
+   "end": 19.95671201814059,
+   "cues": [
+    13.574,
+    14.574,
+    15.794,
+    17.034,
+    17.414,
+    18.454
+   ]
+  },
+  "05": {
+   "start": 20.30671201814059,
+   "end": 24.585102040816327,
+   "cues": [
+    20.307,
+    22.107,
+    22.967
+   ]
+  },
+  "06": {
+   "start": 25.035102040816327,
+   "end": 26.609659863945577,
+   "cues": [
+    25.035,
+    25.495
+   ]
+  },
+  "07": {
+   "start": 27.109659863945577,
+   "end": 34.507505668934236,
+   "cues": [
+    27.11,
+    27.89,
+    29.19,
+    30.77,
+    31.33,
+    32.55,
+    33.25
+   ]
+  },
+  "08": {
+   "start": 34.907505668934235,
+   "end": 39.996281179138315,
+   "cues": [
+    34.908,
+    35.568,
+    36.988,
+    38.328,
+    38.928
+   ]
+  },
+  "09": {
+   "start": 40.44628117913832,
+   "end": 42.89671201814058,
+   "cues": [
+    40.446,
+    41.426,
+    42.086
+   ]
+  }
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 0.98,
+   "text": "You're tickling",
+   "answer": false
+  },
+  {
+   "start": 0.98,
+   "end": 2.48,
+   "text": "your own foot.",
+   "answer": false
+  },
+  {
+   "start": 2.48,
+   "end": 3.42,
+   "text": "Nothing.",
+   "answer": false
+  },
+  {
+   "start": 3.42,
+   "end": 4.68,
+   "text": "Not even a giggle.",
+   "answer": false
+  },
+  {
+   "start": 4.78,
+   "end": 5.7,
+   "text": "But let someone else",
+   "answer": false
+  },
+  {
+   "start": 5.7,
+   "end": 6.36,
+   "text": "do it.",
+   "answer": false
+  },
+  {
+   "start": 6.36,
+   "end": 8.427,
+   "text": "Stop! Stop!",
+   "answer": false
+  },
+  {
+   "start": 8.627,
+   "end": 9.827,
+   "text": "Same foot.",
+   "answer": false
+  },
+  {
+   "start": 9.827,
+   "end": 10.827,
+   "text": "Same feather.",
+   "answer": false
+  },
+  {
+   "start": 10.827,
+   "end": 12.167,
+   "text": "So what's different?",
+   "answer": false
+  },
+  {
+   "start": 12.167,
+   "end": 13.474,
+   "text": "Let's ask a robot.",
+   "answer": false
+  },
+  {
+   "start": 13.574,
+   "end": 14.574,
+   "text": "Scientists built one",
+   "answer": false
+  },
+  {
+   "start": 14.574,
+   "end": 15.794,
+   "text": "that you steer.",
+   "answer": false
+  },
+  {
+   "start": 15.794,
+   "end": 17.034,
+   "text": "Your left hand moves,",
+   "answer": false
+  },
+  {
+   "start": 17.034,
+   "end": 17.414,
+   "text": "it strokes",
+   "answer": false
+  },
+  {
+   "start": 17.414,
+   "end": 18.454,
+   "text": "your right palm.",
+   "answer": false
+  },
+  {
+   "start": 18.454,
+   "end": 20.157,
+   "text": "And it hardly tickles.",
+   "answer": false
+  },
+  {
+   "start": 20.307,
+   "end": 22.107,
+   "text": "But then they cheat.",
+   "answer": false
+  },
+  {
+   "start": 22.107,
+   "end": 22.967,
+   "text": "They make the robot",
+   "answer": false
+  },
+  {
+   "start": 22.967,
+   "end": 24.785,
+   "text": "a tiny bit late.",
+   "answer": false
+  },
+  {
+   "start": 25.035,
+   "end": 25.495,
+   "text": "And now",
+   "answer": false
+  },
+  {
+   "start": 25.495,
+   "end": 26.81,
+   "text": "it tickles more!",
+   "answer": false
+  },
+  {
+   "start": 27.11,
+   "end": 27.89,
+   "text": "Because your brain",
+   "answer": true
+  },
+  {
+   "start": 27.89,
+   "end": 29.19,
+   "text": "knows your own moves",
+   "answer": true
+  },
+  {
+   "start": 29.19,
+   "end": 30.77,
+   "text": "before you feel them.",
+   "answer": true
+  },
+  {
+   "start": 30.77,
+   "end": 31.33,
+   "text": "So it turns",
+   "answer": true
+  },
+  {
+   "start": 31.33,
+   "end": 32.55,
+   "text": "the tickle down.",
+   "answer": true
+  },
+  {
+   "start": 32.55,
+   "end": 33.25,
+   "text": "A late touch",
+   "answer": true
+  },
+  {
+   "start": 33.25,
+   "end": 34.708,
+   "text": "wasn't in the plan.",
+   "answer": true
+  },
+  {
+   "start": 34.908,
+   "end": 35.568,
+   "text": "So next time",
+   "answer": false
+  },
+  {
+   "start": 35.568,
+   "end": 36.988,
+   "text": "somebody tickles you,",
+   "answer": false
+  },
+  {
+   "start": 36.988,
+   "end": 38.328,
+   "text": "tickle yourself too.",
+   "answer": false
+  },
+  {
+   "start": 38.328,
+   "end": 38.928,
+   "text": "It can turn",
+   "answer": false
+  },
+  {
+   "start": 38.928,
+   "end": 40.196,
+   "text": "their tickle down.",
+   "answer": false
+  },
+  {
+   "start": 40.446,
+   "end": 41.426,
+   "text": "Now you can explain",
+   "answer": false
+  },
+  {
+   "start": 41.426,
+   "end": 42.086,
+   "text": "why you can't",
+   "answer": false
+  },
+  {
+   "start": 42.086,
+   "end": 43.097,
+   "text": "tickle yourself.",
+   "answer": false
+  }
+ ]
+}

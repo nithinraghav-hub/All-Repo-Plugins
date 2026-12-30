@@ -1,0 +1,492 @@
+{
+ "id": "008",
+ "slug": "why-cant-you-tickle-yourself",
+ "title": "Why You Can't Tickle Yourself",
+ "kind": "animated puppet (tools/wtayw/puppet)",
+ "voice": {
+  "model": "elevenlabs_v4",
+  "stability": 0.6,
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji",
+  "job": "97650757-369f-4453-97af-4401b1241224",
+  "take": "one take of the whole script"
+ },
+ "voice_tempo": 1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.1,
+   "tts": "You're tickling your own foot. Nothing. Not even a giggle.",
+   "captions": [
+    "You're tickling",
+    "your own foot.",
+    "Nothing.",
+    "Not even a giggle."
+   ],
+   "slow": 0.93
+  },
+  {
+   "id": "02",
+   "gap": 0.3,
+   "tts": "But let someone else do it. Stop! Stop!",
+   "captions": [
+    "But let someone else",
+    "do it.",
+    "Stop! Stop!"
+   ]
+  },
+  {
+   "id": "03",
+   "gap": 0.4,
+   "tts": "Same foot. Same feather. So what's different? Let's ask a robot.",
+   "captions": [
+    "Same foot.",
+    "Same feather.",
+    "So what's different?",
+    "Let's ask a robot."
+   ],
+   "slow": 0.93
+  },
+  {
+   "id": "04",
+   "gap": 0.3,
+   "tts": "Scientists built one that you steer. Your left hand moves, it strokes your right palm. And it hardly tickles.",
+   "captions": [
+    "Scientists built one",
+    "that you steer.",
+    "Your left hand moves,",
+    "it strokes",
+    "your right palm.",
+    "And it hardly tickles."
+   ]
+  },
+  {
+   "id": "05",
+   "gap": 0.35,
+   "tts": "But then they cheat. They make the robot a tiny bit late.",
+   "captions": [
+    "But then they cheat.",
+    "They make the robot",
+    "a tiny bit late."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "06",
+   "gap": 0.45,
+   "tts": "And now it tickles more!",
+   "captions": [
+    "And now",
+    "it tickles more!"
+   ]
+  },
+  {
+   "id": "07",
+   "gap": 0.5,
+   "tts": "Because your brain knows your own moves before you feel them. So it turns the tickle down. A late touch wasn't in the plan.",
+   "captions": [
+    "Because your brain",
+    "knows your own moves",
+    "before you feel them.",
+    "So it turns",
+    "the tickle down.",
+    "A late touch",
+    "wasn't in the plan."
+   ],
+   "slow": 0.92,
+   "answer_from": 0
+  },
+  {
+   "id": "08",
+   "gap": 0.4,
+   "tts": "So next time somebody tickles you, tickle yourself too. It can turn their tickle down.",
+   "captions": [
+    "So next time",
+    "somebody tickles you,",
+    "tickle yourself too.",
+    "It can turn",
+    "their tickle down."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "09",
+   "gap": 0.45,
+   "tts": "Now you can explain why you can't tickle yourself.",
+   "captions": [
+    "Now you can explain",
+    "why you can't",
+    "tickle yourself."
+   ],
+   "slow": 0.9
+  }
+ ],
+ "sfx": [
+  [
+   "scritch",
+   "01",
+   0,
+   0.0,
+   0.5
+  ],
+  [
+   "scritch",
+   "01",
+   0,
+   0.45,
+   0.5
+  ],
+  [
+   "scritch",
+   "01",
+   1,
+   0.05,
+   0.6
+  ],
+  [
+   "scritch",
+   "01",
+   1,
+   0.6,
+   0.5
+  ],
+  [
+   "yawn",
+   "01",
+   2,
+   0.15,
+   0.5
+  ],
+  [
+   "tick",
+   "01",
+   3,
+   0.5,
+   0.4
+  ],
+  [
+   "whoosh",
+   "02",
+   0,
+   0.0,
+   0.6
+  ],
+  [
+   "slip",
+   "02",
+   0,
+   0.4,
+   0.2
+  ],
+  [
+   "scritch",
+   "02",
+   1,
+   0.05,
+   0.6
+  ],
+  [
+   "giggle",
+   "02",
+   2,
+   0.75,
+   0.5
+  ],
+  [
+   "squish",
+   "02",
+   2,
+   0.5,
+   0.4
+  ],
+  [
+   "giggle",
+   "02",
+   2,
+   1.35,
+   0.4
+  ],
+  [
+   "slap",
+   "03",
+   0,
+   0.0,
+   0.5
+  ],
+  [
+   "pop",
+   "03",
+   1,
+   -0.05,
+   0.5
+  ],
+  [
+   "boing",
+   "03",
+   2,
+   0.1,
+   0.3
+  ],
+  [
+   "servo",
+   "03",
+   3,
+   0.1,
+   0.5
+  ],
+  [
+   "ding",
+   "03",
+   3,
+   0.75,
+   0.3
+  ],
+  [
+   "tick",
+   "04",
+   0,
+   0.3,
+   0.4
+  ],
+  [
+   "ratchet",
+   "04",
+   1,
+   0.0,
+   0.35
+  ],
+  [
+   "servo",
+   "04",
+   2,
+   0.1,
+   0.35
+  ],
+  [
+   "servo",
+   "04",
+   2,
+   0.6,
+   0.35
+  ],
+  [
+   "scritch",
+   "04",
+   3,
+   0.1,
+   0.5
+  ],
+  [
+   "scritch",
+   "04",
+   4,
+   0.3,
+   0.4
+  ],
+  [
+   "tick",
+   "04",
+   5,
+   0.4,
+   0.4
+  ],
+  [
+   "tick",
+   "05",
+   0,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "05",
+   0,
+   0.4,
+   0.5
+  ],
+  [
+   "tick",
+   "05",
+   0,
+   0.7,
+   0.5
+  ],
+  [
+   "tick",
+   "05",
+   0,
+   1.0,
+   0.5
+  ],
+  [
+   "ratchet",
+   "05",
+   1,
+   0.1,
+   0.5
+  ],
+  [
+   "click",
+   "05",
+   2,
+   0.05,
+   0.7
+  ],
+  [
+   "tick",
+   "05",
+   2,
+   0.4,
+   0.5
+  ],
+  [
+   "servo",
+   "05",
+   2,
+   0.75,
+   0.5
+  ],
+  [
+   "scritch",
+   "06",
+   0,
+   0.0,
+   0.6
+  ],
+  [
+   "giggle",
+   "06",
+   1,
+   0.2,
+   0.4
+  ],
+  [
+   "slideup",
+   "06",
+   1,
+   0.5,
+   0.35
+  ],
+  [
+   "whoosh",
+   "07",
+   0,
+   -0.25,
+   0.5
+  ],
+  [
+   "slide",
+   "07",
+   1,
+   0.05,
+   0.5
+  ],
+  [
+   "ding",
+   "07",
+   2,
+   0.2,
+   0.35
+  ],
+  [
+   "ratchet",
+   "07",
+   3,
+   0.05,
+   0.6
+  ],
+  [
+   "unpop",
+   "07",
+   4,
+   0.9,
+   0.5
+  ],
+  [
+   "alarm",
+   "07",
+   5,
+   0.0,
+   0.35
+  ],
+  [
+   "slideup",
+   "07",
+   6,
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh",
+   "08",
+   0,
+   -0.1,
+   0.5
+  ],
+  [
+   "giggle",
+   "08",
+   0,
+   0.35,
+   0.4
+  ],
+  [
+   "scritch",
+   "08",
+   2,
+   0.1,
+   0.5
+  ],
+  [
+   "ratchet",
+   "08",
+   3,
+   -0.05,
+   0.5
+  ],
+  [
+   "slidedown",
+   "08",
+   4,
+   0.15,
+   0.5
+  ],
+  [
+   "pop",
+   "09",
+   0,
+   0.1,
+   0.4
+  ],
+  [
+   "ding",
+   "09",
+   0,
+   0.55,
+   0.4
+  ],
+  [
+   "scritch",
+   "09",
+   1,
+   0.0,
+   0.5
+  ],
+  [
+   "scritch",
+   "09",
+   2,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "09",
+   2,
+   0.9,
+   0.5
+  ]
+ ]
+}

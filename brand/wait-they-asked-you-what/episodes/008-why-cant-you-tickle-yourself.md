@@ -1,7 +1,7 @@
 # 008: Why can't you tickle yourself?
 
-**Status:** script for the creator's approval. Nothing generated, no credits spent.
-**Story shape:** mini mystery, about 44 s (113 words, about 2.7 words a second, slower than 007).
+**Status:** made. Script approved by the creator 2026-12-30. Film `008-why-cant-you-tickle-yourself.mp4`, cover `008-cover.jpg`, copy `008-social-copy.md`, notes `008-production.md`.
+**Story shape:** mini mystery, 44 s (113 words, about 2.6 words a second overall, slower than 007).
 **Topic score:** 9/10. Everyone has tried it 2 · starts odd 2 · real clues and a late reveal 2 · visible on mute 1 (the brain part needs a picture of its own) · adults want it too 2.
 **Trouble line:** The mascot wants a giggle, but its own foot won't tickle, and it can't work out what it's doing wrong.
 **Title:** Why You Can't Tickle Yourself
@@ -14,11 +14,11 @@
 - **Clue 2:** a robot that you steer hardly tickles either.
 - **Clue 3:** the same robot, a moment late, tickles more.
 - **Late reveal:** your brain knows your own moves in advance and turns the feeling down.
-- **Planted early, paid off late:** at 2 s we meet the brain, yawning, one hand behind its back. At the reveal the camera swings round: that hand has been on the TICKLE dial all along.
+- **Planted early, paid off late:** at 2 s we meet the brain, yawning, one hand behind its back. At the reveal the camera swings round: that hand has been on the TICKLE dial all along. *(As drawn: the dial sits beside the yawning brain at 2.4 s, already turned down, and the reveal shows its hand doing it.)*
 - **Link back to the start:** the mystery hand gives the mascot the feather, and it tries its own foot again.
 
 ## Timed script
-Times are estimates until the voice is recorded.
+The times below were the plan. The measured ones are in `008-audio/timeline.json`.
 
 | # | Time | Spoken (Benji) | What moves, and how close we are | Label | Sound |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ The papers' own sites are blocked from this session, so these rest on search sum
 Links (seen through search only): https://gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf · https://pubmed.ncbi.nlm.nih.gov/10943682/ · https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9489287/ · https://medicalxpress.com/news/2022-10-response-humans-theory-people.html
 
 ## Cost
-Voice: one Eleven v4 take, about 3 credits (estimated from 007's price per word). Pictures, movement and sound effects are drawn in code, and the music is reused, so they cost none.
+Voice: one Eleven v4 take, 3.45 credits. Pictures, movement and sound effects are drawn in code, and the music is reused, so they cost none.
 
 ## Final check
 | Check | Result |
@@ -87,7 +87,7 @@ Voice: one Eleven v4 take, about 3 credits (estimated from 007's price per word)
 | Right story shape, 3–4 clues | Pass (3) |
 | BUT or SO between beats | Pass |
 | Late reveal held back | Pass (line 7) |
-| Clear on mute | To check on the drawn frames; the dial carries the reveal |
+| Clear on mute | Pass on the drawn frames; the dial and the MY PLAN slip carry the reveal |
 | Mascot doing something | Pass |
 | No fun-fact list, recap or follow request | Pass (closing line is the creator's exception) |
 | Ending connects to the opening | Pass |

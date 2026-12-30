@@ -99,6 +99,19 @@ def fx(name):
         for s in (np.arange(4) * .19 if big else np.sort(rng.uniform(0, .82, 16))):
             f = rng.uniform(170, 240) if big else rng.uniform(700, 1500); n = sweep(d, f, f * 1.8) * np.sin(np.pi * T(d) / d); i = int(s * SR); y[i:i + len(n)] += n * (.8 if big else .3)
         return y
+    if name == 'scritch':                                # feather or brush: three quick light strokes
+        y = np.zeros(int(.5 * SR))
+        for j in range(3): n = noise(.13, 2500, 8000) * np.sin(np.pi * T(.13) / .13) ** 2; i = int(j * .16 * SR); y[i:i + len(n)] += n * .55
+        return y
+    if name == 'servo': x = T(.45); return (np.sign(sweep(.45, 210, 420)) * .25 + sweep(.45, 840, 1680) * .3) * np.sin(np.pi * x / .45) ** .5
+    if name == 'slidedown': x = T(.9); return sweep(.9, 1250, 260) * np.sin(np.pi * x / .9) ** .4 * .45
+    if name == 'slideup': x = T(.5); return sweep(.5, 320, 1300) * np.sin(np.pi * x / .5) ** .4 * .45
+    if name == 'yawn': x = T(1.0); f = 210 + 120 * np.sin(np.pi * x / 1.0) - 60 * x; return (np.sin(2 * np.pi * np.cumsum(f) / SR) + .4 * np.sin(4 * np.pi * np.cumsum(f) / SR) + .1 * noise(1.0, 400, 1500)) * np.sin(np.pi * x) * .5
+    if name == 'giggle':                                 # a toy-like tee-hee: six short falling chirps
+        y = np.zeros(int(.9 * SR))
+        for j in range(6): d = .09; f = 760 - 45 * j + 90 * (j % 2); n = (sweep(d, f * 1.15, f * .85) + .35 * sweep(d, f * 2.3, f * 1.7)) * np.sin(np.pi * T(d) / d); i = int(j * .135 * SR); y[i:i + len(n)] += n * .5
+        return y
+    if name == 'alarm': x = T(.7); return np.sign(np.sin(2 * np.pi * np.where((x * 7).astype(int) % 2, 660, 880) * x)) * .28 * np.minimum(1, (.7 - x) * 15)
     raise SystemExit('unknown effect ' + name)
 
 def mix():
