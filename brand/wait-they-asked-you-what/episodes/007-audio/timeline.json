@@ -1,0 +1,311 @@
+{
+ "total": 60.829,
+ "lines": {
+  "01": {
+   "start": 0.1,
+   "end": 4.6952607709750565,
+   "cues": [
+    0.1,
+    2.54
+   ]
+  },
+  "02": {
+   "start": 4.9452607709750565,
+   "end": 9.124489795918368,
+   "cues": [
+    4.945,
+    6.465,
+    7.825
+   ]
+  },
+  "03": {
+   "start": 9.374489795918368,
+   "end": 14.359002267573697,
+   "cues": [
+    9.374,
+    11.034,
+    12.614
+   ]
+  },
+  "04": {
+   "start": 14.609002267573697,
+   "end": 19.92437641723356,
+   "cues": [
+    14.609,
+    16.829,
+    18.009
+   ]
+  },
+  "05": {
+   "start": 20.22437641723356,
+   "end": 25.815646258503403,
+   "cues": [
+    20.224,
+    22.864,
+    23.744
+   ]
+  },
+  "06": {
+   "start": 26.165646258503404,
+   "end": 33.11387755102041,
+   "cues": [
+    26.166,
+    29.886,
+    31.066,
+    32.066
+   ]
+  },
+  "07": {
+   "start": 33.56387755102041,
+   "end": 37.07215419501134,
+   "cues": [
+    33.564,
+    34.724
+   ]
+  },
+  "08": {
+   "start": 37.422154195011345,
+   "end": 41.76798185941044,
+   "cues": [
+    37.422,
+    39.282,
+    40.382
+   ]
+  },
+  "09": {
+   "start": 42.11798185941044,
+   "end": 51.993356009070304,
+   "cues": [
+    42.118,
+    42.918,
+    44.398,
+    46.718,
+    47.918,
+    49.898
+   ]
+  },
+  "10": {
+   "start": 52.3933560090703,
+   "end": 57.252902494331074,
+   "cues": [
+    52.393,
+    53.633,
+    55.413
+   ]
+  },
+  "11": {
+   "start": 57.70290249433108,
+   "end": 59.82936507936509,
+   "cues": [
+    57.703,
+    58.623
+   ]
+  }
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 2.54,
+   "text": "Your new toilet is a hole in the floor.",
+   "answer": false
+  },
+  {
+   "start": 2.54,
+   "end": 4.895,
+   "text": "And the smell wants out.",
+   "answer": false
+  },
+  {
+   "start": 4.945,
+   "end": 6.465,
+   "text": "So you put a lid on it.",
+   "answer": false
+  },
+  {
+   "start": 6.465,
+   "end": 7.825,
+   "text": "But sooner or later,",
+   "answer": false
+  },
+  {
+   "start": 7.825,
+   "end": 9.324,
+   "text": "you have to lift the lid.",
+   "answer": false
+  },
+  {
+   "start": 9.374,
+   "end": 11.034,
+   "text": "So put a bend in the pipe.",
+   "answer": false
+  },
+  {
+   "start": 11.034,
+   "end": 12.614,
+   "text": "A little water gets stuck there,",
+   "answer": false
+  },
+  {
+   "start": 12.614,
+   "end": 14.559,
+   "text": "and the smell can't get through.",
+   "answer": false
+  },
+  {
+   "start": 14.609,
+   "end": 16.829,
+   "text": "But now your paper is stuck too.",
+   "answer": false
+  },
+  {
+   "start": 16.829,
+   "end": 18.009,
+   "text": "Pour in a cup of water,",
+   "answer": false
+  },
+  {
+   "start": 18.009,
+   "end": 20.124,
+   "text": "and it just trickles over the bend.",
+   "answer": false
+  },
+  {
+   "start": 20.224,
+   "end": 22.864,
+   "text": "So pour in a whole bucket, all at once.",
+   "answer": false
+  },
+  {
+   "start": 22.864,
+   "end": 23.744,
+   "text": "Whoosh!",
+   "answer": false
+  },
+  {
+   "start": 23.744,
+   "end": 26.016,
+   "text": "The rush shoves everything over the bend.",
+   "answer": false
+  },
+  {
+   "start": 26.166,
+   "end": 29.886,
+   "text": "But now you need a full bucket every single time.",
+   "answer": false
+  },
+  {
+   "start": 29.886,
+   "end": 31.066,
+   "text": "So hang it on the wall,",
+   "answer": false
+  },
+  {
+   "start": 31.066,
+   "end": 32.066,
+   "text": "put a plug in the bottom,",
+   "answer": false
+  },
+  {
+   "start": 32.066,
+   "end": 33.314,
+   "text": "and pull a handle.",
+   "answer": false
+  },
+  {
+   "start": 33.564,
+   "end": 34.724,
+   "text": "Genius!",
+   "answer": false
+  },
+  {
+   "start": 34.724,
+   "end": 37.272,
+   "text": "But the tap that fills it never stops.",
+   "answer": false
+  },
+  {
+   "start": 37.422,
+   "end": 39.282,
+   "text": "So float a ball on the water.",
+   "answer": false
+  },
+  {
+   "start": 39.282,
+   "end": 40.382,
+   "text": "The water lifts the ball,",
+   "answer": false
+  },
+  {
+   "start": 40.382,
+   "end": 41.968,
+   "text": "and the ball shuts the tap.",
+   "answer": false
+  },
+  {
+   "start": 42.118,
+   "end": 42.918,
+   "text": "Now add a seat,",
+   "answer": false
+  },
+  {
+   "start": 42.918,
+   "end": 44.398,
+   "text": "and look down.",
+   "answer": false
+  },
+  {
+   "start": 44.398,
+   "end": 46.718,
+   "text": "That little puddle isn't waiting for you.",
+   "answer": true
+  },
+  {
+   "start": 46.718,
+   "end": 47.918,
+   "text": "It's the water in the bend,",
+   "answer": true
+  },
+  {
+   "start": 47.918,
+   "end": 49.898,
+   "text": "still holding back the smell.",
+   "answer": true
+  },
+  {
+   "start": 49.898,
+   "end": 52.193,
+   "text": "And every flush leaves a fresh one.",
+   "answer": true
+  },
+  {
+   "start": 52.393,
+   "end": 53.633,
+   "text": "But go away for long enough,",
+   "answer": false
+  },
+  {
+   "start": 53.633,
+   "end": 55.413,
+   "text": "and the puddle dries up.",
+   "answer": false
+  },
+  {
+   "start": 55.413,
+   "end": 57.453,
+   "text": "And guess what climbs back out.",
+   "answer": false
+  },
+  {
+   "start": 57.703,
+   "end": 58.623,
+   "text": "Now you can explain",
+   "answer": false
+  },
+  {
+   "start": 58.623,
+   "end": 60.029,
+   "text": "how a toilet works.",
+   "answer": false
+  }
+ ]
+}

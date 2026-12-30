@@ -1,7 +1,7 @@
 # 007: How does a toilet work?
 
-**Status:** script for the creator's approval. Nothing generated, no credits spent.
-**Story shape:** build chain, 7 links, about 64 s.
+**Status:** made (script approved 2026-12-30). See `007-production.md`.
+**Story shape:** build chain, 7 links, 61 s.
 **Topic score:** 10/10. Everyone uses one 2 · starts from something simple 2 · seven linked failures 2 · visible on mute 2 · adults want it too 2.
 **Trouble line:** The mascot wants a toilet that doesn't stink, but the smell keeps climbing back out, and if it fails the whole house smells.
 **Title:** Building a Toilet From a Hole in the Floor
@@ -21,7 +21,7 @@
 **Held back for late:** the puddle in the bowl is the water in the bend, and it's there to block the smell.
 
 ## Timed script
-Times are estimates until the voice is recorded.
+Times are the plan from the script stage; the real ones are in `007-audio/timeline.json`.
 
 | # | Time | Spoken (Benji) | What moves | Label | Sound |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Read through search summaries, not opened page by page.
 Links: https://home.howstuffworks.com/toilet2.htm · https://www.thisoldhouse.com/plumbing/how-a-trap-can-lose-water · https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-topic/business-finance-and-innovation/toilet-design/ · https://www.mentalfloss.com/live-smarter/home/why-you-can-flush-toilet-pouring-water-right-bowl · https://www.victorianplumbing.co.uk/bathroom-ideas-and-inspiration/how-a-toilet-cistern-works · https://home.howstuffworks.com/home-improvement/household-hints/cleaning-organizing/sewage-small-in-your-bathroom.htm · https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8316475
 
 ## Cost
-Voice: one Eleven v4 take, about 4.8 credits (estimated from 006's price per letter). Pictures, movement and effects are drawn in code and the music is reused, so they cost none.
+Voice: one Eleven v4 take, 5.06 credits. Pictures, movement and effects are drawn in code and the music is reused, so they cost none.
 
 ## Final check
 | Check | Result |
@@ -90,7 +90,7 @@ Voice: one Eleven v4 take, about 4.8 credits (estimated from 006's price per let
 | Right story shape, 5 or more linked problems | Pass (7) |
 | BUT or SO between beats | Pass (line 9 is the payoff and turns on "Now") |
 | Late reveal held back | Pass (line 9) |
-| Clear on mute | To check on the drawn frames |
+| Clear on mute | Pass on the drawn frames |
 | Mascot doing something | Pass |
 | No fun-fact list, recap or follow request | Pass (closing line is the creator's exception) |
 | Ending connects to the opening | Pass |

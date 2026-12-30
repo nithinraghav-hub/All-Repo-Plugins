@@ -93,6 +93,12 @@ def fx(name):
         return y
     if name == 'trombone':
         y = np.concatenate([np.sin(2 * np.pi * f * T(d) + v * np.sin(2 * np.pi * 6 * T(d))) * np.minimum(1, np.minimum(T(d) * 30, (d - T(d)) * 20)) for f, d, v in ((233, .24, 0), (208, .6, .8))]); return np.tanh(y * 2) * .45
+    if name == 'flush': x = T(1.5); return noise(1.5, 180, 1800) * np.minimum(1, x * 9) * np.exp(-np.maximum(0, x - .45) * 2.6) * (.8 + .2 * np.sin(2 * np.pi * 7 * x))
+    if name in ('glug', 'trickle'):                      # water: rising bubble notes, big and slow or small and quick
+        big = name == 'glug'; y = np.zeros(int(.9 * SR)); d = .13 if big else .05
+        for s in (np.arange(4) * .19 if big else np.sort(rng.uniform(0, .82, 16))):
+            f = rng.uniform(170, 240) if big else rng.uniform(700, 1500); n = sweep(d, f, f * 1.8) * np.sin(np.pi * T(d) / d); i = int(s * SR); y[i:i + len(n)] += n * (.8 if big else .3)
+        return y
     raise SystemExit('unknown effect ' + name)
 
 def mix():

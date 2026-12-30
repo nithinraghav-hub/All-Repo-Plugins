@@ -1,0 +1,406 @@
+{
+ "id": "007",
+ "slug": "how-does-a-toilet-work",
+ "title": "Building a Toilet From a Hole in the Floor",
+ "kind": "animated puppet (tools/wtayw/puppet)",
+ "voice": {
+  "model": "elevenlabs_v4",
+  "stability": 0.6,
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji",
+  "job": "9a3c6250-7205-41bb-898b-404f413776ae",
+  "take": "one take of the whole script"
+ },
+ "voice_tempo": 1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.1,
+   "tts": "Your new toilet is a hole in the floor. And the smell wants out.",
+   "captions": [
+    "Your new toilet is a hole in the floor.",
+    "And the smell wants out."
+   ]
+  },
+  {
+   "id": "02",
+   "gap": 0.25,
+   "tts": "So you put a lid on it. But sooner or later, you have to lift the lid.",
+   "captions": [
+    "So you put a lid on it.",
+    "But sooner or later,",
+    "you have to lift the lid."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "03",
+   "gap": 0.25,
+   "tts": "So put a bend in the pipe. A little water gets stuck there, and the smell can't get through.",
+   "captions": [
+    "So put a bend in the pipe.",
+    "A little water gets stuck there,",
+    "and the smell can't get through."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "04",
+   "gap": 0.25,
+   "tts": "But now your paper is stuck too. Pour in a cup of water, and it just trickles over the bend.",
+   "captions": [
+    "But now your paper is stuck too.",
+    "Pour in a cup of water,",
+    "and it just trickles over the bend."
+   ],
+   "slow": 0.92
+  },
+  {
+   "id": "05",
+   "gap": 0.3,
+   "tts": "So pour in a whole bucket, all at once. Whoosh! The rush shoves everything over the bend.",
+   "captions": [
+    "So pour in a whole bucket, all at once.",
+    "Whoosh!",
+    "The rush shoves everything over the bend."
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.35,
+   "tts": "But now you need a full bucket every single time. So hang it on the wall, put a plug in the bottom, and pull a handle.",
+   "captions": [
+    "But now you need a full bucket every single time.",
+    "So hang it on the wall,",
+    "put a plug in the bottom,",
+    "and pull a handle."
+   ],
+   "slow": 0.95
+  },
+  {
+   "id": "07",
+   "gap": 0.45,
+   "tts": "Genius! But the tap that fills it never stops.",
+   "captions": [
+    "Genius!",
+    "But the tap that fills it never stops."
+   ]
+  },
+  {
+   "id": "08",
+   "gap": 0.35,
+   "tts": "So float a ball on the water. The water lifts the ball, and the ball shuts the tap.",
+   "captions": [
+    "So float a ball on the water.",
+    "The water lifts the ball,",
+    "and the ball shuts the tap."
+   ],
+   "slow": 0.95
+  },
+  {
+   "id": "09",
+   "gap": 0.35,
+   "tts": "Now add a seat, and look down. That little puddle isn't waiting for you. It's the water in the bend, still holding back the smell. And every flush leaves a fresh one.",
+   "captions": [
+    "Now add a seat,",
+    "and look down.",
+    "That little puddle isn't waiting for you.",
+    "It's the water in the bend,",
+    "still holding back the smell.",
+    "And every flush leaves a fresh one."
+   ],
+   "slow": 0.93,
+   "answer_from": 2
+  },
+  {
+   "id": "10",
+   "gap": 0.4,
+   "tts": "But go away for long enough, and the puddle dries up. And guess what climbs back out.",
+   "captions": [
+    "But go away for long enough,",
+    "and the puddle dries up.",
+    "And guess what climbs back out."
+   ],
+   "slow": 0.94
+  },
+  {
+   "id": "11",
+   "gap": 0.45,
+   "tts": "Now you can explain how a toilet works.",
+   "captions": [
+    "Now you can explain",
+    "how a toilet works."
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "ghost",
+   "01",
+   0,
+   0.1,
+   0.35
+  ],
+  [
+   "squish",
+   "01",
+   1,
+   0.1,
+   0.4
+  ],
+  [
+   "splat",
+   "02",
+   0,
+   0.8,
+   0.6
+  ],
+  [
+   "whoosh",
+   "02",
+   2,
+   0.5,
+   0.5
+  ],
+  [
+   "ghost",
+   "02",
+   2,
+   0.8,
+   0.35
+  ],
+  [
+   "ratchet",
+   "03",
+   0,
+   0.2,
+   0.4
+  ],
+  [
+   "glug",
+   "03",
+   1,
+   0.3,
+   0.6
+  ],
+  [
+   "boing",
+   "03",
+   2,
+   0.5,
+   0.4
+  ],
+  [
+   "pop",
+   "04",
+   0,
+   0.2,
+   0.4
+  ],
+  [
+   "trickle",
+   "04",
+   1,
+   0.3,
+   0.5
+  ],
+  [
+   "trickle",
+   "04",
+   2,
+   0.0,
+   0.4
+  ],
+  [
+   "slip",
+   "05",
+   0,
+   0.2,
+   0.25
+  ],
+  [
+   "flush",
+   "05",
+   1,
+   0.0,
+   0.9
+  ],
+  [
+   "pop",
+   "05",
+   2,
+   1.4,
+   0.4
+  ],
+  [
+   "slap",
+   "06",
+   0,
+   0.4,
+   0.4
+  ],
+  [
+   "slap",
+   "06",
+   0,
+   1.2,
+   0.4
+  ],
+  [
+   "ratchet",
+   "06",
+   1,
+   0.1,
+   0.5
+  ],
+  [
+   "pop",
+   "06",
+   2,
+   0.3,
+   0.5
+  ],
+  [
+   "click",
+   "06",
+   3,
+   0.4,
+   0.7
+  ],
+  [
+   "flush",
+   "06",
+   3,
+   0.6,
+   0.5
+  ],
+  [
+   "ding",
+   "07",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "trickle",
+   "07",
+   1,
+   0.0,
+   0.5
+  ],
+  [
+   "flush",
+   "07",
+   1,
+   0.9,
+   0.5
+  ],
+  [
+   "pop",
+   "08",
+   0,
+   0.4,
+   0.5
+  ],
+  [
+   "squish",
+   "08",
+   1,
+   0.2,
+   0.4
+  ],
+  [
+   "click",
+   "08",
+   2,
+   0.5,
+   0.8
+  ],
+  [
+   "slide",
+   "09",
+   0,
+   -0.15,
+   0.4
+  ],
+  [
+   "splat",
+   "09",
+   0,
+   0.6,
+   0.5
+  ],
+  [
+   "whoosh",
+   "09",
+   1,
+   0.1,
+   0.4
+  ],
+  [
+   "boing",
+   "09",
+   4,
+   0.3,
+   0.35
+  ],
+  [
+   "flush",
+   "09",
+   5,
+   0.2,
+   0.4
+  ],
+  [
+   "slide",
+   "10",
+   0,
+   -0.15,
+   0.4
+  ],
+  [
+   "tick",
+   "10",
+   1,
+   0.0,
+   0.6
+  ],
+  [
+   "tick",
+   "10",
+   1,
+   0.4,
+   0.6
+  ],
+  [
+   "tick",
+   "10",
+   1,
+   0.8,
+   0.6
+  ],
+  [
+   "ghost",
+   "10",
+   2,
+   0.5,
+   0.4
+  ],
+  [
+   "pop",
+   "11",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "ghost",
+   "11",
+   1,
+   0.7,
+   0.35
+  ]
+ ]
+}
