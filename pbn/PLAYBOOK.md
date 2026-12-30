@@ -10,7 +10,7 @@ The owner then (1) combines the two new designs in the PrintKK dashboard, (2) pr
 ## Environment requirements
 
 - Cloud environment **Default**. It has the `api-key` network secret for `*.printkk.com`, the env var `PRINTKK_SECRET_KEY`, and the allowed host `d8j0ntlcm91z4.cloudfront.net` (Higgsfield result CDN).
-- Connectors: **Higgsfield** (generate) and **Shopify**.
+- Connectors: **Higgsfield** (generate) and **Shopify**; the daily run also needs **Google Drive** for the part E inbox (if it is missing, skip part E, carry on with part D and say so in the email).
 - Client: `pbn/pk.py` (`call`, `upload_image`, `create_design`). Run Python from the repo root with `sys.path.insert(0, "pbn")`.
 - If the ping `python3 pbn/pk.py GET /api/v1/general/ping` fails, stop. Notify the owner with the error and do no other work.
 
@@ -186,6 +186,7 @@ Use "Santa at Work - Paint by Numbers Kit - 50x40 cm" as the reference product. 
 The owner supplied 55 prompts, saved in order in `pbn/prompt_list.json`. A separate scheduled task runs **every day** and makes **one design per day, in list order** (Christmas prompts included, in their place). It runs alongside the Mon/Wed/Fri themed run, so some days produce two designs.
 
 1. **Polish** (part A) any unpolished drafts first, exactly as in part A.
+   Then check the **Google Drive inbox** (part E). If it holds a file that has no design yet, make that kit (part E) instead of the next prompt, and skip steps 2-7 below unless part E fell back.
 2. **Find the next prompt:** the lowest `day` whose `<design>` has no PrintKK design yet. List designs with `GET /api/v1/design/page` (page through all) and match on the **base name** `<design> - Paint by Numbers Kit - 50x40 cm`, ignoring any "(Framed)" or "(Kit only)" ending and case. A design counts as existing if any design has that base name. When the owner combines a pair in PrintKK, they rename the combined design to the base name (no "(Framed)"), because it covers both; the Framed kit / Kit only difference stays in the variants (owner, 2026-12-13). So the uncombined pair looks like `... (Framed)` + `... (Kit only)` and the combined one has the plain base name. Ignore designs named "DELETE ME". If all 55 exist, make nothing, and tell the owner the list is finished.
 3. **Generate** with `generate_image`: model `gpt_image_2_6`, `aspect_ratio: "5:4"`, `resolution: "2k"`, `quality: "high"`, `use_unlim: false`. Use the item's `prompt` **word for word**, then append the **PBN style note** from `.claude/skills/pbn-design-optimisation/SKILL.md` (owner, 2026-12-23; read that skill in full first). It is already adapted to a wide 5:4 composition, keeps details away from the edges and names no artists. (`original_prompt` is the owner's text, for reference only.)
 4. **Check** the image as in B step 3 (full resolution, safety window, no text, no seams) **and** with the PBN design check in the skill (`pbn/pbn_check.py` plus the visual score; quality score 90 or more). Up to **3 paintings** are allowed; if none passes, skip that day and tell the owner with the scores, reasons and links. Spend no more than 10 credits in this run.
@@ -193,6 +194,20 @@ The owner supplied 55 prompts, saved in order in `pbn/prompt_list.json`. A separ
 6. **Create both designs:** `python3 pbn/make_kit.py "<design>" <4k result_url> '<tags JSON>' <scratch dir>`. Tags: up to 4, each 20 characters or fewer. The first tag is the category (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical`, `Seasonal` or `People`), then subjects. It creates the framed BRRKR and kit-only WJMTR designs. Look at the framed and kit mockups it saves and confirm the main subjects are fully visible.
 7. **Save the 2K artwork** to Shopify Files as in B step 6 (`<design-slug>-pbn-artwork.png`).
 8. **Email** the summary as in B step 7: the day number and design, both codes, "combine these two in PrintKK → Publish", drafts polished, and credits used.
+
+## E. Owner-supplied artwork (Google Drive inbox, from 2026-12-30)
+
+The owner makes some paintings themselves in **Midjourney** (their own generations under their paid plan, not images taken from the Midjourney gallery) and drops them in the Google Drive folder **"ToyGenie PBN inbox"** (folder id `1TbM17idN2UpmZQj1lHS82rNzIBTinltQ`, account marketing.toygenie@gmail.com). The **daily run checks this inbox first**: if a file is waiting, that run makes ONE kit from it **instead of** the next prompt-list item. Only one design per run either way.
+
+1. **Find the next file:** `search_files` with `parentId = '1TbM17idN2UpmZQj1lHS82rNzIBTinltQ' and mimeType contains 'image/'`, oldest first by `createdTime`. The **file name, without its extension, is the design name** (for example `Sunflower Barn at Dusk.png` → design "Sunflower Barn at Dusk"); tidy only its capitals and spacing. Skip a file if a PrintKK design already has that base name (same matching as part D step 2): it has been done. Skip files whose name starts with `REJECTED` or `x ` (owner's way of parking one). Never move, rename, trash or edit the owner's files (the Drive connector can't change files it didn't create anyway).
+2. **Download** it with `download_file_content`; the tool saves the bytes to a local file and gives its path. Copy it into the scratch dir.
+3. **Shape:** it must be landscape. Aspect ratio 1.20 to 1.30 (5:4 is 1.25) is fine as it is. Anything else: if a centre crop to 5:4 removes no more than 4% of the width or height, crop it with PIL; otherwise don't use it and report "not 5:4 landscape, please regenerate with --ar 5:4". Shorter side must be at least 1400 px; if smaller, report it and stop.
+4. **Check** exactly as for a generated painting: the safety window (B step 3) **and** the PBN design check in `.claude/skills/pbn-design-optimisation/SKILL.md` (`python3 pbn/pbn_check.py` plus the visual score; quality score 90 or more, every check passed). There is **no regenerate**: if it fails, don't use it. Report the scores, the reasons and what to change in Midjourney (for example "simplify the foliage", "move the subject in from the left edge", "less fine texture"), then fall back to the normal part D prompt-list design in the same run.
+5. **Upload to Higgsfield** for the upscale: `media_upload` (filename `<design-slug>.png`, or `.jpg` to match), `curl -X PUT -H "Content-Type: <type>" --data-binary @<file> '<upload_url>'` (expect HTTP 200), then `media_confirm` with type `image`. Keep the returned `url` (a CloudFront link to the uploaded original).
+6. **Upscale** with `upscale_image`: `image_id` = the media id, the image's own width and height, `resolution: "4k"` (2 credits; this is the only Higgsfield cost for an inbox kit).
+7. **Create both designs** with `make_kit.py` and the 4k result URL, as in part D step 6. Tags: pick the category from the picture (`Floral`, `Landscape`, `Animals`, `Masterpiece`, `Whimsical`, `Seasonal` or `People`), then subjects. Look at the mockups.
+8. **Save the artwork** to Shopify Files as in B step 6, with `originalSource` = the step 5 `url` (the owner's original; if over 20 MB, upload a JPEG at quality 92 the same way and use that) and filename `<design-slug>-pbn-artwork.png` (or `.jpg`).
+9. **Email** as in part D, saying "Inbox (Midjourney): <file name>" in place of the day number, with the quality scores. Also list any inbox files that were skipped or failed, and why.
 
 ## Never
 - Never set a product Active, delete products, or change products already tagged `Standard Paint-by-Numbers`.
