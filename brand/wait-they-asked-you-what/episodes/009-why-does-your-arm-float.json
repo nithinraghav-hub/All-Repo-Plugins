@@ -1,0 +1,614 @@
+{
+ "id": "009",
+ "slug": "why-does-your-arm-float",
+ "title": "Why Your Arm Floats Up By Itself",
+ "kind": "animated puppet (tools/wtayw/puppet)",
+ "voice": {
+  "model": "elevenlabs_v4",
+  "stability": 0.6,
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji",
+  "job": "07d8de49-5079-4f0e-b473-2525e454f5a2",
+  "take": "one take of the whole script"
+ },
+ "voice_tempo": 1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.1,
+   "tts": "Someone asks who'll wash the dishes. And your arm goes up! But you didn't raise it.",
+   "captions": [
+    "Someone asks",
+    "who'll wash the dishes.",
+    "And your arm goes up!",
+    "But you didn't raise it."
+   ],
+   "slow": 0.95
+  },
+  {
+   "id": "02",
+   "gap": 0.35,
+   "tts": "Rewind. You pushed the back of your hand against a doorway, hard, for thirty seconds. Then you stepped away.",
+   "captions": [
+    "Rewind.",
+    "You pushed the back",
+    "of your hand",
+    "against a doorway,",
+    "hard,",
+    "for thirty seconds.",
+    "Then you stepped away."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "03",
+   "gap": 0.4,
+   "tts": "So has your arm gone light? Nope. Your own shoulder muscle is hauling it up.",
+   "captions": [
+    "So has your arm",
+    "gone light?",
+    "Nope.",
+    "Your own",
+    "shoulder muscle",
+    "is hauling it up."
+   ],
+   "slow": 0.9
+  },
+  {
+   "id": "04",
+   "gap": 0.35,
+   "tts": "So block it. It stops. But take the block away, and up it goes again.",
+   "captions": [
+    "So block it.",
+    "It stops.",
+    "But take",
+    "the block away,",
+    "and up it goes again."
+   ],
+   "slow": 0.9
+  },
+  {
+   "id": "05",
+   "gap": 0.35,
+   "tts": "Fine. Order it down. That works! But stop trying, and... oh, come on!",
+   "captions": [
+    "Fine.",
+    "Order it down.",
+    "That works!",
+    "But stop trying, and...",
+    "oh, come on!"
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.5,
+   "tts": "So who keeps giving the order? Probably you. You stopped pushing, but the message to push is still running. You just can't feel yourself sending it.",
+   "captions": [
+    "So who keeps",
+    "giving the order?",
+    "Probably you.",
+    "You stopped pushing,",
+    "but the message",
+    "to push",
+    "is still running.",
+    "You just can't feel",
+    "yourself sending it."
+   ],
+   "slow": 0.88,
+   "answer_from": 2
+  },
+  {
+   "id": "07",
+   "gap": 0.45,
+   "tts": "Try it. It works on about three people in four.",
+   "captions": [
+    "Try it.",
+    "It works on about",
+    "three people in four."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "08",
+   "gap": 0.4,
+   "tts": "And now someone asks who wants dessert. Oh, now it stops?",
+   "captions": [
+    "And now someone asks",
+    "who wants dessert.",
+    "Oh, now it stops?"
+   ],
+   "slow": 0.95
+  },
+  {
+   "id": "09",
+   "gap": 0.45,
+   "tts": "Now you can explain why your arm floats up by itself.",
+   "captions": [
+    "Now you can explain",
+    "why your arm",
+    "floats up by itself."
+   ],
+   "slow": 0.9
+  }
+ ],
+ "sfx": [
+  [
+   "tick",
+   "01",
+   0,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "01",
+   0,
+   0.5,
+   0.5
+  ],
+  [
+   "slideup",
+   "01",
+   0,
+   0.1,
+   0.25
+  ],
+  [
+   "whoosh",
+   "01",
+   1,
+   0.05,
+   0.5
+  ],
+  [
+   "squish",
+   "01",
+   1,
+   0.35,
+   0.4
+  ],
+  [
+   "slideup",
+   "01",
+   2,
+   0.0,
+   0.55
+  ],
+  [
+   "boing",
+   "01",
+   2,
+   0.6,
+   0.3
+  ],
+  [
+   "whoosh",
+   "01",
+   3,
+   0.1,
+   0.5
+  ],
+  [
+   "whoosh",
+   "01",
+   3,
+   0.75,
+   0.5
+  ],
+  [
+   "scratch",
+   "02",
+   0,
+   -0.05,
+   0.7
+  ],
+  [
+   "squish",
+   "02",
+   1,
+   0.15,
+   0.5
+  ],
+  [
+   "ratchet",
+   "02",
+   1,
+   0.3,
+   0.3
+  ],
+  [
+   "slap",
+   "02",
+   2,
+   0.05,
+   0.6
+  ],
+  [
+   "squish",
+   "02",
+   3,
+   0.2,
+   0.4
+  ],
+  [
+   "click",
+   "02",
+   4,
+   0.0,
+   0.8
+  ],
+  [
+   "tick",
+   "02",
+   5,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "02",
+   5,
+   0.35,
+   0.5
+  ],
+  [
+   "tick",
+   "02",
+   5,
+   0.6,
+   0.5
+  ],
+  [
+   "tick",
+   "02",
+   5,
+   0.85,
+   0.5
+  ],
+  [
+   "ding",
+   "02",
+   5,
+   1.1,
+   0.4
+  ],
+  [
+   "pop",
+   "02",
+   6,
+   0.1,
+   0.4
+  ],
+  [
+   "slideup",
+   "02",
+   6,
+   1.0,
+   0.45
+  ],
+  [
+   "pop",
+   "03",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "slap",
+   "03",
+   2,
+   0.0,
+   0.7
+  ],
+  [
+   "slideup",
+   "03",
+   2,
+   0.35,
+   0.4
+  ],
+  [
+   "slide",
+   "03",
+   3,
+   0.0,
+   0.5
+  ],
+  [
+   "ratchet",
+   "03",
+   4,
+   0.0,
+   0.4
+  ],
+  [
+   "squish",
+   "03",
+   5,
+   0.05,
+   0.4
+  ],
+  [
+   "squish",
+   "03",
+   5,
+   0.45,
+   0.4
+  ],
+  [
+   "whoosh",
+   "04",
+   0,
+   0.0,
+   0.5
+  ],
+  [
+   "slap",
+   "04",
+   0,
+   0.55,
+   0.7
+  ],
+  [
+   "squish",
+   "04",
+   1,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "04",
+   1,
+   0.5,
+   0.4
+  ],
+  [
+   "whoosh",
+   "04",
+   3,
+   0.1,
+   0.5
+  ],
+  [
+   "slideup",
+   "04",
+   4,
+   0.0,
+   0.55
+  ],
+  [
+   "click",
+   "05",
+   0,
+   0.05,
+   0.4
+  ],
+  [
+   "slidedown",
+   "05",
+   1,
+   0.2,
+   0.5
+  ],
+  [
+   "ding",
+   "05",
+   2,
+   0.1,
+   0.4
+  ],
+  [
+   "slideup",
+   "05",
+   3,
+   0.45,
+   0.45
+  ],
+  [
+   "boing",
+   "05",
+   4,
+   0.05,
+   0.5
+  ],
+  [
+   "whoosh",
+   "06",
+   0,
+   -0.2,
+   0.5
+  ],
+  [
+   "tick",
+   "06",
+   0,
+   0.3,
+   0.5
+  ],
+  [
+   "tick",
+   "06",
+   0,
+   0.6,
+   0.5
+  ],
+  [
+   "whoosh",
+   "06",
+   1,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "06",
+   1,
+   0.5,
+   0.4
+  ],
+  [
+   "slide",
+   "06",
+   3,
+   0.1,
+   0.4
+  ],
+  [
+   "click",
+   "06",
+   4,
+   0.0,
+   0.6
+  ],
+  [
+   "tick",
+   "06",
+   4,
+   0.4,
+   0.5
+  ],
+  [
+   "tick",
+   "06",
+   5,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "06",
+   6,
+   0.1,
+   0.5
+  ],
+  [
+   "unpop",
+   "06",
+   7,
+   0.1,
+   0.5
+  ],
+  [
+   "squish",
+   "06",
+   8,
+   0.1,
+   0.4
+  ],
+  [
+   "pop",
+   "07",
+   0,
+   0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "07",
+   2,
+   -0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "07",
+   2,
+   0.15,
+   0.5
+  ],
+  [
+   "pop",
+   "07",
+   2,
+   0.37,
+   0.5
+  ],
+  [
+   "trombone",
+   "07",
+   2,
+   0.85,
+   0.35
+  ],
+  [
+   "whoosh",
+   "08",
+   0,
+   -0.1,
+   0.5
+  ],
+  [
+   "ding",
+   "08",
+   0,
+   0.3,
+   0.5
+  ],
+  [
+   "boing",
+   "08",
+   1,
+   0.1,
+   0.3
+  ],
+  [
+   "splat",
+   "08",
+   2,
+   0.2,
+   0.4
+  ],
+  [
+   "squish",
+   "08",
+   2,
+   0.7,
+   0.5
+  ],
+  [
+   "squish",
+   "08",
+   2,
+   1.2,
+   0.5
+  ],
+  [
+   "whoosh",
+   "09",
+   0,
+   0.0,
+   0.5
+  ],
+  [
+   "slap",
+   "09",
+   0,
+   0.45,
+   0.6
+  ],
+  [
+   "slideup",
+   "09",
+   1,
+   0.0,
+   0.6
+  ],
+  [
+   "boing",
+   "09",
+   2,
+   0.3,
+   0.3
+  ],
+  [
+   "tick",
+   "09",
+   2,
+   1.0,
+   0.5
+  ]
+ ]
+}

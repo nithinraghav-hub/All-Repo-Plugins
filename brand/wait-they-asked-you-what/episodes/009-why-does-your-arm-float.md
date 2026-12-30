@@ -1,7 +1,7 @@
 # 009: Why does your arm float up by itself?
 
-**Status:** script for the creator's approval (2026-12-30). Nothing recorded or drawn yet.
-**Story shape:** mini mystery, about 50 s (136 words at 008's pace of about 2.6 words a second).
+**Status:** made. Script approved by the creator 2026-12-30. Film `009-why-does-your-arm-float.mp4`, cover `009-cover.jpg`, copy `009-social-copy.md`, notes `009-production.md`.
+**Story shape:** mini mystery, 49 s (136 words at 008's pace of about 2.6 words a second).
 **Topic score:** 9/10. Everyone has seen or used it 1 (a known trick, but not everyone has tried it) · starts odd 2 · three real clues and a late reveal 2 · visible on mute 2 · adults want it too 2.
 **Trouble line:** The mascot wants to stay out of the washing-up, but its arm keeps volunteering, and if it can't stop it, it's stuck with the dishes.
 **Why ours?** Rival titles mostly offer a trick to try. Ours is a mystery about an arm that volunteers you for the dishes.
@@ -26,6 +26,8 @@
 - **Link back to the start:** the same question at the table, but now it's dessert, and the arm won't move.
 
 ## Timed script
+The times below were the plan. The measured ones are in `009-audio/timeline.json`. **Drawn differently:** the reveal is the brain itself, looking innocent with its hand on the PUSH button (planted at 9 s), instead of the mascot's own hand. It says "Not me!" on a paper slip.
+
 | # | Time | Spoken (Benji) | What moves, and how close we are | Label | Sound |
 |---|---|---|---|---|---|
 | 1 | 0–6 s | Someone asks who'll wash the dishes. And your arm goes up! But you didn't raise it. | **Close-up:** the arm is already rising beside a wobbling tower of plates. **Face:** horror. The other hand grabs for it and misses | NOT MY IDEA! (headline) | plate wobble, slide whistle up |
@@ -80,7 +82,7 @@ The papers' own sites are blocked from this session, so these rest on search sum
 Links (seen through search only): https://pmc.ncbi.nlm.nih.gov/articles/PMC5486926/ · https://pmc.ncbi.nlm.nih.gov/articles/PMC4517064/ · https://pmc.ncbi.nlm.nih.gov/articles/PMC4211442/
 
 ## Cost
-Voice: one Eleven v4 take, about 4 credits (estimated from 008's 3.45 for 113 words; get the exact quote before recording). Pictures, movement and sound effects are drawn in code and the music is reused, so they cost none.
+Voice: one Eleven v4 take, 3.91 credits. Pictures, movement and sound effects are drawn in code and the music is reused, so they cost none.
 
 ## Final check
 | Check | Result |
@@ -90,7 +92,7 @@ Voice: one Eleven v4 take, about 4 credits (estimated from 008's 3.45 for 113 wo
 | Right story shape, 3–4 clues | Pass (3) |
 | BUT or SO between beats | Pass, except line 7, a short invitation to try it |
 | Late reveal held back | Pass (line 6) |
-| Clear on mute | Planned; check on the drawn frames |
+| Clear on mute | Pass on the drawn frames; the PUSH button carries the reveal |
 | Mascot doing something | Pass |
 | No fun-fact list, recap or follow request | Pass (closing line is the creator's exception) |
 | Ending connects to the opening | Pass |
