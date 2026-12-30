@@ -17,4 +17,7 @@ New for every puppet film: water effects `flush`, `glug` and `trickle` in `puppe
 - `check_voice.py`: line 02 was flagged as too fast (5.4 words a second). Fixed by slowing it, then all clear. No line was recorded twice.
 - `transcript_check.py`: all eleven lines match the script.
 - Mix: Benji sits a median 11 dB over the effects and music while he talks, with no stretch of 0.2 s or more where they compete.
+- Transcript of the full mix: matches the script.
+- Final file: 60.8 s, 36 MB, −14.4 LUFS, no black or frozen stretches. One frame from every second looked at.
+- **Gemini listening check: done 2026-12-30, nothing flagged** in any of the nine parts (gemini-3.5-flash, and gemini-3.8-flash for the first part). It's a hint, not a pass: it has missed a planted noise before.
 - **Not checked by ear:** pronunciation, tone, and how the effects feel. The creator's listen is needed.
