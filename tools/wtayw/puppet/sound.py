@@ -112,6 +112,14 @@ def fx(name):
         for j in range(6): d = .09; f = 760 - 45 * j + 90 * (j % 2); n = (sweep(d, f * 1.15, f * .85) + .35 * sweep(d, f * 2.3, f * 1.7)) * np.sin(np.pi * T(d) / d); i = int(j * .135 * SR); y[i:i + len(n)] += n * .5
         return y
     if name == 'alarm': x = T(.7); return np.sign(np.sin(2 * np.pi * np.where((x * 7).astype(int) % 2, 660, 880) * x)) * .28 * np.minimum(1, (.7 - x) * 15)
+    if name == 'gulp': return np.concatenate([sweep(.13, 420, 150) * np.sin(np.pi * T(.13) / .13), np.zeros(int(.04 * SR)), sweep(.16, 160, 520) * np.sin(np.pi * T(.16) / .16)]) * .9
+    if name == 'rumble': x = T(1.3); f = 125 + 45 * np.sin(2 * np.pi * 2.1 * x) + 25 * np.sin(2 * np.pi * 5.3 * x); p = 2 * np.pi * np.cumsum(f) / SR; return np.tanh(2 * (np.sin(p) + .6 * np.sin(2 * p) + .3 * np.sin(3 * p))) * (.6 + .4 * np.sin(2 * np.pi * 17 * x)) * np.sin(np.pi * x / 1.3) ** .7 * .6
+    if name == 'snip':                                   # scissors: a slide and a click, twice
+        y = np.zeros(int(.36 * SR))
+        for s in (0, .17): n = noise(.07, 3000, 9000) * np.linspace(.2, 1, int(.07 * SR)) * .5; i = int(s * SR); y[i:i + len(n)] += n; n = noise(.05, 2000, 8000) * np.exp(-T(.05) * 110); i = int((s + .07) * SR); y[i:i + len(n)] += n
+        return y
+    if name == 'fizz': x = T(1.0); return noise(1.0, 4000, 11000) * (rng.random(len(x)) < .06) * np.sin(np.pi * x) ** .5 * 1.1 + noise(1.0, 5000, 11000) * np.sin(np.pi * x) * .15
+    if name == 'plop': x = T(.3); return sweep(.3, 240, 720) * np.sin(np.pi * np.minimum(1, x / .14)) * .9 + noise(.3, 800, 4000) * np.exp(-np.abs(x - .15) * 30) * .25
     raise SystemExit('unknown effect ' + name)
 
 def mix():

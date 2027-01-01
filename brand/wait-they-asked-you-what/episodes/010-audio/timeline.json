@@ -1,0 +1,369 @@
+{
+ "total": 48.655,
+ "lines": {
+  "01": {
+   "start": 0.1,
+   "end": 5.744421768707483,
+   "cues": [
+    0.1,
+    0.9,
+    1.6,
+    2.54,
+    3.52,
+    4.3
+   ]
+  },
+  "02": {
+   "start": 6.094421768707482,
+   "end": 11.27891156462585,
+   "cues": [
+    6.094,
+    7.454,
+    8.314,
+    9.434,
+    10.514
+   ]
+  },
+  "03": {
+   "start": 11.678911564625851,
+   "end": 16.636802721088436,
+   "cues": [
+    11.679,
+    12.399,
+    13.519,
+    14.719,
+    15.579
+   ]
+  },
+  "04": {
+   "start": 16.986802721088438,
+   "end": 21.561564625850345,
+   "cues": [
+    16.987,
+    17.667,
+    18.627,
+    19.227,
+    20.047
+   ]
+  },
+  "05": {
+   "start": 21.961564625850343,
+   "end": 25.350476190476193,
+   "cues": [
+    21.962,
+    23.242,
+    24.242
+   ]
+  },
+  "06": {
+   "start": 25.850476190476193,
+   "end": 33.88215419501134,
+   "cues": [
+    25.85,
+    26.61,
+    28.03,
+    28.49,
+    29.57,
+    30.81,
+    32.51
+   ]
+  },
+  "07": {
+   "start": 34.28215419501134,
+   "end": 39.63956916099773,
+   "cues": [
+    34.282,
+    35.302,
+    36.102,
+    37.342,
+    38.442
+   ]
+  },
+  "08": {
+   "start": 40.03956916099773,
+   "end": 44.77133786848072,
+   "cues": [
+    40.04,
+    40.52,
+    41.6,
+    42.72,
+    43.62
+   ]
+  },
+  "09": {
+   "start": 45.221337868480724,
+   "end": 47.654671201814054,
+   "cues": [
+    45.221,
+    46.201,
+    46.701
+   ]
+  }
+ },
+ "captions": [
+  {
+   "start": 0.1,
+   "end": 0.9,
+   "text": "Gulp.",
+   "answer": false
+  },
+  {
+   "start": 0.9,
+   "end": 1.6,
+   "text": "You just swallowed",
+   "answer": false
+  },
+  {
+   "start": 1.6,
+   "end": 2.54,
+   "text": "your gum.",
+   "answer": false
+  },
+  {
+   "start": 2.54,
+   "end": 3.52,
+   "text": "And everyone says",
+   "answer": false
+  },
+  {
+   "start": 3.52,
+   "end": 4.3,
+   "text": "it stays in there",
+   "answer": false
+  },
+  {
+   "start": 4.3,
+   "end": 5.944,
+   "text": "for seven years!",
+   "answer": false
+  },
+  {
+   "start": 6.094,
+   "end": 7.454,
+   "text": "So go in after it.",
+   "answer": false
+  },
+  {
+   "start": 7.454,
+   "end": 8.314,
+   "text": "Down the throat,",
+   "answer": false
+  },
+  {
+   "start": 8.314,
+   "end": 9.434,
+   "text": "into the stomach.",
+   "answer": false
+  },
+  {
+   "start": 9.434,
+   "end": 10.514,
+   "text": "What was that?",
+   "answer": false
+  },
+  {
+   "start": 10.514,
+   "end": 11.479,
+   "text": "Never mind.",
+   "answer": false
+  },
+  {
+   "start": 11.679,
+   "end": 12.399,
+   "text": "Your stomach juice",
+   "answer": false
+  },
+  {
+   "start": 12.399,
+   "end": 13.519,
+   "text": "gets to work.",
+   "answer": false
+  },
+  {
+   "start": 13.519,
+   "end": 14.719,
+   "text": "The sugar goes.",
+   "answer": false
+  },
+  {
+   "start": 14.719,
+   "end": 15.579,
+   "text": "But the chewy bit",
+   "answer": false
+  },
+  {
+   "start": 15.579,
+   "end": 16.837,
+   "text": "just sits there.",
+   "answer": false
+  },
+  {
+   "start": 16.987,
+   "end": 17.667,
+   "text": "So send in",
+   "answer": false
+  },
+  {
+   "start": 17.667,
+   "end": 18.627,
+   "text": "the enzymes.",
+   "answer": false
+  },
+  {
+   "start": 18.627,
+   "end": 19.227,
+   "text": "They chop up",
+   "answer": false
+  },
+  {
+   "start": 19.227,
+   "end": 20.047,
+   "text": "your dinner.",
+   "answer": false
+  },
+  {
+   "start": 20.047,
+   "end": 21.762,
+   "text": "But they can't cut gum.",
+   "answer": false
+  },
+  {
+   "start": 21.962,
+   "end": 23.242,
+   "text": "So it's stuck.",
+   "answer": false
+  },
+  {
+   "start": 23.242,
+   "end": 24.242,
+   "text": "Seven years.",
+   "answer": false
+  },
+  {
+   "start": 24.242,
+   "end": 25.55,
+   "text": "Better get comfortable.",
+   "answer": false
+  },
+  {
+   "start": 25.85,
+   "end": 26.61,
+   "text": "But there's that",
+   "answer": false
+  },
+  {
+   "start": 26.61,
+   "end": 28.03,
+   "text": "rumble again.",
+   "answer": false
+  },
+  {
+   "start": 28.03,
+   "end": 28.49,
+   "text": "That's your",
+   "answer": true
+  },
+  {
+   "start": 28.49,
+   "end": 29.57,
+   "text": "empty stomach,",
+   "answer": true
+  },
+  {
+   "start": 29.57,
+   "end": 30.81,
+   "text": "cleaning itself.",
+   "answer": true
+  },
+  {
+   "start": 30.81,
+   "end": 32.51,
+   "text": "It can't digest the gum.",
+   "answer": true
+  },
+  {
+   "start": 32.51,
+   "end": 34.082,
+   "text": "So it sweeps it out!",
+   "answer": true
+  },
+  {
+   "start": 34.282,
+   "end": 35.302,
+   "text": "Down it goes,",
+   "answer": false
+  },
+  {
+   "start": 35.302,
+   "end": 36.102,
+   "text": "the same way out",
+   "answer": false
+  },
+  {
+   "start": 36.102,
+   "end": 37.342,
+   "text": "as everything else.",
+   "answer": false
+  },
+  {
+   "start": 37.342,
+   "end": 38.442,
+   "text": "Not seven years.",
+   "answer": false
+  },
+  {
+   "start": 38.442,
+   "end": 39.84,
+   "text": "Usually a few days.",
+   "answer": false
+  },
+  {
+   "start": 40.04,
+   "end": 40.52,
+   "text": "Just don't",
+   "answer": false
+  },
+  {
+   "start": 40.52,
+   "end": 41.6,
+   "text": "make it a habit.",
+   "answer": false
+  },
+  {
+   "start": 41.6,
+   "end": 42.72,
+   "text": "Lots of swallowed gum",
+   "answer": false
+  },
+  {
+   "start": 42.72,
+   "end": 43.62,
+   "text": "can clump together",
+   "answer": false
+  },
+  {
+   "start": 43.62,
+   "end": 44.971,
+   "text": "and block the way.",
+   "answer": false
+  },
+  {
+   "start": 45.221,
+   "end": 46.201,
+   "text": "Now you can explain",
+   "answer": false
+  },
+  {
+   "start": 46.201,
+   "end": 46.701,
+   "text": "where swallowed",
+   "answer": false
+  },
+  {
+   "start": 46.701,
+   "end": 47.855,
+   "text": "gum goes.",
+   "answer": false
+  }
+ ]
+}

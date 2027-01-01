@@ -1,0 +1,506 @@
+{
+ "id": "010",
+ "slug": "where-does-swallowed-gum-go",
+ "title": "Where Swallowed Gum Really Goes",
+ "kind": "animated puppet (tools/wtayw/puppet)",
+ "voice": {
+  "model": "elevenlabs_v4",
+  "stability": 0.6,
+  "voice_type": "preset",
+  "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
+  "name": "Benji",
+  "job": "510fcfd3-6278-44aa-b3aa-a46d1e7f3299",
+  "take": "one take of the whole script"
+ },
+ "voice_tempo": 1,
+ "tail": 1.0,
+ "lines": [
+  {
+   "id": "01",
+   "gap": 0.1,
+   "tts": "Gulp. You just swallowed your gum. And everyone says it stays in there for seven years!",
+   "captions": [
+    "Gulp.",
+    "You just swallowed",
+    "your gum.",
+    "And everyone says",
+    "it stays in there",
+    "for seven years!"
+   ]
+  },
+  {
+   "id": "02",
+   "gap": 0.35,
+   "tts": "So go in after it. Down the throat, into the stomach. What was that? Never mind.",
+   "captions": [
+    "So go in after it.",
+    "Down the throat,",
+    "into the stomach.",
+    "What was that?",
+    "Never mind."
+   ]
+  },
+  {
+   "id": "03",
+   "gap": 0.4,
+   "tts": "Your stomach juice gets to work. The sugar goes. But the chewy bit just sits there.",
+   "captions": [
+    "Your stomach juice",
+    "gets to work.",
+    "The sugar goes.",
+    "But the chewy bit",
+    "just sits there."
+   ],
+   "slow": 0.92
+  },
+  {
+   "id": "04",
+   "gap": 0.35,
+   "tts": "So send in the enzymes. They chop up your dinner. But they can't cut gum.",
+   "captions": [
+    "So send in",
+    "the enzymes.",
+    "They chop up",
+    "your dinner.",
+    "But they can't cut gum."
+   ],
+   "slow": 0.94
+  },
+  {
+   "id": "05",
+   "gap": 0.4,
+   "tts": "So it's stuck. Seven years. Better get comfortable.",
+   "captions": [
+    "So it's stuck.",
+    "Seven years.",
+    "Better get comfortable."
+   ]
+  },
+  {
+   "id": "06",
+   "gap": 0.5,
+   "tts": "But there's that rumble again. That's your empty stomach, cleaning itself. It can't digest the gum. So it sweeps it out!",
+   "captions": [
+    "But there's that",
+    "rumble again.",
+    "That's your",
+    "empty stomach,",
+    "cleaning itself.",
+    "It can't digest the gum.",
+    "So it sweeps it out!"
+   ],
+   "slow": 0.94,
+   "answer_from": 2
+  },
+  {
+   "id": "07",
+   "gap": 0.4,
+   "tts": "Down it goes, the same way out as everything else. Not seven years. Usually a few days.",
+   "captions": [
+    "Down it goes,",
+    "the same way out",
+    "as everything else.",
+    "Not seven years.",
+    "Usually a few days."
+   ],
+   "slow": 0.92
+  },
+  {
+   "id": "08",
+   "gap": 0.4,
+   "tts": "Just don't make it a habit. Lots of swallowed gum can clump together and block the way.",
+   "captions": [
+    "Just don't",
+    "make it a habit.",
+    "Lots of swallowed gum",
+    "can clump together",
+    "and block the way."
+   ],
+   "slow": 0.88
+  },
+  {
+   "id": "09",
+   "gap": 0.45,
+   "tts": "Now you can explain where swallowed gum goes.",
+   "captions": [
+    "Now you can explain",
+    "where swallowed",
+    "gum goes."
+   ],
+   "slow": 0.9
+  }
+ ],
+ "sfx": [
+  [
+   "gulp",
+   "01",
+   0,
+   0.0,
+   0.8
+  ],
+  [
+   "slide",
+   "01",
+   1,
+   0.0,
+   0.5
+  ],
+  [
+   "squish",
+   "01",
+   1,
+   0.5,
+   0.4
+  ],
+  [
+   "boing",
+   "01",
+   3,
+   0.0,
+   0.3
+  ],
+  [
+   "tick",
+   "01",
+   4,
+   0.05,
+   0.5
+  ],
+  [
+   "tick",
+   "01",
+   4,
+   0.2,
+   0.5
+  ],
+  [
+   "tick",
+   "01",
+   4,
+   0.35,
+   0.5
+  ],
+  [
+   "tick",
+   "01",
+   4,
+   0.5,
+   0.5
+  ],
+  [
+   "tick",
+   "01",
+   4,
+   0.65,
+   0.5
+  ],
+  [
+   "trombone",
+   "01",
+   5,
+   0.1,
+   0.3
+  ],
+  [
+   "click",
+   "02",
+   0,
+   0.25,
+   0.6
+  ],
+  [
+   "slidedown",
+   "02",
+   1,
+   0.0,
+   0.5
+  ],
+  [
+   "splat",
+   "02",
+   2,
+   0.25,
+   0.6
+  ],
+  [
+   "rumble",
+   "02",
+   2,
+   0.7,
+   0.6
+  ],
+  [
+   "pop",
+   "02",
+   4,
+   0.05,
+   0.4
+  ],
+  [
+   "glug",
+   "03",
+   0,
+   0.1,
+   0.5
+  ],
+  [
+   "fizz",
+   "03",
+   1,
+   0.0,
+   0.4
+  ],
+  [
+   "fizz",
+   "03",
+   2,
+   0.0,
+   0.7
+  ],
+  [
+   "ding",
+   "03",
+   2,
+   0.5,
+   0.3
+  ],
+  [
+   "pop",
+   "03",
+   3,
+   0.1,
+   0.4
+  ],
+  [
+   "squish",
+   "03",
+   4,
+   0.1,
+   0.6
+  ],
+  [
+   "whoosh",
+   "04",
+   0,
+   0.0,
+   0.4
+  ],
+  [
+   "ding",
+   "04",
+   1,
+   0.1,
+   0.3
+  ],
+  [
+   "snip",
+   "04",
+   2,
+   0.0,
+   0.6
+  ],
+  [
+   "snip",
+   "04",
+   2,
+   0.4,
+   0.6
+  ],
+  [
+   "snip",
+   "04",
+   3,
+   0.1,
+   0.6
+  ],
+  [
+   "boing",
+   "04",
+   4,
+   0.25,
+   0.6
+  ],
+  [
+   "slidedown",
+   "05",
+   0,
+   0.1,
+   0.35
+  ],
+  [
+   "tick",
+   "05",
+   1,
+   0.25,
+   0.6
+  ],
+  [
+   "slap",
+   "05",
+   2,
+   0.0,
+   0.4
+  ],
+  [
+   "click",
+   "05",
+   2,
+   0.5,
+   0.5
+  ],
+  [
+   "rumble",
+   "06",
+   0,
+   -0.5,
+   0.55
+  ],
+  [
+   "rumble",
+   "06",
+   1,
+   0.55,
+   0.45
+  ],
+  [
+   "slide",
+   "06",
+   4,
+   0.1,
+   0.5
+  ],
+  [
+   "click",
+   "06",
+   5,
+   0.2,
+   0.5
+  ],
+  [
+   "whoosh",
+   "06",
+   6,
+   0.0,
+   0.8
+  ],
+  [
+   "whoosh",
+   "06",
+   6,
+   0.5,
+   0.7
+  ],
+  [
+   "slide",
+   "07",
+   0,
+   0.1,
+   0.5
+  ],
+  [
+   "squish",
+   "07",
+   1,
+   0.1,
+   0.4
+  ],
+  [
+   "squish",
+   "07",
+   2,
+   0.1,
+   0.4
+  ],
+  [
+   "slap",
+   "07",
+   3,
+   0.15,
+   0.6
+  ],
+  [
+   "plop",
+   "07",
+   4,
+   0.35,
+   0.9
+  ],
+  [
+   "flush",
+   "07",
+   4,
+   0.6,
+   0.45
+  ],
+  [
+   "tick",
+   "08",
+   0,
+   0.1,
+   0.5
+  ],
+  [
+   "tick",
+   "08",
+   0,
+   0.35,
+   0.5
+  ],
+  [
+   "pop",
+   "08",
+   2,
+   0.0,
+   0.5
+  ],
+  [
+   "pop",
+   "08",
+   2,
+   0.2,
+   0.5
+  ],
+  [
+   "pop",
+   "08",
+   2,
+   0.4,
+   0.5
+  ],
+  [
+   "squish",
+   "08",
+   3,
+   0.2,
+   0.6
+  ],
+  [
+   "splat",
+   "08",
+   4,
+   0.1,
+   0.6
+  ],
+  [
+   "scratch",
+   "09",
+   0,
+   0.05,
+   0.4
+  ],
+  [
+   "pop",
+   "09",
+   0,
+   0.6,
+   0.5
+  ],
+  [
+   "gulp",
+   "09",
+   2,
+   0.45,
+   0.8
+  ]
+ ]
+}

@@ -1,6 +1,6 @@
 # 010: Where does swallowed gum go?
 
-**Status:** script for the creator's approval (2027-01-01). Nothing recorded or drawn yet.
+**Status:** made. Script approved by the creator 2027-01-01. Film `010-where-does-swallowed-gum-go.mp4`, cover `010-cover.jpg`, copy `010-social-copy.md`, notes `010-production.md`.
 **Story shape:** mini mystery, about 49 s (134 words at about 2.75 words a second, the pace 009 came out at).
 **Topic score:** 9/10. Everyone has done it or been warned about it 2 · starts odd 2 · three real clues and a late reveal 2 · visible on mute 2 · adults want it too 1 (many half-know the seven years is a myth, but not what really happens).
 **Trouble line:** The mascot wants its gum back out, but nothing in its stomach can break it down, and if the warning is right it's stuck in there for seven years.
@@ -25,6 +25,8 @@
 - **Link back to the start:** relieved, the mascot unwraps a new piece. Gulp.
 
 ## Timed script
+The times below were the plan; the measured ones are in `010-audio/timeline.json`. Small picture changes: the seven years are also told by two "7 years!" bubbles and a bearded mascot; the reveal shows the empty stomach through the mascot's tummy; the way out is drawn as a map.
+
 | # | Time | Spoken (Benji) | What moves, and how close we are | Label | Sound |
 |---|---|---|---|---|---|
 | 1 | 0–6 s | Gulp. You just swallowed your gum. And everyone says it stays in there for seven years! | **Close-up:** the lump slides down the throat. **Face:** horror. A calendar flips through seven years, and a tiny cobwebbed mascot is still waiting | SEVEN YEARS?! (headline) | gulp, page flips |
@@ -77,7 +79,7 @@ The sources were read through search summaries, not in full.
 Links (seen through search only): https://www.mayoclinic.org/diseases-conditions/indigestion/expert-answers/digestive-system/faq-20058446 · https://www.dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum · https://health.clevelandclinic.org/what-happens-when-you-swallow-gum/ · https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html · https://www.scientificamerican.com/article/why-does-your-stomach-gro/ · https://pubmed.ncbi.nlm.nih.gov/9685468/
 
 ## Cost
-Voice: one Eleven v4 take, about 4 credits (009 was 3.91 for 136 words; get the exact quote before recording). Pictures, movement and sound effects are drawn in code and the music is reused, so they cost none.
+Voice: one Eleven v4 take, 4.37 credits. Pictures, movement and sound effects are drawn in code and the music is reused, so they cost none.
 
 ## Final check
 | Check | Result |
@@ -87,7 +89,7 @@ Voice: one Eleven v4 take, about 4 credits (009 was 3.91 for 136 words; get the 
 | Right story shape, 3–4 clues | Pass (3) |
 | BUT or SO between beats | Pass |
 | Late reveal held back | Pass (line 6) |
-| Clear on mute | Planned; check on the drawn frames |
+| Clear on mute | Pass on the drawn frames |
 | Mascot doing something | Pass |
 | No fun-fact list, recap or follow request | Pass (closing line is the creator's exception) |
 | Ending connects to the opening | Pass |
