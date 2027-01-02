@@ -23,3 +23,19 @@ Single hits, not patterns: bee sting (2.57M on one channel; 16 videos, median 7K
 - Floating arm: Kohnstamm phenomenon, about 75% of unscreened healthy people. Scientists still disagree on the cause, so the script must not claim one settled answer, and should say it may not work for you. Sources: https://link.springer.com/article/10.1007/s00221-017-4950-3 and https://pmc.ncbi.nlm.nih.gov/articles/PMC4517064/
 - Gum: the gum base isn't digested but moves through and out. Swallowing a lot has caused blockages in children, so say not to make a habit of it. Source: https://www.mayoclinic.org/diseases-conditions/indigestion/expert-answers/digestive-system/faq-20058446
 - Bouncing leg: a small study (11 adults) found that tapping one foot raised its blood flow. That is an effect, not proof of why people do it. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4967200
+
+## Update, 2 January 2027: what to make after the gum (010)
+Asked for something better than the bouncing leg. Same method: public counts, up to 25 search results a topic, one day's snapshot.
+
+| Topic | What search showed | Verdict |
+|---|---|---|
+| Falling feeling as you fall asleep | Two old hits (49.5M, 37.1M); the 9 recent ones checked got 338 to 1.7K | Flooded |
+| Can't see your own eyes move in a mirror | 25 near-identical videos since November; the 10 checked got 614 to 3.8K | Flooded |
+| Foot falls asleep; recorded voice sounds weird | 20 checked: none over 1.7K | Flooded |
+| Elevator cable snaps / the man who cut his rope | 18 checked: best 7.7K | Flooded |
+| How the petrol pump knows your tank is full | One hit (1.03M); the other 9 checked best 7.1K | Flooded |
+| **From an ice slide to a roller coaster** | 11 direct rivals: 136K, 100K (Vietnamese), 28K, the other 8 got 308 to 1.7K. Zack D. Films' "Stuck Upside Down On Roller Coaster" has 14.2M | **Pick** |
+
+**Why the pick:** the "From X to Y" build is the best proven format in our sample, there are fewer copies, every failure is visible without sound, and the click-clack on the way up can be planted early and explained last.
+**Chain:** ice slide melts → wheels → car flies off the crest → wheels under the rail → runs out of speed, needs a taller hill → chain lift → chain breaks, rolls back → ratchet (the clicking) → round loop hurts necks → teardrop loop.
+**Facts (search summaries only):** ice slides, 17th century, near Saint Petersburg; John Miller's under-friction wheel (1919 patent); the round-looped Flip Flap Railway was blamed for neck injuries (the "12 G" figure is disputed, don't use it); the 1976 Revolution used a teardrop-type loop; the clicking is mainly the anti-rollback ratchet. Real history did not happen in this exact order, so the script must present it as a build, not a timeline.
