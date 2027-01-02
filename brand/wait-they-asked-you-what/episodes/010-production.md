@@ -15,8 +15,8 @@ New effects in `tools/wtayw/puppet/sound.py`: gulp, rumble, snip, fizz, plop.
 
 ## Checks
 - `check_voice.py`: all clear.
-- `transcript_check.py`: all nine lines matched on the first cut. On later runs two were marked: **02** "nevermind" for "never mind" (the same sound) and **09** "swallow gum" for "swallowed gum". Line 09 was also marked at its original speed, the audio that had passed earlier, so the transcriber is wavering where "-ed" runs into "gum". Not recorded again; the creator should listen to it.
+- `transcript_check.py`: all nine lines matched on the first cut. On later runs two were marked: **02** "nevermind" for "never mind" (the same sound) and **09** "swallow gum" for "swallowed gum". Line 09 was also marked at its original speed, the audio that had passed earlier, so the transcriber is wavering where "-ed" runs into "gum". Not recorded again.
 - Mix: Benji sits a median 11 dB over the effects and music while he talks, with no stretch of 0.2 s or more where they compete.
 - Final file: 48.7 s, 45 MB, −14.3 LUFS, no black or frozen stretches. One frame from every second looked at.
 - **Gemini listening check on the finished film: NOT done.** It timed out on both tries.
-- **Not checked by ear:** pronunciation, tone, and how the effects feel. The creator's listen is needed.
+- **Creator's listen:** the creator said the voice sounds right (2027-01-02), so the recording stays.
